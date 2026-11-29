@@ -1,0 +1,661 @@
+{
+ "slug": "andrew-ryan-profaci-9a-assessment",
+ "title": "Third-Party Sites Checklist Score",
+ "subtitle": "Score how well your contracting company manages the third-party sites where buyers and AI tools can find it, from profile access to booked jobs.",
+ "brand": {
+  "accent": "#ef662f",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "sources_found",
+   "name": "Sources Found",
+   "questions": [
+    {
+     "id": "sources_found_q1",
+     "text": "If you had to hand over a list of every third-party site with your company on it today, what would you have?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing written down, so I would be guessing",
+       "score": 1
+      },
+      {
+       "label": "A few names from memory, such as Google and Facebook",
+       "score": 2
+      },
+      {
+       "label": "A saved list that we know is missing sites",
+       "score": 3
+      },
+      {
+       "label": "A saved list with links to every profile we set up ourselves",
+       "score": 4
+      },
+      {
+       "label": "One list with links to our own profiles and the listings other people or sites created, checked in the past 90 days",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "sources_found_q2",
+     "text": "When did someone last search your company names and phone numbers, including old ones, to find forgotten listings?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Never, as far as anyone here knows",
+       "score": 1
+      },
+      {
+       "label": "More than a year ago, or only after someone reported a problem",
+       "score": 2
+      },
+      {
+       "label": "In the past year, using only our current name or number",
+       "score": 3
+      },
+      {
+       "label": "In the past year, using our current and old names and numbers",
+       "score": 4
+      },
+      {
+       "label": "In the past 90 days, using all current and old names and numbers, and we added every listing we found to our list",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "sources_found_q3",
+     "text": "When a buyer asks an AI tool for a contractor in your trade and area, what do you know about the sources it shows?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing, because we have never asked an AI tool that question",
+       "score": 1
+      },
+      {
+       "label": "Someone tried it once and saved nothing",
+       "score": 2
+      },
+      {
+       "label": "We saved the answers but never checked for sources or opened them",
+       "score": 3
+      },
+      {
+       "label": "We opened any sources shown and recorded which ones list our company",
+       "score": 4
+      },
+      {
+       "label": "Every 90 days, we ask the same buyer questions for each market, record any sources shown, and assign someone to work on the gaps",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Find every listing before you buy more traffic",
+     "text": "Visibility is one of the six areas on our 6-Gap Revenue Map. Right now, a buyer could find a listing you don't know exists, with a phone number you dropped years ago. Diagnose before you prescribe. I'd find those listings before spending another dollar on traffic.",
+     "steps": [
+      "Search your current and old company names, phone numbers and addresses.",
+      "Save every listing in one sheet with its link and phone number.",
+      "Ask two AI tools for a contractor in your trade and town, then record any sources they show."
+     ]
+    },
+    "mid": {
+     "headline": "Find the sites missing from your list",
+     "text": "You know some of the places where buyers can find you. An older listing could still have the wrong number or a service you dropped. I'd finish the list and check the sources AI tools show for each market before paying for more visibility.",
+     "steps": [
+      "Add listings created by other people or sites to your list.",
+      "Run one set of buyer questions through the same AI tools for each market.",
+      "Assign one person to repeat both searches every 90 days."
+     ]
+    },
+    "high": {
+     "headline": "Keep the list current as you add markets",
+     "text": "You have a working record of where buyers can find you. I build infrastructure because it keeps its value after a campaign ends. Maintain this list the same way, and check each new market before you buy ads there.",
+     "steps": [
+      "Add a site search to your launch plan for each new market.",
+      "Compare the sources AI tools show with your last saved results.",
+      "Rank the gaps using your booked job records for each site."
+     ]
+    }
+   }
+  },
+  {
+   "id": "profile_access",
+   "name": "Profile Access",
+   "questions": [
+    {
+     "id": "profile_access_q1",
+     "text": "If you found an old phone number on a third-party profile today, who could log in and fix it?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody here, and we don't know who set up the profile",
+       "score": 1
+      },
+      {
+       "label": "We would have to track down a former employee or past agency",
+       "score": 2
+      },
+      {
+       "label": "One current employee or agency, through a login the company doesn't control",
+       "score": 3
+      },
+      {
+       "label": "One current employee, through access the company controls",
+       "score": 4
+      },
+      {
+       "label": "At least two current employees, through company-controlled access they tested in the past 90 days",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "profile_access_q2",
+     "text": "Where do password resets and security codes for your third-party profiles go?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We don't know, or they go to an inbox or phone nobody can open",
+       "score": 1
+      },
+      {
+       "label": "At least one main profile still sends them to a former employee or past agency",
+       "score": 2
+      },
+      {
+       "label": "They go to a current employee's or agency's own email or phone",
+       "score": 3
+      },
+      {
+       "label": "Our main profiles use a company email or phone, but we haven't checked the others",
+       "score": 4
+      },
+      {
+       "label": "Every profile we manage uses recovery details the company controls, and we checked them in the past 90 days",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "profile_access_q3",
+     "text": "What happens to profile access when an employee or agency leaves?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing, so a past employee or agency could still control a profile today",
+       "score": 1
+      },
+      {
+       "label": "We deal with it after we get locked out or see an unwanted change",
+       "score": 2
+      },
+      {
+       "label": "Someone asks for the passwords but doesn't check who still has access",
+       "score": 3
+      },
+      {
+       "label": "We remove their access to our main profiles and confirm the company still has control",
+       "score": 4
+      },
+      {
+       "label": "On their last day, we use a written checklist to remove their access to every profile and confirm our recovery details",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Get control of your main profiles this week",
+     "text": "You could spot a wrong phone number today and have nobody who can fix it. Buyers may keep calling that number while you look for a past employee or agency. I'd recover access before paying anyone to send more buyers to those profiles.",
+     "steps": [
+      "List who can log in to each profile and who gets its security codes.",
+      "Start the site's claim or account recovery process for each locked profile.",
+      "Move recovery details to an email and phone the company controls."
+     ]
+    },
+    "mid": {
+     "headline": "Add a backup for every profile login",
+     "text": "Someone can fix at least some of your profiles today. You could still get locked out if that person leaves or loses their phone. I'd put access under company control and have a second person test it.",
+     "steps": [
+      "Give a second employee their own access wherever the site allows it.",
+      "Test the login and recovery details for every profile you manage.",
+      "Write an access checklist for departing employees and agencies."
+     ]
+    },
+    "high": {
+     "headline": "Keep testing access as your team changes",
+     "text": "Your company can keep control of its profiles when people leave. Protect that as you hire, change agencies and open new markets. I'd treat profile access as company infrastructure and give one person responsibility for testing it.",
+     "steps": [
+      "Schedule a login and recovery check every 90 days.",
+      "Add company control of profiles to every agency agreement.",
+      "Record two current employees with access for each profile in a new market."
+     ]
+    }
+   }
+  },
+  {
+   "id": "matching_details",
+   "name": "Matching Details",
+   "questions": [
+    {
+     "id": "matching_details_q1",
+     "text": "If you called every phone number on your third-party profiles today, who would answer?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I don't know, because nobody has checked those numbers",
+       "score": 1
+      },
+      {
+       "label": "We know at least one number is dead or reaches the wrong person, and it is still live on a profile",
+       "score": 2
+      },
+      {
+       "label": "Our team would answer the numbers on our main profiles, but we haven't checked older listings",
+       "score": 3
+      },
+      {
+       "label": "Our team would answer every number we know about, based on test calls in the past year",
+       "score": 4
+      },
+      {
+       "label": "We called every listed number in the past 90 days and reached our team or our answering service each time",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "matching_details_q2",
+     "text": "How well do your company name, address or service area, website link and hours match across third-party sites?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have never compared them",
+       "score": 1
+      },
+      {
+       "label": "We know some details are wrong and haven't started fixing them",
+       "score": 2
+      },
+      {
+       "label": "Our Google profile matches our website, but we haven't checked the other sites",
+       "score": 3
+      },
+      {
+       "label": "Our main profiles match one approved company record, but we still need to check or fix smaller listings",
+       "score": 4
+      },
+      {
+       "label": "We checked every known listing against one approved record in the past 90 days and fixed or reported every error",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "matching_details_q3",
+     "text": "When you add a market, drop a service or change a phone number, how do you update your third-party profiles?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We leave them alone unless a customer complains",
+       "score": 1
+      },
+      {
+       "label": "Someone updates Google and may remember a few others",
+       "score": 2
+      },
+      {
+       "label": "Someone updates our main profiles from memory",
+       "score": 3
+      },
+      {
+       "label": "One person uses a saved list to update every profile but doesn't check the live pages",
+       "score": 4
+      },
+      {
+       "label": "One person updates or reports every listing on the full list, checks the live pages, and tracks each change until it is done",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Call the phone numbers buyers can see",
+     "text": "You can rank well and still lose a buyer who calls a dead number. You may never know that person tried to reach you. I'd call every listed number before deciding that you need more leads.",
+     "steps": [
+      "Call every number on your known profiles and record who answers.",
+      "Correct each wrong number, or report it if you can't edit the listing.",
+      "Create one approved record of your company name, number, website, hours and service area."
+     ]
+    },
+    "mid": {
+     "headline": "Fix the older listings you haven't checked",
+     "text": "You have checked or corrected some of your company details. A buyer can still find an older listing with the wrong hours, service area or number. Use one approved record for every correction so your team knows which details are right.",
+     "steps": [
+      "Compare every known listing with your approved company record.",
+      "Track each correction request until the live page is right.",
+      "Assign one person to update profiles after every company change."
+     ]
+    },
+    "high": {
+     "headline": "Check the details before each market launch",
+     "text": "You have a solid process for keeping company details correct. Each new market can add phone numbers, service areas and profiles to check. I'd finish those checks before you pay to create demand there.",
+     "steps": [
+      "Approve the details for each new market before anyone creates a profile.",
+      "Make test calls during business hours and after hours.",
+      "Review every open correction request once a month."
+     ]
+    }
+   }
+  },
+  {
+   "id": "proof_of_work_and_review",
+   "name": "Proof of Work and Reviews",
+   "questions": [
+    {
+     "id": "proof_of_work_and_review_q1",
+     "text": "What would a buyer find if they checked your third-party profiles for proof of your work today?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No project photos, or photos we can't confirm are from our jobs",
+       "score": 1
+      },
+      {
+       "label": "Only stock photos, or photos of our old jobs with no details",
+       "score": 2
+      },
+      {
+       "label": "Recent photos of our own jobs on one profile, with few details",
+       "score": 3
+      },
+      {
+       "label": "Recent jobs on our main profiles, with the service and town listed where the site allows it",
+       "score": 4
+      },
+      {
+       "label": "Jobs from the past 90 days on every main profile that accepts them, with service and town details where allowed and any permission we need",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "proof_of_work_and_review_q2",
+     "text": "How do you ask for reviews on third-party sites that allow review requests?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We don't ask, or we don't know which sites allow it",
+       "score": 1
+      },
+      {
+       "label": "Someone asks when they remember, or only when they expect a good review",
+       "score": 2
+      },
+      {
+       "label": "We ask most customers but don't record the requests",
+       "score": 3
+      },
+      {
+       "label": "We send every customer a review link after the job and record the request",
+       "score": 4
+      },
+      {
+       "label": "We ask every customer the same way, record each request, and check each month which allowed sites need newer reviews",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "proof_of_work_and_review_q3",
+     "text": "If a customer posted a bad review on a site you rarely check, what would happen?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Buyers could read it for months before anyone here knew about it",
+       "score": 1
+      },
+      {
+       "label": "We would find out if a customer or employee mentioned it",
+       "score": 2
+      },
+      {
+       "label": "Someone might see it during an occasional check, but nobody is assigned to reply",
+       "score": 3
+      },
+      {
+       "label": "One assigned person would find it in a monthly check and reply where the site allows it",
+       "score": 4
+      },
+      {
+       "label": "One assigned person would find it in a weekly check, reply within two business days where allowed, and send any job problem to someone who can fix it",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Read your profiles the way a buyer would",
+     "text": "Authority and Trust are two separate areas on our 6-Gap Revenue Map. You can rank well and still give a buyer little reason to trust you. Open your profiles and look for old photos, missing jobs and complaints nobody answered. I'd fix those gaps before paying for more traffic.",
+     "steps": [
+      "Read the latest reviews on every site on your list.",
+      "Reply to unanswered complaints where the site allows it, and keep customer details private.",
+      "Add three of your own finished jobs to a main profile, with any permission you need."
+     ]
+    },
+    "mid": {
+     "headline": "Make proof part of finishing each job",
+     "text": "You have some proof for buyers to check. Your team may still miss photos, review requests or complaints during a busy month. I'd add those tasks to your job closeout process and assign someone to each one.",
+     "steps": [
+      "Add project photos and customer permission to your job closeout checklist.",
+      "Send every customer the same review request, using a site that allows it.",
+      "Assign one person to check every review site each week."
+     ]
+    },
+    "high": {
+     "headline": "Use reviews to check the work you deliver",
+     "text": "Buyers can find recent proof of your work, and your team responds to reviews. Use that feedback to check how well you keep the promises made during the sale. If customers keep mentioning delays, check your capacity before you create more demand.",
+     "steps": [
+      "Sort review complaints by market, service and cause each month.",
+      "Give repeated delivery problems to the person who runs that work.",
+      "Compare delay complaints with each market's capacity before adding ad spend."
+     ]
+    }
+   }
+  },
+  {
+   "id": "tracking_to_booked_jobs",
+   "name": "Tracking to Booked Jobs",
+   "questions": [
+    {
+     "id": "tracking_to_booked_jobs_q1",
+     "text": "When a new buyer contacts you after finding you on a third-party site, what does your team record?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing about how the buyer found us",
+       "score": 1
+      },
+      {
+       "label": "Someone may ask, but we don't save the answer",
+       "score": 2
+      },
+      {
+       "label": "We save a broad label such as 'online' or 'internet'",
+       "score": 3
+      },
+      {
+       "label": "We save the specific site for most new calls and forms",
+       "score": 4
+      },
+      {
+       "label": "We save the specific site or AI tool for every new lead, mark it unknown if we can't confirm it, and keep that record with any booked job",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "tracking_to_booked_jobs_q2",
+     "text": "How far can you track a lead from a third-party site?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We can't tell which leads came from third-party sites",
+       "score": 1
+      },
+      {
+       "label": "We can track the call or form, but nothing after that",
+       "score": 2
+      },
+      {
+       "label": "We can track it to a qualified lead or estimate",
+       "score": 3
+      },
+      {
+       "label": "We can track it to a booked job and its dollar value",
+       "score": 4
+      },
+      {
+       "label": "We can track it to a booked job, finished work and profit, and we review those results by site each month",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "untraced",
+     "type": "number",
+     "text": "Of your last 20 booked jobs, how many have no specific lead source on record?",
+     "hint": "Start at 20 and subtract 1 for each job with a specific source, such as a named site or a referral. Count blank, 'unknown' and 'online' as no specific source. Your score is the share of the 20 jobs with a source, on a 0 to 100 scale.",
+     "suffix": "jobs",
+     "min": 0,
+     "max": 20,
+     "step": 1,
+     "default": 20,
+     "normalize_formula": "(20 - x) / 20 * 100"
+    },
+    {
+     "id": "spend",
+     "type": "number",
+     "text": "Last month, how much did you spend on third-party sites without tracking their leads through to booked jobs?",
+     "hint": "Include paid listings, directory fees and bought leads. Leave out spend you tracked, even if it led to no jobs. Enter 0 only if you tracked all of it or spent nothing. A 0 scores 100, and any higher amount scores 0. Your result multiplies this amount by 12 months.",
+     "suffix": "dollars per month",
+     "min": 0,
+     "max": 50000,
+     "step": 1,
+     "default": 0,
+     "normalize_formula": "x > 0 ? 0 : 100"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Record the source before you renew a listing",
+     "text": "Your agency can report a lead while you still have no idea whether it became a job. You could keep paying for a site that brings no work or cancel one that does. I'd fix Attribution before making either choice.",
+     "steps": [
+      "Add a required lead source field to your call and form records, with an unknown option.",
+      "Ask every new caller where they found your company.",
+      "Check the source records for your last 20 booked jobs before renewing a paid listing."
+     ]
+    },
+    "mid": {
+     "headline": "Track each lead past the first call",
+     "text": "You have some lead source records, but you may lose the source before the job is booked. A lead is still only potential. I'd keep its source attached through the estimate, sale and finished work so you can see what your marketing produced.",
+     "steps": [
+      "Replace broad labels such as 'online' with the names of specific sites.",
+      "Keep the original source on the estimate and booked job records.",
+      "Compare spend, qualified leads and booked job value for each site every month."
+     ]
+    },
+    "high": {
+     "headline": "Use profit and capacity to choose your spend",
+     "text": "You can connect third-party sites to booked jobs. Now compare that record with profit, finished work and team capacity. If your team is already at its limit, more leads can mean longer delays and thinner margins. I'd check both the demand and fulfillment engines before raising spend.",
+     "steps": [
+      "Review finished job profit by lead source every month.",
+      "Compare each market's booked work with its available crew time.",
+      "Set each site's budget using its job profit and the market's open capacity."
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "untracked-yearly-spend",
+   "label": "Yearly third-party site spend you aren't tracking to booked jobs, if every month matches last month",
+   "format": "currency",
+   "formula": "spend * 12",
+   "show_in_result": true
+  },
+  {
+   "id": "jobs-without-source",
+   "label": "Booked jobs out of your last 20 with no specific lead source on record",
+   "format": "integer",
+   "formula": "untraced",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which role is closest to yours at the contracting company?",
+  "answers": [
+   {
+    "label": "Owner or partner",
+    "tag": "owner"
+   },
+   {
+    "label": "General manager or operations lead",
+    "tag": "operations"
+   },
+   {
+    "label": "Manager for one or more markets",
+    "tag": "market-manager"
+   },
+   {
+    "label": "Marketing or sales lead",
+    "tag": "marketing-sales"
+   },
+   {
+    "label": "Office manager, or the person who answers and books calls",
+    "tag": "office"
+   }
+  ]
+ }
+}
