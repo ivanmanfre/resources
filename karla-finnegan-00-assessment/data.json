@@ -1,0 +1,633 @@
+{
+ "slug": "karla-finnegan-00-assessment",
+ "title": "HubSpot Portal Health Score",
+ "subtitle": "Scores how far a revenue leader can trust their HubSpot portal today across lead definition, pipeline, ownership, data flow, lists, sequences and reports.",
+ "brand": {
+  "accent": "#123d2f",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "shared_qualified_lead_de",
+   "name": "Shared Qualified Lead Definition",
+   "questions": [
+    {
+     "id": "shared_qualified_lead_de_q1",
+     "text": "If you asked your head of marketing and your best rep, separately, what a qualified lead looks like, what would happen?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Two different answers, and neither one is written down anywhere",
+       "score": 1
+      },
+      {
+       "label": "Similar answers out loud, but nothing is written down and nothing lives in HubSpot",
+       "score": 2
+      },
+      {
+       "label": "There is a written definition in a doc, and HubSpot ignores it",
+       "score": 3
+      },
+      {
+       "label": "The definition is written and mapped to lifecycle stage or lead status properties",
+       "score": 4
+      },
+      {
+       "label": "Written, mapped to properties, and both teams reviewed it together in the last 6 months",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "shared_qualified_lead_de_q2",
+     "text": "When a lead becomes an MQL or SQL in your portal today, what actually moves it there?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing moves it, or nobody knows",
+       "score": 1
+      },
+      {
+       "label": "Reps change it by hand with no shared rule",
+       "score": 2
+      },
+      {
+       "label": "One form fill or one property flips it, whatever the fit",
+       "score": 3
+      },
+      {
+       "label": "A workflow built on the agreed criteria, with manual overrides nobody audits",
+       "score": 4
+      },
+      {
+       "label": "A workflow built on the agreed criteria, and every override is logged and reviewed",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "shared_qualified_lead_de_q3",
+     "text": "What happens to a lead that sales rejects?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "It sits there with no status and nobody touches it again",
+       "score": 1
+      },
+      {
+       "label": "The rep mentions it to marketing in Slack or a meeting, if they remember",
+       "score": 2
+      },
+      {
+       "label": "There is a rejected status, with no reason required",
+       "score": 3
+      },
+      {
+       "label": "Rejected with a required reason property that someone looks at now and then",
+       "score": 4
+      },
+      {
+       "label": "Rejection reasons are reviewed every month and change the definition when they need to",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Start with the definition",
+     "text": "This is where I start with every new client, before we touch a single workflow. Right now your portal sorts leads by opinion, so every report built on top of it is fiction. The good news is that this is a process problem, and process problems have answers.",
+     "steps": [
+      "Put your marketing lead and your best rep in a room for 45 minutes and write one definition of a qualified lead",
+      "Turn each criterion in that definition into a HubSpot property your team can fill in",
+      "Name one person who owns the definition and put a review date on the calendar"
+     ]
+    },
+    "mid": {
+     "headline": "Get the definition into the portal",
+     "text": "Your team agrees on paper. HubSpot still moves leads on form fills and gut feel, so the definition and the data move further apart every week. Closing that gap is mostly configuration once the agreement exists.",
+     "steps": [
+      "Rebuild your MQL and SQL workflows on the agreed criteria",
+      "Make a rejection reason required when sales sends a lead back",
+      "Run a monthly view of manual lifecycle overrides and ask why each one happened"
+     ]
+    },
+    "high": {
+     "headline": "Keep the definition honest as you grow",
+     "text": "Your team shares a definition and the portal enforces it. The risk now comes from growth. New reps, new markets and new products all pull the definition in different directions.",
+     "steps": [
+      "Review rejection reasons with marketing and sales every quarter",
+      "Add the definition to new rep onboarding",
+      "Check that every new form and integration writes to the same qualifying properties"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pipeline_fit_hygiene_and",
+   "name": "Pipeline Fit, Hygiene and Ownership",
+   "questions": [
+    {
+     "id": "pipeline_fit_hygiene_and_q1",
+     "text": "How closely do your deal stages match the way your team really sells?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We use the default HubSpot pipeline and never changed it",
+       "score": 1
+      },
+      {
+       "label": "We customized it once, and reps skip stages or work around them",
+       "score": 2
+      },
+      {
+       "label": "The stages mostly fit, and the exit criteria live in people's heads",
+       "score": 3
+      },
+      {
+       "label": "Each stage has written exit criteria that reps mostly follow",
+       "score": 4
+      },
+      {
+       "label": "Each stage has exit criteria and required properties, so a deal can't move without them",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "stalled",
+     "type": "number",
+     "text": "How many open deals have sat in the same stage for 30 days or more?",
+     "hint": "Filter your deals view by the date each deal entered its current stage. 0 stalled deals scores full marks, each one takes 5 points off, and 20 or more scores zero.",
+     "suffix": "deals",
+     "min": 0,
+     "max": 1000,
+     "step": 1,
+     "default": 8,
+     "normalize_formula": "Math.max(0, 100 - x * 5)"
+    },
+    {
+     "id": "pipeline_fit_hygiene_and_q3",
+     "text": "Open your contacts, companies and deals. How many records have no owner?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have no idea, and I'm a little afraid to check",
+       "score": 1
+      },
+      {
+       "label": "Plenty, including open deals and signed contracts",
+       "score": 2
+      },
+      {
+       "label": "Some, mostly old imports and form fills",
+       "score": 3
+      },
+      {
+       "label": "A handful, and someone fixes them when they notice",
+       "score": 4
+      },
+      {
+       "label": "Close to zero, because a workflow assigns owners and a weekly view flags any gap",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "pipeline_fit_hygiene_and_q4",
+     "text": "When did someone last clean up the pipeline by closing out dead deals, fixing close dates and merging duplicates?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Never, as far as I know",
+       "score": 1
+      },
+      {
+       "label": "More than six months ago, in a one-off push",
+       "score": 2
+      },
+      {
+       "label": "Once a quarter, usually the week before a board meeting",
+       "score": 3
+      },
+      {
+       "label": "Every month, by one person",
+       "score": 4
+      },
+      {
+       "label": "Every week, as part of each rep's routine and the pipeline review",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Nobody can say what is in your pipeline",
+     "text": "Stages that don't match how you sell, deals parked for a month and records with no owner all add up to a pipeline you can't read. When I audit a portal, these are the first things I look for. Every one of them is a daily habit, and every one of them is fixable.",
+     "steps": [
+      "Rewrite your deal stages to match the last 10 deals you actually closed",
+      "Assign an owner to every open deal and contract this week",
+      "Close out or re-date every deal stuck in one stage for 30 days or more"
+     ]
+    },
+    "mid": {
+     "headline": "Turn cleanup into a routine",
+     "text": "Your pipeline gets cleaned, but in bursts. Between those bursts, stalled deals and missing owners pile back up and the forecast slides with them. A weekly habit costs less than a quarterly rescue.",
+     "steps": [
+      "Add written exit criteria to every deal stage",
+      "Build a saved view of stalled deals and review it in every pipeline meeting",
+      "Set up a workflow that assigns an owner to every new record"
+     ]
+    },
+    "high": {
+     "headline": "Lock the pipeline in",
+     "text": "Your stages fit, owners are assigned and cleanup happens on a schedule. Now make it hard to break, so the pipeline holds when the person who built it is on vacation.",
+     "steps": [
+      "Make key properties required at each stage so reps can't skip them",
+      "Add stage-age alerts so a deal gets attention before it hits 30 days",
+      "Document the pipeline rules for every new hire"
+     ]
+    }
+   }
+  },
+  {
+   "id": "data_flow_between_tools",
+   "name": "Data Flow Between Tools",
+   "questions": [
+    {
+     "id": "manualhours",
+     "type": "number",
+     "text": "How many hours a week does your team spend moving data by hand between HubSpot and other tools, counting exports, re-keying and spreadsheet uploads?",
+     "hint": "Add it up across everyone. 0 hours scores full marks, each hour takes 10 points off, and 10 or more scores zero. We multiply by 52 weeks for a yearly figure and divide by a 40-hour week to show it in work weeks.",
+     "suffix": "hours/week",
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "default": 3,
+     "normalize_formula": "Math.max(0, 100 - x * 10)"
+    },
+    {
+     "id": "data_flow_between_tools_q2",
+     "text": "When HubSpot and your billing, ERP, support or spreadsheet data disagree, what happens?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "HubSpot is an island and we can't tell which system is right",
+       "score": 1
+      },
+      {
+       "label": "Some tools are connected, nobody owns the connections, and some broke without anyone noticing",
+       "score": 2
+      },
+      {
+       "label": "The key tools are connected and we sort out conflicts case by case",
+       "score": 3
+      },
+      {
+       "label": "They are connected and every key field has a known source of truth",
+       "score": 4
+      },
+      {
+       "label": "The source of truth is documented and someone gets an alert the moment a sync fails",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "data_flow_between_tools_q3",
+     "text": "When a deal closes, how does the customer get to onboarding, delivery or billing?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Someone emails or messages the details over",
+       "score": 1
+      },
+      {
+       "label": "A rep fills in a form or spreadsheet and ops re-keys it",
+       "score": 2
+      },
+      {
+       "label": "Partly automated, with manual fixes most weeks",
+       "score": 3
+      },
+      {
+       "label": "An automated handoff that needs a manual fix now and then",
+       "score": 4
+      },
+      {
+       "label": "An automated handoff with required fields at close, so nobody has to chase anything",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Someone is paying for this by hand",
+     "text": "When someone on your team is copying data between tools every week, you are paying for HubSpot and paying a person to work around it. The hours above are what that costs you. It is also where errors get into your reports.",
+     "steps": [
+      "List every place data moves by hand and who does it",
+      "Pick the one that eats the most hours and connect it first",
+      "Decide which system owns each key field, like company name, contract value and renewal date"
+     ]
+    },
+    "mid": {
+     "headline": "Give every connection an owner",
+     "text": "Your key tools talk to each other, but conflicts still get sorted by whoever notices them. When a sync breaks quietly, the cost shows up weeks later in a report nobody trusts.",
+     "steps": [
+      "Write down the source of truth for every field that syncs",
+      "Name one owner for each integration",
+      "Add required fields at closed won so the handoff carries everything delivery needs"
+     ]
+    },
+    "high": {
+     "headline": "Watch the pipes",
+     "text": "Data moves on its own and everyone knows which system is right. Keep it that way by catching failures before your team does.",
+     "steps": [
+      "Set alerts for failed syncs and review them weekly",
+      "Audit your integrations every time you add or retire a tool",
+      "Track manual data hours each quarter so creep shows up early"
+     ]
+    }
+   }
+  },
+  {
+   "id": "list_and_sequence_health",
+   "name": "List and Sequence Health",
+   "questions": [
+    {
+     "id": "list_and_sequence_health_q1",
+     "text": "Look at the sequences running right now. Who are they sending to?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I don't know which sequences are active",
+       "score": 1
+      },
+      {
+       "label": "Old static lists nobody has refreshed in months",
+       "score": 2
+      },
+      {
+       "label": "Mostly current lists, with some contacts that went cold or bounced",
+       "score": 3
+      },
+      {
+       "label": "Active lists with bounces and unsubscribes removed",
+       "score": 4
+      },
+      {
+       "label": "Active lists built on the qualified lead criteria, with fit and engagement checked before anyone is enrolled",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "list_and_sequence_health_q2",
+     "text": "How much of your team's outbound email is tracked and logged in HubSpot?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Almost none, reps send from their own inbox",
+       "score": 1
+      },
+      {
+       "label": "Some reps have tracking turned on and some don't",
+       "score": 2
+      },
+      {
+       "label": "Most of it is logged, and tracking settings vary by rep",
+       "score": 3
+      },
+      {
+       "label": "Tracking and logging are on for every rep and checked at onboarding",
+       "score": 4
+      },
+      {
+       "label": "On for everyone, and a report flags any rep whose activity stops logging",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your sequences are talking to nobody",
+     "text": "Sequences running to cold lists and emails with no tracking mean your team is working hard and HubSpot can't see any of it. You lose the activity history, and you lose the chance to learn which messages book meetings.",
+     "steps": [
+      "Pause every sequence until you know who it is sending to",
+      "Turn on tracking and logging for every rep this week",
+      "Rebuild your main outbound list as an active list with bounces and unsubscribes filtered out"
+     ]
+    },
+    "mid": {
+     "headline": "Tie your lists to your definition",
+     "text": "Your lists are mostly current and most email gets logged. The gap is fit. If a sequence enrolls people who don't match your qualified lead definition, reps spend time on contacts who will never buy.",
+     "steps": [
+      "Add your qualifying properties as filters on every sequence list",
+      "Standardize tracking settings across the whole team",
+      "Review reply and meeting rates by sequence every month and retire the weak ones"
+     ]
+    },
+    "high": {
+     "headline": "Keep the lists clean as volume grows",
+     "text": "Your sequences go to the right people and every touch is logged. Hold that standard as the team and the database grow.",
+     "steps": [
+      "Build a report that flags reps with no logged activity for 3 days",
+      "Archive contacts with no engagement in 12 months",
+      "Check new list imports against your definition before anyone sequences them"
+     ]
+    }
+   }
+  },
+  {
+   "id": "reporting_trust",
+   "name": "Reporting Trust",
+   "questions": [
+    {
+     "id": "reporting_trust_q1",
+     "text": "Your CEO asks for your actual close rate right now. What do you do?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Guess",
+       "score": 1
+      },
+      {
+       "label": "Build it in a spreadsheet from exports, which takes most of a day",
+       "score": 2
+      },
+      {
+       "label": "Pull a HubSpot report and then explain why the number is off",
+       "score": 3
+      },
+      {
+       "label": "Pull a HubSpot report I mostly trust",
+       "score": 4
+      },
+      {
+       "label": "Open a dashboard the whole leadership team already uses and trusts",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "reporting_trust_q2",
+     "text": "In your pipeline review, whose numbers does the room work from?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Each rep brings their own spreadsheet",
+       "score": 1
+      },
+      {
+       "label": "HubSpot is open, and we talk through deals from memory",
+       "score": 2
+      },
+      {
+       "label": "A HubSpot dashboard, with regular arguments about whether it is right",
+       "score": 3
+      },
+      {
+       "label": "A HubSpot dashboard, and every dispute gets traced back to a specific record",
+       "score": 4
+      },
+      {
+       "label": "A HubSpot dashboard, and nobody keeps a side spreadsheet anymore",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "reporting_trust_q3",
+     "text": "How many of your HubSpot reports and dashboards would you put your name on?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "None, I don't know who built most of them",
+       "score": 1
+      },
+      {
+       "label": "A few, and I'd still check them by hand first",
+       "score": 2
+      },
+      {
+       "label": "About half",
+       "score": 3
+      },
+      {
+       "label": "Most of them, and the ones we don't trust are labeled",
+       "score": 4
+      },
+      {
+       "label": "Every active one, because we archive any report nobody owns",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your reports might be lying to you",
+     "text": "If the data going in is inconsistent, everything coming out is fiction. When leadership works from spreadsheets and memory, decisions get made on numbers nobody can defend. Fix the inputs in the sections above first, then rebuild the reports.",
+     "steps": [
+      "Pick the 3 numbers leadership asks for most, like close rate, pipeline value and win rate by source",
+      "Build one HubSpot dashboard with only those 3 and name its owner",
+      "Retire every side spreadsheet that tracks the same numbers"
+     ]
+    },
+    "mid": {
+     "headline": "Trace every argument to a record",
+     "text": "HubSpot is in the room, but people still argue about the numbers. Every argument points at a specific record or a specific habit. Treat each one as a fix, and the arguments get shorter every week.",
+     "steps": [
+      "When a number gets challenged, find the records behind it and fix the cause",
+      "Label any report you don't trust yet so nobody uses it by accident",
+      "Archive reports with no owner"
+     ]
+    },
+    "high": {
+     "headline": "Your portal keeps your word",
+     "text": "Your team works from HubSpot and trusts what it says. This is what a system that keeps the promise looks like when you are not in every conversation. Protect it.",
+     "steps": [
+      "Review dashboard ownership every quarter",
+      "Add a short data check to every pipeline review",
+      "Rerun this score every 6 months and compare it against today"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "annual-manual-hours",
+   "label": "Hours a year your team spends moving data by hand",
+   "format": "hours",
+   "formula": "manualhours * 52",
+   "show_in_result": true
+  },
+  {
+   "id": "manual-work-weeks",
+   "label": "40-hour work weeks a year spent on manual data moves",
+   "format": "decimal",
+   "formula": "manualhours * 52 / 40",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which seat are you in?",
+  "answers": [
+   {
+    "label": "CEO or founder",
+    "tag": "ceo_founder"
+   },
+   {
+    "label": "VP Sales or sales leader",
+    "tag": "sales_leader"
+   },
+   {
+    "label": "Marketing leader",
+    "tag": "marketing_leader"
+   },
+   {
+    "label": "RevOps or HubSpot admin",
+    "tag": "revops_admin"
+   },
+   {
+    "label": "Operations or finance leader",
+    "tag": "ops_finance"
+   }
+  ]
+ }
+}
