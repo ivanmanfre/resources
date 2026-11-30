@@ -1,5 +1,5 @@
 # Resource smoke failures
 
-Deploy: 01af5462a504fe8d582e3ca17156fcc82e405bf7 at 2026-11-28T19:41:12.073Z
+Deploy: 7968aa07137e0860cd002bb04ac03aa828bb6bfb at 2026-11-30T18:56:28.538Z
 
-- aiden-felz-19-assessment: data.json HTTP 404
+- andrej-slabinsky-f0-assessment: data.json HTTP 404
