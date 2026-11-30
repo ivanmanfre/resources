@@ -1,0 +1,637 @@
+{
+ "slug": "andrej-slabinsky-f0-assessment",
+ "title": "GEO Pilot Approval Template Score",
+ "subtitle": "Scores your GEO pilot case part by part against an approval template: scope, buyer questions, AI baseline, budget and time frame, qualified lead definition and who decides.",
+ "brand": {
+  "accent": "#e7e7e7",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "scope_one_priority_servi",
+   "name": "Scope: one priority service and one market",
+   "questions": [
+    {
+     "id": "scope_one_priority_servi_q1",
+     "text": "Can you name the one service this pilot is for?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We would run the pilot on the whole company and every service we offer",
+       "score": 1
+      },
+      {
+       "label": "We have a shortlist of three or four services and haven't picked one",
+       "score": 2
+      },
+      {
+       "label": "We picked one service, but nobody has checked its margin or demand",
+       "score": 3
+      },
+      {
+       "label": "We picked one service because it has the best margin and buyers ask for it",
+       "score": 4
+      },
+      {
+       "label": "One service is named in writing, with its margin, average deal size and the reason it beats the others",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "scope_one_priority_servi_q2",
+     "text": "Can you name the one market the pilot targets?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We would target anyone who might buy",
+       "score": 1
+      },
+      {
+       "label": "We sell in several countries and industries and would test all of them",
+       "score": 2
+      },
+      {
+       "label": "We picked a country, but not the industry or company size of the buyer",
+       "score": 3
+      },
+      {
+       "label": "We picked a country and an industry where we already have clients",
+       "score": 4
+      },
+      {
+       "label": "One market is defined by country, industry and company size, and we have proven results there to point to",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "scope_one_priority_servi_q3",
+     "text": "Can you write down why a buyer should invest in this service at all, and why they should choose your company?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We would talk about why we are good and assume the service sells itself",
+       "score": 1
+      },
+      {
+       "label": "We can explain why we are good, but never wrote down why the service is worth buying",
+       "score": 2
+      },
+      {
+       "label": "Both arguments are in our sales deck, but our service page makes only the second one",
+       "score": 3
+      },
+      {
+       "label": "Our service page makes both arguments, without numbers",
+       "score": 4
+      },
+      {
+       "label": "Our service page makes both arguments with client results, and a buyer could use it to win internal agreement without us in the room",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your pilot has no service to point at yet",
+     "text": "A buyer asks AI to recommend providers for one service in one market. If your pilot covers the whole company, you can't measure whether AI started to recommend you for anything. I start every project with business strategy. Which clients are worth attracting, and which service brings the most commercial potential?",
+     "steps": [
+      "List your services with margin and average deal size next to each one",
+      "Pick the one service where you already have proven results and buyers ask for it",
+      "Write the market as country, industry and company size in one sentence",
+      "Write two short paragraphs, one on why a buyer should invest in this service and one on why they should choose you"
+     ]
+    },
+    "mid": {
+     "headline": "You picked a service. Now prove it was the right one",
+     "text": "You have a direction, and the person who approves the budget will ask why this service and this market. Put the numbers next to the choice before you present it. Then check whether your service page makes both sales, the case for the service and the case for your company.",
+     "steps": [
+      "Add margin, deal size and number of existing clients next to the chosen service",
+      "Write down the one or two services you rejected and why",
+      "Read your service page as a buyer who has to convince a CFO, and mark what is missing"
+     ]
+    },
+    "high": {
+     "headline": "Your scope is ready to defend",
+     "text": "You have one service, one market and a page that sells both the category and your company. Keep the scope this narrow for the whole pilot. If you add a second service halfway, you can no longer compare before and after.",
+     "steps": [
+      "Put the scope sentence on the first page of the approval document",
+      "Note which services you would add after the pilot and leave them out of this one"
+     ]
+    }
+   }
+  },
+  {
+   "id": "the_buyer_questions_you_",
+   "name": "The buyer questions you would test",
+   "questions": [
+    {
+     "id": "the_buyer_questions_you__q1",
+     "text": "Do you have the questions buyers would ask ChatGPT, Claude, Gemini, Perplexity or Google AI Mode before they hire a firm like yours?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No, we would start from our SEO keyword list",
+       "score": 1
+      },
+      {
+       "label": "We have a few guesses from the team",
+       "score": 2
+      },
+      {
+       "label": "We have a list written from how we think buyers talk",
+       "score": 3
+      },
+      {
+       "label": "We have a list built from sales calls and client emails",
+       "score": 4
+      },
+      {
+       "label": "We have a written list of 20 or more prompts from real sales calls, each tagged by service, market and buying stage",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "the_buyer_questions_you__q2",
+     "text": "How many of those questions are decision-stage questions, like comparisons, alternatives, pricing or 'who should I hire'?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "None, our list is educational questions like 'what is X'",
+       "score": 1
+      },
+      {
+       "label": "A few, mixed into a long list of general questions",
+       "score": 2
+      },
+      {
+       "label": "About half of them",
+       "score": 3
+      },
+      {
+       "label": "Most of them, with some general questions for context",
+       "score": 4
+      },
+      {
+       "label": "The test set is built around 'recommend providers for' prompts, comparisons and pricing questions for the one service and market",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "the_buyer_questions_you__q3",
+     "text": "Do your test questions cover the buyer's internal sale, the question of whether this service is worth paying for at all?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have never thought about that side",
+       "score": 1
+      },
+      {
+       "label": "We know buyers struggle to get internal agreement, but our questions ignore it",
+       "score": 2
+      },
+      {
+       "label": "We have one or two questions about whether the service pays off",
+       "score": 3
+      },
+      {
+       "label": "Our list includes questions a buyer would ask to justify the budget internally",
+       "score": 4
+      },
+      {
+       "label": "Our list covers both sales, why invest in this service and why choose this provider, and we can show which prompt belongs to which",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You don't know what your buyers ask AI",
+     "text": "Your keyword list shows what people type into Google. Buyers ask ChatGPT and Perplexity longer questions, like who to hire for a specific problem in a specific market, and they compare providers before they call anyone. Without those questions you have nothing to test.",
+     "steps": [
+      "Pull the questions buyers asked in your last ten sales calls",
+      "Rewrite each one as a prompt a buyer would type into an AI assistant",
+      "Tag each prompt by service, market and buying stage"
+     ]
+    },
+    "mid": {
+     "headline": "Your list needs more decision-stage questions",
+     "text": "General 'what is X' questions are answered everywhere already. The prompts that bring leads are comparisons, alternatives, pricing and requests to recommend providers. Move your test set toward those.",
+     "steps": [
+      "Cut educational prompts down to a few for context",
+      "Add prompts that ask AI to recommend providers for your service in your market",
+      "Add two or three prompts a buyer would use to justify the budget internally"
+     ]
+    },
+    "high": {
+     "headline": "Your test set covers both sales",
+     "text": "In the 6sense 2026 B2B Buyer Experience Report, 62.1% of B2B service buyers found internal agreement to invest harder than choosing a provider. Your list tests both questions. Freeze it before the pilot starts so the results stay comparable.",
+     "steps": [
+      "Freeze the prompt list and store it with a date",
+      "Write down which page on your site should answer each prompt"
+     ]
+    }
+   }
+  },
+  {
+   "id": "your_baseline_in_branded",
+   "name": "Your baseline in branded and unbranded AI answers",
+   "questions": [
+    {
+     "id": "your_baseline_in_branded_q1",
+     "text": "Have you checked what AI says when someone asks about your company by name?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Never checked",
+       "score": 1
+      },
+      {
+       "label": "Someone tried ChatGPT once and said it looked fine",
+       "score": 2
+      },
+      {
+       "label": "We checked one or two assistants and noted a few errors",
+       "score": 3
+      },
+      {
+       "label": "We checked the main assistants and wrote down what they get right and wrong about our services",
+       "score": 4
+      },
+      {
+       "label": "We have a dated record from ChatGPT, Claude, Gemini, Perplexity and Google AI Mode, with the sources each one cited",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_baseline_in_branded_q2",
+     "text": "When a buyer asks AI to recommend providers for your priority service in your market without naming you, do you know if you appear?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No idea",
+       "score": 1
+      },
+      {
+       "label": "I think we appear, but nobody has checked",
+       "score": 2
+      },
+      {
+       "label": "We tried a few prompts and saw we rarely appear",
+       "score": 3
+      },
+      {
+       "label": "We ran our test prompts and know how often we appear and which competitors take our place",
+       "score": 4
+      },
+      {
+       "label": "We have a dated baseline across all five assistants, with how often we are recommended, our position, and the competitors and sources that show up instead",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_baseline_in_branded_q3",
+     "text": "Could someone on your team repeat the same baseline in three months and compare it fairly?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No, we have nothing recorded to repeat",
+       "score": 1
+      },
+      {
+       "label": "We have screenshots, but no fixed prompt list",
+       "score": 2
+      },
+      {
+       "label": "We have a prompt list, but no record of the date or the assistant used",
+       "score": 3
+      },
+      {
+       "label": "We have a fixed prompt list and dated results we can run again",
+       "score": 4
+      },
+      {
+       "label": "We have a fixed prompt list, dated results, several runs per prompt because answers vary, and one person who owns the re-run",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You have no starting point to measure against",
+     "text": "Without a baseline, any change after six months is a guess, and the person who approves the budget will see that immediately. You can run your prompts through ChatGPT, Claude, Gemini, Perplexity and Google AI Mode in one afternoon and record what comes back.",
+     "steps": [
+      "Ask each assistant what it knows about your company by name and record the errors",
+      "Run your unbranded prompts and note whether you appear and who appears instead",
+      "Save the date, the assistant and the full answer for every prompt"
+     ]
+    },
+    "mid": {
+     "headline": "You checked, but you can't repeat it yet",
+     "text": "Answers vary from run to run, so one screenshot proves little. Once a colleague can repeat your baseline in three months and compare it line by line, your pilot becomes a measurement.",
+     "steps": [
+      "Fix the prompt list and give each prompt a number",
+      "Run each prompt several times and record how often you appear",
+      "Note the sources each assistant cites. They show where you lack independent evidence of credibility",
+      "Name one person who owns the re-run"
+     ]
+    },
+    "high": {
+     "headline": "Your baseline is ready for a before and after",
+     "text": "You know where you appear, where you are missing and which competitors take your place. Those competitors and the sources AI cites for them are your first work list.",
+     "steps": [
+      "Pick the three unbranded prompts with the most commercial value and set a target for each",
+      "Schedule the re-runs on the same dates as your review checkpoints"
+     ]
+    }
+   }
+  },
+  {
+   "id": "budget_and_time_frame",
+   "name": "Budget and time frame",
+   "questions": [
+    {
+     "id": "budget_and_time_frame_q1",
+     "text": "How is the pilot budget decided today?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "There is no budget, we would take it from whatever is left in marketing",
+       "score": 1
+      },
+      {
+       "label": "We have a number in mind, but nobody has approved it",
+       "score": 2
+      },
+      {
+       "label": "We have an approved number, but no split between research, website work and credibility building",
+       "score": 3
+      },
+      {
+       "label": "We have an approved budget split across research, website and content work, and independent credibility",
+       "score": 4
+      },
+      {
+       "label": "We have an approved budget split by part, with a payback target in new clients written next to it",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "budget_and_time_frame_q2",
+     "text": "How long does your pilot run before someone judges it?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We would judge it after the first month",
+       "score": 1
+      },
+      {
+       "label": "There is no end date, we would see how it goes",
+       "score": 2
+      },
+      {
+       "label": "Three months, with no checkpoint in between",
+       "score": 3
+      },
+      {
+       "label": "Six months, with one review point in the middle",
+       "score": 4
+      },
+      {
+       "label": "Six months or more, with dated checkpoints for changes in AI recommendations first and qualified leads later",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "budget",
+     "type": "number",
+     "text": "What total budget would you ask approval for, for the whole pilot?",
+     "hint": "Enter the full amount across all months, in your currency. Any number above zero scores full marks on this item. Zero means nothing is agreed yet.",
+     "suffix": "total",
+     "min": 0,
+     "max": 500000,
+     "step": 1000,
+     "default": 0,
+     "normalize_formula": "x > 0 ? 100 : 0"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Nobody has agreed what this pilot costs or when it ends",
+     "text": "A pilot without an approved budget and an end date gets judged after a month, often by someone who wasn't in the planning. AI recommendations take time to change. The Outfit7 team I wrote about reported measurable results after six months.",
+     "steps": [
+      "Write one total budget number and get it approved",
+      "Split it between research, website and content work, and independent credibility",
+      "Set a six-month window with a checkpoint at month three"
+     ]
+    },
+    "mid": {
+     "headline": "Connect the budget to the clients it has to bring",
+     "text": "Your number is in place. Write next to it how many new clients pay it back, using the break-even figure from this score. A decision maker approves a payback target faster than a cost line.",
+     "steps": [
+      "Copy the break-even client number from your result into the approval document",
+      "Add the month three checkpoint and what you expect to see by then"
+     ]
+    },
+    "high": {
+     "headline": "Your budget and timeline are ready for the approval meeting",
+     "text": "You have an approved budget, a split by part and a window long enough for AI recommendations to change. Decide now what you will do if the numbers move slower than planned.",
+     "steps": [
+      "Agree in advance what happens at month six if AI recommendations improved but leads are still low",
+      "Put the payback number on the same page as the budget"
+     ]
+    }
+   }
+  },
+  {
+   "id": "qualified_lead_definitio",
+   "name": "Qualified lead definition and who decides",
+   "questions": [
+    {
+     "id": "qualified_lead_definitio_q1",
+     "text": "How do you define a qualified lead from AI search for this pilot?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Any contact form or inquiry counts",
+       "score": 1
+      },
+      {
+       "label": "We would know it when we see it",
+       "score": 2
+      },
+      {
+       "label": "A lead from the right market, with no rule for company size or budget",
+       "score": 3
+      },
+      {
+       "label": "A written definition with market, company size and the service they ask about",
+       "score": 4
+      },
+      {
+       "label": "A written definition with market, company size, service, budget range and how we confirm the lead came from an AI recommendation",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "qualified_lead_definitio_q2",
+     "text": "Who signs off on this pilot and judges whether it worked?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Unclear, it depends who is in the meeting",
+       "score": 1
+      },
+      {
+       "label": "Marketing would run it and the partners would judge it later without agreed criteria",
+       "score": 2
+      },
+      {
+       "label": "One person decides, but has not seen the case yet",
+       "score": 3
+      },
+      {
+       "label": "One named person decides, has seen the case and knows what success means",
+       "score": 4
+      },
+      {
+       "label": "One named person signed off in writing on the lead definition and the payback target, and has the review dates in their calendar",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "dealvalue",
+     "type": "number",
+     "text": "What is one new client for this priority service worth to you in the first year?",
+     "hint": "Average first-year revenue from one client of this service, in your currency. Any number above zero scores full marks on this item. Zero means you can't name it yet.",
+     "suffix": "per client",
+     "min": 0,
+     "max": 1000000,
+     "step": 500,
+     "default": 0,
+     "normalize_formula": "x > 0 ? 100 : 0"
+    },
+    {
+     "id": "closerate",
+     "type": "number",
+     "text": "Out of 100 qualified leads for this service, how many become clients?",
+     "hint": "Use your real number from the last 12 months. Any number above zero scores full marks on this item. Zero means you don't track it.",
+     "suffix": "%",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 0,
+     "normalize_formula": "x > 0 ? 100 : 0"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You can't say what a good lead looks like, or who decides",
+     "text": "If any inquiry counts, the pilot looks like a success or a failure depending on who reads the numbers. Write the definition before the first lead arrives, and put one name next to the decision.",
+     "steps": [
+      "Write a qualified lead as market, company size, service and budget range",
+      "Add a 'How did you find us?' field to your contact form with AI assistants as an answer",
+      "Name the one person who signs off and judges the result"
+     ]
+    },
+    "mid": {
+     "headline": "Your definition exists. Get it signed",
+     "text": "One person decides, and that person has to agree on the lead definition and the payback target before the pilot starts. When agreement comes after the results, it usually turns into an argument.",
+     "steps": [
+      "Send the lead definition and break-even number to the decision maker for written approval",
+      "Put the review dates in their calendar now",
+      "Pull your close rate from the last 12 months if you entered a guess"
+     ]
+    },
+    "high": {
+     "headline": "Your pilot has an owner and a clear test",
+     "text": "You can show which leads came from AI recommendations and who will judge them. I would want to see exactly this case before I start a project with a client.",
+     "steps": [
+      "Check every new lead against the written definition each month",
+      "Share the lead count and the changes in AI recommendations in one short report at each checkpoint"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "breakeven-clients",
+   "label": "New clients the pilot must win to pay back its budget",
+   "format": "decimal",
+   "formula": "dealvalue > 0 ? budget / dealvalue : 0",
+   "show_in_result": true
+  },
+  {
+   "id": "breakeven-leads",
+   "label": "Qualified leads from AI search the pilot must bring to pay back its budget",
+   "format": "integer",
+   "formula": "dealvalue > 0 ? (closerate > 0 ? Math.ceil(budget / (dealvalue * closerate / 100)) : 0) : 0",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which seat are you in for this GEO pilot?",
+  "answers": [
+   {
+    "label": "Founder or managing partner of the firm",
+    "tag": "founder"
+   },
+   {
+    "label": "Head of marketing or growth",
+    "tag": "marketing_lead"
+   },
+   {
+    "label": "Business development or sales lead",
+    "tag": "bizdev_lead"
+   },
+   {
+    "label": "Outside adviser building the case for a client firm",
+    "tag": "outside_adviser"
+   }
+  ]
+ }
+}
