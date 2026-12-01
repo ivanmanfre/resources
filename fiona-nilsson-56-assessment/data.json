@@ -1,0 +1,661 @@
+{
+ "slug": "fiona-nilsson-56-assessment",
+ "title": "Venue CRM Pre-Renewal Question List: Are You Paying Twice?",
+ "subtitle": "Score your outcomes, owned features, manual work, stage owners and renewal decision before you pay again. Gaming promotions and legal compliance aren't scored.",
+ "brand": {
+  "accent": "#00cbc7",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "outcomes",
+   "name": "Outcomes",
+   "questions": [
+    {
+     "id": "outcomes_q1",
+     "text": "If your CEO, owner or board asked today what your venue needs to change through CRM, what could you give them?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "The platform's feature list or our notes from a demo",
+       "score": 1
+      },
+      {
+       "label": "A verbal answer that changes depending on who they ask",
+       "score": 2
+      },
+      {
+       "label": "A written goal, such as better customer experience, with no measure",
+       "score": 3
+      },
+      {
+       "label": "Written outcomes with measures that our leaders haven't agreed yet",
+       "score": 4
+      },
+      {
+       "label": "Written outcomes with measures, agreed by our leaders",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "outcomes_q2",
+     "text": "Go back to the result you used to justify your current CRM contract. What can you prove about it now?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody can find or remember a promised result",
+       "score": 1
+      },
+      {
+       "label": "We remember the promise and have never measured it",
+       "score": 2
+      },
+      {
+       "label": "Our only numbers are activity, such as emails sent or records added",
+       "score": 3
+      },
+      {
+       "label": "We have compared the result with its starting figure once",
+       "score": 4
+      },
+      {
+       "label": "Our leaders regularly compare the result with its starting figure and act on any gap",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "outcomes_q3",
+     "text": "Who has to answer for the ROI on your CRM spend?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody has been named",
+       "score": 1
+      },
+      {
+       "label": "The CRM administrator, because they run the platform",
+       "score": 2
+      },
+      {
+       "label": "A department manager with no authority over the other teams involved",
+       "score": 3
+      },
+      {
+       "label": "A named executive who hasn't reported on ROI during this contract",
+       "score": 4
+      },
+      {
+       "label": "A named executive who reports on ROI and has the authority to act on it",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You would struggle to defend this spend",
+     "text": "You need to know what your CRM spend is meant to change before you renew it. If your answer on ROI is the CRM administrator, you've got a problem. Agree the outcomes before anyone books another demo. Then give an executive responsibility for the return.",
+     "steps": [
+      "Write down the business changes you need, such as faster onboarding or more qualified leads",
+      "Record today's figure beside each change",
+      "Name the executive who will answer for ROI"
+     ]
+    },
+    "mid": {
+     "headline": "Your outcomes need stronger proof",
+     "text": "You have part of the case for renewal. Check for a missing measure, starting figure or accountable executive. You can count every email sent and record added without knowing what changed for the business. Get that answer in front of your leaders before they approve another contract.",
+     "steps": [
+      "Add a starting figure to every outcome that needs one",
+      "Compare the promised result with today's figure",
+      "Put CRM ROI on the next leadership agenda"
+     ]
+    },
+    "high": {
+     "headline": "You can take these outcomes to the boardroom",
+     "text": "You have a strong view of what your venue needs CRM to deliver. Use it to question every line of the renewal. I would still check your lowest answer here, because someone in the boardroom could ask about it.",
+     "steps": [
+      "Match each contract line to an agreed outcome",
+      "Flag every contract line that has no outcome",
+      "Book the next ROI review with the accountable executive"
+     ]
+    }
+   }
+  },
+  {
+   "id": "features_you_already_own",
+   "name": "Features You Already Own",
+   "questions": [
+    {
+     "id": "features_you_already_own_q1",
+     "text": "If you had to list every CRM feature your contract pays for today, where would you start?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We would have to ask the vendor what we bought",
+       "score": 1
+      },
+      {
+       "label": "We have an invoice that nobody can fully explain",
+       "score": 2
+      },
+      {
+       "label": "Our administrator could name most features from memory",
+       "score": 3
+      },
+      {
+       "label": "We have a full written list that nobody has checked for this renewal",
+       "score": 4
+      },
+      {
+       "label": "We have checked a full list against the contract for this renewal",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "features_you_already_own_q2",
+     "text": "What proof do you have that your teams use the features you pay for?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "None, because we have never checked",
+       "score": 1
+      },
+      {
+       "label": "A few people have told us they use the CRM",
+       "score": 2
+      },
+      {
+       "label": "Login counts, with no record of the features people use",
+       "score": 3
+      },
+      {
+       "label": "Usage by feature, with no decision on the unused ones",
+       "score": 4
+      },
+      {
+       "label": "Usage by feature for this contract, with a use-or-drop decision on any unused ones",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "features_you_already_own_q3",
+     "text": "When a team last wanted a new CRM feature, what did you do first?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Asked the vendor for a demo or a price",
+       "score": 1
+      },
+      {
+       "label": "Added it to a wish list without asking what needed to change",
+       "score": 2
+      },
+      {
+       "label": "Asked the administrator to look for something similar",
+       "score": 3
+      },
+      {
+       "label": "Defined the outcome, then checked the features we own",
+       "score": 4
+      },
+      {
+       "label": "Defined the outcome, agreed the process and its owner, then checked the features we own",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You may be paying for features nobody uses",
+     "text": "You can't judge the next feature until you understand the capability you already own. An exciting demo makes it easy to grow a wish list, so pause new requests for now. Get the contract out and check each line with the people who use the platform.",
+     "steps": [
+      "List every paid feature in the contract",
+      "Request usage by feature for the current contract",
+      "Pause new feature requests during the check"
+     ]
+    },
+    "mid": {
+     "headline": "You only know part of what you own",
+     "text": "You have a start, but you could still be paying for features your teams never use. Someone can log in every day and use very little of the platform. Ask why they leave a feature alone before you drop it. They may need training, or your leaders may need to agree the process.",
+     "steps": [
+      "Mark each paid feature as used, unused or unknown",
+      "Ask each team why it leaves paid features unused",
+      "Give each unused feature a decision owner"
+     ]
+    },
+    "high": {
+     "headline": "You know the capability you own",
+     "text": "You have strong evidence to take into the renewal talks. Use it to question the cost of any feature your teams don't need. Keep asking for an outcome, an agreed process and an owner before you look at anything new.",
+     "steps": [
+      "Bring the feature usage list to the renewal meeting",
+      "Request a price that excludes any features you plan to drop",
+      "Require an outcome, process and owner for each new feature request"
+     ]
+    }
+   }
+  },
+  {
+   "id": "manual_work",
+   "name": "Manual Work",
+   "questions": [
+    {
+     "id": "manual_work_q1",
+     "text": "If your teams lost their customer spreadsheets tomorrow, what would happen?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We couldn't run our daily customer work",
+       "score": 1
+      },
+      {
+       "label": "At least one team couldn't do a regular customer task",
+       "score": 2
+      },
+      {
+       "label": "Teams could serve customers, but leaders would lose regular reports",
+       "score": 3
+      },
+      {
+       "label": "We would lose a few one-off checks that we could redo in the CRM",
+       "score": 4
+      },
+      {
+       "label": "Our customer work and reports would continue in the CRM",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "manual_work_q2",
+     "text": "What do you know about why your teams do customer work outside the CRM?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have never asked or checked",
+       "score": 1
+      },
+      {
+       "label": "People blame the platform, and nobody has checked the process or training",
+       "score": 2
+      },
+      {
+       "label": "We know some causes, but nobody owns the fixes",
+       "score": 3
+      },
+      {
+       "label": "We know the cause of each workaround, but only some fixes have an owner",
+       "score": 4
+      },
+      {
+       "label": "Each workaround has a known cause, an owner and a fix date, or we checked and found none",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "manualhours",
+     "type": "number",
+     "text": "In a normal week, how many hours do your staff spend on manual work your CRM was supposed to replace?",
+     "hint": "Count spreadsheets and repeat data entry across all teams. Replace the starting figure with your own, and enter 0 only if you have checked. A total of 0 hours scores 100, with an even drop to a score of 0 at 40 hours or more. Your yearly results use 52 weeks.",
+     "suffix": "hours per week",
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "default": 10,
+     "normalize_formula": "Math.max(0, 100 - x * 100 / 40)"
+    },
+    {
+     "id": "hourlycost",
+     "type": "number",
+     "text": "What does one hour of that manual work cost your venue, including wages and other employment costs?",
+     "hint": "Use the average for the people doing the work, in your local currency. Replace the starting figure with your own, or enter 0 if you have no manual hours. A more expensive hour scores lower. A cost of 0 scores 100, and each extra 1 in hourly cost takes off 1 point, down to a score of 0 at 100 or more.",
+     "suffix": "per hour",
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "default": 40,
+     "normalize_formula": "Math.max(0, 100 - x)"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Chances are, you're paying twice",
+     "text": "You pay for the platform and the manual work it was supposed to replace. Find out why your people need each workaround before you renew. Check the process, ownership and training first. You won't fix those gaps by paying another year of licence fees.",
+     "steps": [
+      "List every customer spreadsheet and workaround by team",
+      "Record the weekly hours your staff spend on each one",
+      "Choose the workaround with the most hours to fix first"
+     ]
+    },
+    "mid": {
+     "headline": "Check your second CRM bill before you renew",
+     "text": "You still have manual work to cut or causes to understand. Go through each workaround with the people who do it. They may need training, or they may be waiting for a leader to agree the process. Put a name and date on each fix, then count the hours again.",
+     "steps": [
+      "Ask staff why they need each workaround",
+      "Give every fix an owner and a date",
+      "Recount the weekly hours before the renewal meeting"
+     ]
+    },
+    "high": {
+     "headline": "You have a strong grip on manual work",
+     "text": "You scored well here, so check your figures with the people who do the work. A leader may never see a spreadsheet saved on someone's desktop. Put any remaining yearly cost beside the licence fee when you make your renewal decision.",
+     "steps": [
+      "Check the weekly hours with someone from each team",
+      "Add the yearly manual cost to the renewal paper",
+      "Review each new customer spreadsheet with the stage owner"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stage_owners",
+   "name": "Stage Owners",
+   "questions": [
+    {
+     "id": "stage_owners_q1",
+     "text": "From first enquiry to return visit, who is accountable for the process at each customer stage?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have never agreed what the stages are",
+       "score": 1
+      },
+      {
+       "label": "We left the CRM administrator to define and manage the stages",
+       "score": 2
+      },
+      {
+       "label": "Departments are listed against the stages, with no named people",
+       "score": 3
+      },
+      {
+       "label": "Some stages have a named owner, but at least one has nobody",
+       "score": 4
+      },
+      {
+       "label": "Every stage has one named person who has accepted responsibility for its process and result",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "stage_owners_q2",
+     "text": "When a customer complains about being passed between teams, what usually happens next?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Each team explains why it wasn't their responsibility",
+       "score": 1
+      },
+      {
+       "label": "Customer service apologises, and nobody looks at the handover",
+       "score": 2
+      },
+      {
+       "label": "A manager resolves the complaint without changing the handover",
+       "score": 3
+      },
+      {
+       "label": "The teams change the handover, but nobody checks the result",
+       "score": 4
+      },
+      {
+       "label": "A named owner fixes the handover and checks that the change worked",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "stage_owners_q3",
+     "text": "If two departments disagree about how a customer stage should work, who can settle it?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody, so each department keeps its own process",
+       "score": 1
+      },
+      {
+       "label": "The CRM administrator, who chooses what to build",
+       "score": 2
+      },
+      {
+       "label": "A stage owner can suggest an answer that either department can ignore",
+       "score": 3
+      },
+      {
+       "label": "An executive settles it, because the stage owner has no authority to decide",
+       "score": 4
+      },
+      {
+       "label": "The stage owner decides, with agreed authority and executive support",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your customers may be managing your handovers",
+     "text": "Without clear owners, your teams can pass a customer around while everyone explains why it wasn't their responsibility. That is a terrible customer experience. You can't ask your CRM administrator to fix a process your leaders never agreed. Name the stage owners and give them authority before you configure anything else.",
+     "steps": [
+      "Write down each customer stage from first enquiry to return visit",
+      "Name one accountable person for each stage",
+      "Give each owner written authority over their stage"
+     ]
+    },
+    "mid": {
+     "headline": "Check the authority behind each owner's name",
+     "text": "You have some ownership in place, so look at the handovers next. Your customers can still get stuck between teams when nobody has the authority to settle a disagreement. Give your stage owners clear decisions to make and an executive who will support them. Use a recent handover complaint to find the gaps.",
+     "steps": [
+      "Trace a recent handover complaint through every team involved",
+      "Name an owner for any stage without one",
+      "Agree the decisions each stage owner can make alone"
+     ]
+    },
+    "high": {
+     "headline": "Your stage owners can lead the process",
+     "text": "You have strong ownership across your customer stages. Ask each owner what result they need and how their process should work. Then ask your CRM team how the platform can support it. Check the handovers together before you agree any changes to the contract.",
+     "steps": [
+      "Walk through every customer handover with the stage owners",
+      "Ask each owner for the result they need during the next contract",
+      "Check the result of your latest handover change"
+     ]
+    }
+   }
+  },
+  {
+   "id": "the_renewal_decision",
+   "name": "The Renewal Decision",
+   "questions": [
+    {
+     "id": "the_renewal_decision_q1",
+     "text": "How prepared are you for the last date you can change or end your CRM contract before it renews?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody here knows the date",
+       "score": 1
+      },
+      {
+       "label": "Someone knows the date, but our leaders don't",
+       "score": 2
+      },
+      {
+       "label": "Our leaders know the date but haven't booked a review before it",
+       "score": 3
+      },
+      {
+       "label": "We have booked a review before the date, but nobody is preparing the evidence",
+       "score": 4
+      },
+      {
+       "label": "We have booked a review before the date, and named people are preparing the evidence",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "the_renewal_decision_q2",
+     "text": "If you had to defend the renewal today, what would you base your case on?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have always renewed, or leaving feels too hard",
+       "score": 1
+      },
+      {
+       "label": "A vendor demo, discount or list of new features",
+       "score": 2
+      },
+      {
+       "label": "Staff opinions about the platform",
+       "score": 3
+      },
+      {
+       "label": "Evidence on some of our outcomes, feature use, manual work and stage ownership",
+       "score": 4
+      },
+      {
+       "label": "Evidence on all four areas, including any gaps we still need to fix",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "the_renewal_decision_q3",
+     "text": "If you renew, what will the leader who signs off the spend still be responsible for?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We haven't agreed anything, or the administrator takes over",
+       "score": 1
+      },
+      {
+       "label": "Approving invoices and hearing about major system problems",
+       "score": 2
+      },
+      {
+       "label": "Receiving CRM updates, with no decisions to make",
+       "score": 3
+      },
+      {
+       "label": "Making customer strategy decisions only when a team raises a problem",
+       "score": 4
+      },
+      {
+       "label": "Setting customer priorities, settling team conflicts and reviewing results on agreed dates",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You are at risk of renewing by default",
+     "text": "You don't have a strong enough case to sign yet, even if the vendor offers a discount. Find the last date you can change the contract and put a leader in charge of the decision. Leaders can delegate the platform work while they keep responsibility for the strategy. Agree that before anyone signs.",
+     "steps": [
+      "Find the last date to change or end the contract",
+      "Name the leader responsible for the renewal decision",
+      "Book the renewal review ahead of the contract deadline"
+     ]
+    },
+    "mid": {
+     "headline": "Your renewal case still has gaps",
+     "text": "You have part of a case, so find the missing evidence before you sign. Review your outcomes, feature use, manual work and stage ownership in the same meeting. Ask the leader approving the spend what they will own afterwards. If they plan to hand the strategy to the administrator, resolve that first.",
+     "steps": [
+      "Assign a person to each missing piece of evidence",
+      "Compare the costs of renewing, reducing and leaving the contract",
+      "Write down the approving leader's responsibilities after renewal"
+     ]
+    },
+    "high": {
+     "headline": "You are ready to make a decision you can defend",
+     "text": "You have strong preparation and leadership behind this decision. Check any low scores in the other four areas before you sign. I would put the agreed outcomes and owners beside the contract so your leaders can see what they need to do next. Software was never the strategy, and your leaders still own that work after renewal.",
+     "steps": [
+      "Record the reasons for your decision in the renewal paper",
+      "Attach the agreed outcomes and owners to that paper",
+      "Set the first results review date for the approving leader"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "second-crm-bill",
+   "label": "Your second CRM bill (yearly staff cost of manual work)",
+   "format": "currency",
+   "formula": "manualhours * hourlycost * 52",
+   "show_in_result": true
+  },
+  {
+   "id": "yearly-manual-hours",
+   "label": "Staff hours spent on that manual work each year",
+   "format": "hours",
+   "formula": "manualhours * 52",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which role is closest to yours in your venue?",
+  "answers": [
+   {
+    "label": "CEO, owner or general manager",
+    "tag": "executive"
+   },
+   {
+    "label": "Marketing, membership or loyalty leader",
+    "tag": "marketing"
+   },
+   {
+    "label": "Operations or customer service leader",
+    "tag": "operations"
+   },
+   {
+    "label": "Finance or IT leader",
+    "tag": "finance-it"
+   },
+   {
+    "label": "CRM owner or administrator",
+    "tag": "crm-owner"
+   }
+  ]
+ }
+}
