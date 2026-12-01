@@ -1,0 +1,657 @@
+{
+ "slug": "veljko-nikolic-a5-assessment",
+ "title": "Website Trust Checklist Score",
+ "subtitle": "Score your live site on clarity, proof, pricing, contact and choice to find what visitors must take on trust; the result is not legal clearance.",
+ "brand": {
+  "accent": "#64e54f",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "clarity_beyond_the_corpo",
+   "name": "Clarity Beyond the Corporate Act",
+   "questions": [
+    {
+     "id": "clarity_beyond_the_corpo_q1",
+     "text": "Open your live homepage on your phone. What could a stranger repeat back from the first screen, before scrolling?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "A slogan that would also fit a competitor",
+       "score": 1
+      },
+      {
+       "label": "Our industry, with no clue what we sell",
+       "score": 2
+      },
+      {
+       "label": "What we sell, but they would have to guess who it is for",
+       "score": 3
+      },
+      {
+       "label": "What we sell and who it is for, but the next step is unclear",
+       "score": 4
+      },
+      {
+       "label": "What we sell, who it is for and the next step, confirmed by asking real strangers",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "clarity_beyond_the_corpo_q2",
+     "text": "Cover your logo and read your About page aloud. How much of it could only be about your business?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "A competitor could publish all of it unchanged",
+       "score": 1
+      },
+      {
+       "label": "Our name, location or founding date is the only specific detail",
+       "score": 2
+      },
+      {
+       "label": "We name our people or our work, surrounded by generic corporate copy",
+       "score": 3
+      },
+      {
+       "label": "We name our people and specific work, but a few lines could belong to anyone",
+       "score": 4
+      },
+      {
+       "label": "Every section has people, work or opinions that belong only to us",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "clarity_beyond_the_corpo_q3",
+     "text": "Pick the strongest promise on your homepage. What does a visitor find when they look for what it includes and where it ends?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "The same promise repeated in different words",
+       "score": 1
+      },
+      {
+       "label": "A form or call they must complete to learn what is included",
+       "score": 2
+      },
+      {
+       "label": "A list of what we offer, with no limits or exclusions",
+       "score": 3
+      },
+      {
+       "label": "What is included, with limits and exclusions on a separate page",
+       "score": 4
+      },
+      {
+       "label": "What is included, the limits and the exclusions beside the promise",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Strangers have to guess what you sell",
+     "text": "\"Hey, I'm XYZ, I'd love to connect\" tells me nothing about the person writing. A homepage slogan that fits any competitor leaves your buyer with the same problem. As a designer, I'd fix the words on that first screen before touching an animation. You can start today, because ambition doesn't need a calendar invitation.",
+     "steps": [
+      "Write one first-screen sentence naming your offer and buyer",
+      "Replace one generic About paragraph with a specific story from your work",
+      "List the limits of your main offer beside its promise"
+     ]
+    },
+    "mid": {
+     "headline": "Buyers get the offer but still guess at the details",
+     "text": "A visitor can work out some of what you do, then has to fill in the gaps about fit or scope. People who notice details will see those gaps. I'd keep your personality in the copy and put the missing facts right next to your strongest promise.",
+     "steps": [
+      "Ask five strangers to describe your offer after seeing the first screen",
+      "Move exclusions next to your main promise",
+      "Cut every About line a competitor could publish unchanged"
+     ]
+    },
+    "high": {
+     "headline": "Strangers can explain your offer and its limits",
+     "text": "Visitors can repeat what you sell and recognize the people behind it. I'd protect that during your next redesign. Show the new version to someone who has never seen your business, and check that they still understand the offer.",
+     "steps": [
+      "Test the first screen on a phone after every redesign",
+      "Compare your published scope with your latest agreement or product terms",
+      "Save the exact words strangers use to describe your offer"
+     ]
+    }
+   }
+  },
+  {
+   "id": "proof_a_stranger_can_che",
+   "name": "Proof a Stranger Can Check",
+   "questions": [
+    {
+     "id": "proof_a_stranger_can_che_q1",
+     "text": "Take the boldest result or quality claim on your live site. What could a skeptical visitor check in the next two minutes?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing, and we could not produce the evidence today either",
+       "score": 1
+      },
+      {
+       "label": "Nothing on the site, although we have evidence in private files",
+       "score": 2
+      },
+      {
+       "label": "A name, logo or image, with no detail behind the claim",
+       "score": 3
+      },
+      {
+       "label": "A page explaining the claim, with its date or source missing",
+       "score": 4
+      },
+      {
+       "label": "A dated explanation of the claim, with a source they can open",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "proof_a_stranger_can_che_q2",
+     "text": "Choose the published review you would least like a buyer to question, or check why you have none. What could you show about its customer, edits, incentives and selection? Check current review rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We cannot trace it to a real customer",
+       "score": 1
+      },
+      {
+       "label": "We know the customer, but have no original text or permission on file",
+       "score": 2
+      },
+      {
+       "label": "We have the original and permission, but no record of edits, incentives or selection, or we publish no reviews",
+       "score": 3
+      },
+      {
+       "label": "We have the full record, but visitors cannot see the source or how we select reviews",
+       "score": 4
+      },
+      {
+       "label": "We have the full record, and visitors can see the source, any incentive and how we select reviews",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "proof_a_stranger_can_che_q3",
+     "text": "Look at the most impressive project, product demo or mockup on your site. Can a visitor tell if it is live work or a concept, and what you made?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "They could mistake a concept or mockup for finished, delivered work",
+       "score": 1
+      },
+      {
+       "label": "They would have to ask us if it is live and what we made",
+       "score": 2
+      },
+      {
+       "label": "We label some work, but this example has no label",
+       "score": 3
+      },
+      {
+       "label": "They see a live or concept label, but our role or the date is missing",
+       "score": 4
+      },
+      {
+       "label": "They see a live or concept label, our exact role and the date beside it",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Visitors have to take your boldest claims on faith",
+     "text": "If a buyer challenged your best claim today, you might have little to show them. That can humble your ego, and I'd want you to find the gap before they do. Take down any claim or review you cannot support while you look for evidence. Check current review rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Remove every claim you cannot support",
+      "Trace each published review to its original customer record",
+      "Label every concept, mockup and live project"
+     ]
+    },
+    "mid": {
+     "headline": "Buyers can check only part of your proof",
+     "text": "You have some evidence, but a buyer may still find a missing date, source or role. We called our World Cup project an interactive concept, so people know what they are looking at. I'd give every project on your site a label that plain. Check current review rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Add a date and source beside your boldest result",
+      "State your exact role on each project or product page",
+      "Record the edits, incentives, selection and permission for each review"
+     ]
+    },
+    "high": {
+     "headline": "A skeptical buyer can check your work",
+     "text": "Visitors can follow your main claims back to evidence and tell concepts from delivered work. Keep the same standard for the next project you want everyone to see. Check current review rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Open every proof link once a month",
+      "Assign one person to check new claims against their evidence",
+      "Review your testimonial records against current rules in every market you serve"
+     ]
+    }
+   }
+  },
+  {
+   "id": "pricing_before_commitmen",
+   "name": "Pricing Before Commitment",
+   "questions": [
+    {
+     "id": "pricing_before_commitmen_q1",
+     "text": "A buyer wants to know what they might pay before giving you an email address. What can they find? Check current pricing rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No pricing information, or a price no current buyer can get",
+       "score": 1
+      },
+      {
+       "label": "An invitation to request a quote, with no explanation of how we price",
+       "score": 2
+      },
+      {
+       "label": "An available starting price or our pricing method, with little detail on what changes the cost",
+       "score": 3
+      },
+      {
+       "label": "A current price or realistic range, with some cost factors missing",
+       "score": 4
+      },
+      {
+       "label": "A current price or realistic range, with all known cost factors explained",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "pricing_before_commitmen_q2",
+     "text": "Follow your main offer from the first price or quote to the final payment. When can a buyer first see the full cost, including mandatory fees and applicable taxes? Check current pricing rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "After they commit, on an invoice or card statement",
+       "score": 1
+      },
+      {
+       "label": "At the last step, after they enter their details",
+       "score": 2
+      },
+      {
+       "label": "Earlier, but only if they find a footnote or separate terms page",
+       "score": 3
+      },
+      {
+       "label": "Before they enter details, but they must add the charges themselves",
+       "score": 4
+      },
+      {
+       "label": "With the first price or quote, as a total or a full calculation if the total varies",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "pricing_before_commitmen_q3",
+     "text": "Look at your latest discount, deadline or \"best price\" claim. What could you show a buyer who challenged it? Check current pricing rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No evidence, or a deadline that resets after it expires",
+       "score": 1
+      },
+      {
+       "label": "Someone's memory of the old price, deadline or comparison",
+       "score": 2
+      },
+      {
+       "label": "Some written evidence, with missing dates, prices or comparisons",
+       "score": 3
+      },
+      {
+       "label": "Complete dated evidence, but visitors cannot see all the conditions",
+       "score": 4
+      },
+      {
+       "label": "Complete dated evidence and visible conditions, or we checked that we make no such claims",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Buyers cannot see what they are agreeing to pay",
+     "text": "You can design a beautiful page and still lose a buyer's trust with one late fee. If you would struggle to defend your price, fees or discount, I'd fix those before any visual work. Check current pricing rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Publish a current price or realistic range with its cost factors",
+      "Show mandatory fees and applicable taxes with the first price",
+      "Remove any discount, deadline or price comparison you cannot support"
+     ]
+    },
+    "mid": {
+     "headline": "Buyers still have to work out part of the cost",
+     "text": "Buyers can find some of your pricing, then may have to search for conditions or do the maths themselves. I'd follow the whole path as a buyer, with a calculator next to me, and write down each surprise. Check current pricing rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Walk through your checkout or quote process as a new customer",
+      "Explain each factor that can change the price",
+      "Publish the dates and conditions for each discount"
+     ]
+    },
+    "high": {
+     "headline": "Buyers can see the cost and what changes it",
+     "text": "A buyer can find your pricing, understand the total and check the terms of an offer. You can undo that with one forgotten update, so compare your pages with your real quotes and invoices. Check current pricing rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Match this month's invoices against your published pricing",
+      "Archive dated evidence for every discount",
+      "Review your price displays against current rules in every market you serve"
+     ]
+    }
+   }
+  },
+  {
+   "id": "contact_with_a_real_pers",
+   "name": "Contact With a Real Person",
+   "questions": [
+    {
+     "id": "contact_with_a_real_pers_q1",
+     "text": "Try to find out who is behind your business using only your live site. What can a visitor check before sending you money or personal details?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "A brand name and a form",
+       "score": 1
+      },
+      {
+       "label": "A generic email address or social profile, with no named person or registered business",
+       "score": 2
+      },
+      {
+       "label": "A named person or registered business name, with too little detail to check either",
+       "score": 3
+      },
+      {
+       "label": "A named person and registered business details, spread across several pages",
+       "score": 4
+      },
+      {
+       "label": "A named person, registered business details and a working contact route in one place",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "contact_with_a_real_pers_q2",
+     "text": "Your form breaks, or your chat traps a buyer in a loop like two AI avatars saying goodbye forever. How does that buyer reach a person?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "They cannot, because we publish no other contact route",
+       "score": 1
+      },
+      {
+       "label": "They can try another route, but we have not tested it in the last 30 days",
+       "score": 2
+      },
+      {
+       "label": "They can use a route we tested in the last 30 days, but nobody is assigned to reply",
+       "score": 3
+      },
+      {
+       "label": "They can use a tested route with a person assigned, but they see no expected reply time",
+       "score": 4
+      },
+      {
+       "label": "They see a tested route, who replies and a reply time we met throughout the last 30 days",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "repeats",
+     "type": "number",
+     "text": "In the last 30 days, how many times did buyers ask you for a fact they could not find on your site?",
+     "hint": "Count emails, calls and DMs. Your sub-score is 100 minus this count. Enter 100 if the count is higher; your hours will then be a minimum. A low count can also mean few buyers contacted you.",
+     "suffix": "questions",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 10,
+     "normalize_formula": "100 - x"
+    },
+    {
+     "id": "minutes",
+     "type": "number",
+     "text": "On average, how many minutes did you or your team spend on each of those answers, including time spent finding the information?",
+     "hint": "Enter 0 if you had no such questions. 0 minutes scores 100 and 60 minutes scores 0, with an even drop between them. If your average is above 60, enter 60 and treat the hours as a minimum. We divide total minutes by 60 to get hours. The longer estimate repeats your 30-day result 12 times, covering 360 days.",
+     "suffix": "minutes",
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "default": 10,
+     "normalize_formula": "100 - x * 100 / 60"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "A buyer could get stuck with no person to reach",
+     "text": "Two AI avatars saying goodbye to each other forever made a funny interview story. A buyer trapped in your chat or writing to a broken form will not find it funny. Publish who you are, and give people a route to a human that you have tested yourself.",
+     "steps": [
+      "Send a test message through every contact route",
+      "Name the person responsible for replies on your contact page",
+      "Publish your registered business details beside your contact details"
+     ]
+    },
+    "mid": {
+     "headline": "Buyers can contact you but still have doubts",
+     "text": "Buyers have a way to contact you, but they may still wonder who is behind the business or when they will get an answer. I'd drop the robotic corporate act and put a name next to the inbox. Use the questions buyers repeat to choose which missing facts you publish first.",
+     "steps": [
+      "Add a realistic reply time to your contact page",
+      "Assign a backup person to each inbox",
+      "Publish the answer to your most repeated buyer question"
+     ]
+    },
+    "high": {
+     "headline": "Buyers know who you are and how to reach you",
+     "text": "Visitors can check who is behind the business and reach a person when a tool fails. Keep testing that route as you add automation. I'd also read the questions buyers still ask and use them to choose your next website update.",
+     "steps": [
+      "Test your backup contact route every 30 days",
+      "Compare your published reply time with your real reply times",
+      "Add an answer to this month's most repeated question"
+     ]
+    }
+   }
+  },
+  {
+   "id": "choice_before_and_after_",
+   "name": "Choice Before and After Yes",
+   "questions": [
+    {
+     "id": "choice_before_and_after__q1",
+     "text": "Submit your own contact form or order, then trace your data. Could you show a visitor where it goes, why you keep it, who can access it and how to request deletion? Check current privacy rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We cannot name every tool or person that receives the data",
+       "score": 1
+      },
+      {
+       "label": "We can trace the data, but our privacy notice is missing or copied from another business",
+       "score": 2
+      },
+      {
+       "label": "We wrote a notice for our business, but it does not match the tools we use now",
+       "score": 3
+      },
+      {
+       "label": "Our notice matches our tools, but retention details or a tested deletion request route are missing",
+       "score": 4
+      },
+      {
+       "label": "Our notice matches the full data trail, with retention details and a tested deletion request route",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "choice_before_and_after__q2",
+     "text": "Open your live site in a private window and try to refuse optional tracking. What can you prove happens next? Check current consent rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We do not know what runs, or optional tracking runs before or despite a refusal",
+       "score": 1
+      },
+      {
+       "label": "Optional tracking waits for a choice, but refusing takes more steps than accepting",
+       "score": 2
+      },
+      {
+       "label": "Refusing looks as easy as accepting, but we have not checked if optional tags stay off",
+       "score": 3
+      },
+      {
+       "label": "Refusing is as easy as accepting and we checked the tags, but visitors struggle to change their choice later",
+       "score": 4
+      },
+      {
+       "label": "Refusing is easy, tags follow each choice and visitors can change it later, or we verified that we use no optional tracking",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "choice_before_and_after__q3",
+     "text": "Act as a customer who wants to cancel your main offer today. Could you find the deadlines, costs, refund terms and steps before paying, then follow them to cancel? Check current cancellation rules in every market you serve; this score is not legal clearance.",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "The terms are missing, or customers first see them after paying",
+       "score": 1
+      },
+      {
+       "label": "Some terms are visible before payment, but customers must ask about costs or steps",
+       "score": 2
+      },
+      {
+       "label": "All terms and steps are visible before payment, but we have never tested them",
+       "score": 3
+      },
+      {
+       "label": "All terms are visible and we tested the steps, but cancelling takes more effort than buying",
+       "score": 4
+      },
+      {
+       "label": "All terms are visible before payment, and our latest test showed that cancelling is as easy as buying",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Visitors may not have the choices you offer them",
+     "text": "If someone refuses tracking and you track them anyway, you have ignored their choice. A customer who cannot find the way to cancel has a similar problem. I'd treat these gaps as urgent and get qualified help. Check current privacy, consent and cancellation rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "List every tool that receives visitor data",
+      "Configure optional tags to follow each visitor's choice",
+      "Publish cancellation costs, deadlines, refund terms and steps before payment"
+     ]
+    },
+    "mid": {
+     "headline": "You still have gaps in the choices you offer",
+     "text": "You have published some of the right information, but visitors may still run into a gap when they use it. Test the full path yourself, from refusing tracking to cancelling. You may have to rewrite your plans afterwards. Every setback this year taught me something comfort never could. Check current privacy, consent and cancellation rules in every market you serve; this score is not legal clearance.",
+     "steps": [
+      "Match your privacy notice to the tools you use today",
+      "Inspect your tags after refusing optional tracking",
+      "Complete a test cancellation using only your published steps"
+     ]
+    },
+    "high": {
+     "headline": "Visitors can refuse, change their mind and leave",
+     "text": "You have strong evidence of what happens when visitors make a choice. Repeat your tests whenever you change a form, tag, checkout or agreement, and ask a qualified adviser to review your setup. Check current privacy, consent and cancellation rules in every market you serve; even a high score is not legal clearance.",
+     "steps": [
+      "Repeat the tracking refusal test after each tag change",
+      "Compare the steps needed to cancel with the steps needed to buy",
+      "Book a qualified review of current rules for every market you serve"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "reply-hours",
+   "label": "Hours spent answering for facts missing from your site in the last 30 days",
+   "format": "hours",
+   "formula": "repeats * minutes / 60",
+   "show_in_result": true
+  },
+  {
+   "id": "repeated-reply-hours",
+   "label": "Hours over 360 days if that 30-day result repeats 12 times",
+   "format": "hours",
+   "formula": "repeats * minutes / 60 * 12",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which kind of owner are you?",
+  "answers": [
+   {
+    "label": "I own an agency or sell professional services",
+    "tag": "service"
+   },
+   {
+    "label": "I own an online shop",
+    "tag": "shop"
+   },
+   {
+    "label": "I own a software or digital product business",
+    "tag": "product"
+   },
+   {
+    "label": "I own a local or booking-based business",
+    "tag": "local"
+   }
+  ]
+ }
+}
