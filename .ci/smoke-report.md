@@ -1,5 +1,5 @@
 # Resource smoke failures
 
-Deploy: 0d2ff28567ba81279f61a21ed07f8b5b35161f4c at 2026-12-01T17:57:14.055Z
+Deploy: 5c103f2a187e6eb28753b0583f82a89fd81f3aab at 2026-12-01T20:42:17.322Z
 
-- fiona-nilsson-56-assessment: data.json HTTP 404
+- veljko-nikolic-a5-assessment: data.json HTTP 404
