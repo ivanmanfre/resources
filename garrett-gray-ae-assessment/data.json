@@ -1,0 +1,555 @@
+{
+ "slug": "garrett-gray-ae-assessment",
+ "title": "CRM-versus-Google Reconciliation Score",
+ "subtitle": "Score whether your team can fill in a CRM-versus-Google reconciliation sheet for signed projects before you move spend based on the Ads count.",
+ "brand": {
+  "accent": "#1d6fa4",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "signed_projects_in_the_c",
+   "name": "Signed projects in the CRM",
+   "questions": [
+    {
+     "id": "signed_projects_in_the_c_q1",
+     "text": "For the last full month with signed projects, what can you hand someone who asks for the CRM side of the sheet?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "A list of forms or consults. We'd have to ask sales which jobs signed.",
+       "score": 1
+      },
+      {
+       "label": "A closed-deal total. Sales has to pull the individual records.",
+       "score": 2
+      },
+      {
+       "label": "A list of signed deal records we can open. Some are missing a close date or signed value.",
+       "score": 3
+      },
+      {
+       "label": "One row per signed project with a CRM deal ID, the date it signed and the signed value.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "signed_projects_in_the_c_q2",
+     "text": "If a consult happens in May, the quote goes out in June and the project signs in July, which date goes on the CRM row?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We use the date the lead first came in.",
+       "score": 1
+      },
+      {
+       "label": "We use the date someone moved the deal to closed in the CRM.",
+       "score": 2
+      },
+      {
+       "label": "We check the signed date when a deal lands near month-end.",
+       "score": 3
+      },
+      {
+       "label": "We record the date each project signed and use it to decide which month the row belongs in.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "signed_projects_in_the_c_q3",
+     "text": "If someone points to a dollar amount in the sheet, what can they open to check it?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "The conversion value in Google Ads.",
+       "score": 1
+      },
+      {
+       "label": "The CRM deal, which may still show the original quote.",
+       "score": 2
+      },
+      {
+       "label": "The CRM deal and the final signed value for the rows sales has checked.",
+       "score": 3
+      },
+      {
+       "label": "The signed deal record behind every dollar amount in the sheet.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Get a list of jobs you can open",
+     "text": "Start with the jobs the business signed. A consult total gives you a different list.",
+     "steps": [
+      "Pull the signed projects from the CRM for the last full month with signed jobs.",
+      "Fill in the deal ID, signed date and signed value from each deal record."
+     ]
+    },
+    "mid": {
+     "headline": "Check the deals near month-end",
+     "text": "A job can land in the wrong month when someone updates the CRM days after it signs.",
+     "steps": [
+      "Check which date was used on the deals around month-end.",
+      "Open any row that still carries a quote and enter the signed value."
+     ]
+    },
+    "high": {
+     "headline": "Keep the CRM list as your starting count",
+     "text": "Someone reviewing the budget should be able to open the same jobs you used to fill in the sheet.",
+     "steps": [
+      "Save the monthly signed-project list with the CRM deal IDs.",
+      "Give the person checking Google Ads access to the deal records behind the list."
+     ]
+    }
+   }
+  },
+  {
+   "id": "click_evidence_for_signe",
+   "name": "Click evidence for signed projects",
+   "questions": [
+    {
+     "id": "click_evidence_for_signe_q1",
+     "text": "Sales marked a signed project as Google. What can you open to prove the buyer clicked a paid ad?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "The source label sales entered.",
+       "score": 1
+      },
+      {
+       "label": "The form or call record. We can't follow a paid click from there to the signed deal.",
+       "score": 2
+      },
+      {
+       "label": "A paid Google click ID on the original lead for some signed deals. We trace those deals by hand.",
+       "score": 3
+      },
+      {
+       "label": "The original paid Google click ID carried from the lead to the signed deal we marked as verified.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "click_evidence_for_signe_q2",
+     "text": "What goes in the sheet when a signed job has a Google label and you can't find a paid click?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We count the job as paid Google.",
+       "score": 1
+      },
+      {
+       "label": "We drop the job from the sheet.",
+       "score": 2
+      },
+      {
+       "label": "We keep the job and flag the missing click in a note. It can still end up in the paid Google subtotal.",
+       "score": 3
+      },
+      {
+       "label": "We keep the job in the CRM total, mark the source unverified and leave it out of the verified paid Google subtotal.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Open the lead behind the Google label",
+     "text": "A Google label tells you what someone entered. Check what you saved when the buyer came in.",
+     "steps": [
+      "Open the original form or call record for the signed jobs marked Google.",
+      "Mark the source unverified wherever you can't prove the paid click."
+     ]
+    },
+    "mid": {
+     "headline": "Carry the click ID through to the signed deal",
+     "text": "If the click ID stays on the form, the person filling in the sheet has to rebuild the link every month.",
+     "steps": [
+      "Check where the paid click ID is captured on the form or call record.",
+      "Carry that ID forward to the CRM deal and check it again when the job signs."
+     ]
+    },
+    "high": {
+     "headline": "Show the evidence behind the paid Google subtotal",
+     "text": "Someone looking at the subtotal should be able to pick a job and open the click evidence themselves.",
+     "steps": [
+      "Keep the click ID next to the deal ID for verified paid Google jobs.",
+      "Check that jobs marked unverified stay visible in the CRM total."
+     ]
+    }
+   }
+  },
+  {
+   "id": "upload_timing_and_errors",
+   "name": "Upload timing and errors",
+   "questions": [
+    {
+     "id": "upload_timing_and_errors_q1",
+     "text": "For a signed job you sent to Google Ads, can you tell whether you uploaded it within seven days of the date it signed?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We don't have an upload record we can tie to the deal.",
+       "score": 1
+      },
+      {
+       "label": "We know when the batch ran. We can't tell which deals went in that batch.",
+       "score": 2
+      },
+      {
+       "label": "We can match some deals to an upload timestamp if we go back through the files.",
+       "score": 3
+      },
+      {
+       "label": "We can put the CRM signed date and upload timestamp side by side for every deal we sent and flag the late rows.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "upload_timing_and_errors_q2",
+     "text": "If Google rejects a signed-project upload, what can the person checking the sheet see?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "That someone sent a file or ran an upload.",
+       "score": 1
+      },
+      {
+       "label": "A batch error count. We can't tell which signed jobs failed.",
+       "score": 2
+      },
+      {
+       "label": "The failed deal and the error. We have to ask someone whether the retry went through.",
+       "score": 3
+      },
+      {
+       "label": "The deal ID, the error and the result of any retry, with unresolved failures still open.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "upload_timing_and_errors_q3",
+     "text": "Google accepted a job eight days after it signed. How would your team record that before using campaign credit to move spend?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We treat acceptance as proof the job was included in attribution modeling.",
+       "score": 1
+      },
+      {
+       "label": "We note that Google accepted it and leave the timing out of the sheet.",
+       "score": 2
+      },
+      {
+       "label": "We flag the upload as late. We still use the campaign credit without checking which other jobs arrived late.",
+       "score": 3
+      },
+      {
+       "label": "We record it as accepted and late, then flag that it can appear in Conversions while Google leaves it out of attribution modeling.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Find out what Google received",
+     "text": "If all you can see is that somebody sent a file, you still have to find out which jobs went through.",
+     "steps": [
+      "Match the last month's uploads to CRM deal IDs.",
+      "Record the upload timestamp and the result for each deal you can trace."
+     ]
+    },
+    "mid": {
+     "headline": "Check errors while there's time to retry",
+     "text": "An upload accepted after seven days can still show up in Conversions. Google can leave it out when it calculates campaign credit.",
+     "steps": [
+      "Send signed jobs with a few days to spare before the seven-day cutoff.",
+      "Give someone the daily job of checking errors and confirming retries."
+     ]
+    },
+    "high": {
+     "headline": "Bring the late rows to the budget review",
+     "text": "You can explain why a job appears in the conversion count and still goes unseen by the attribution model.",
+     "steps": [
+      "Show which accepted deals arrived more than seven days after signing.",
+      "Check the next upload after anyone changes the feed or schedule."
+     ]
+    }
+   }
+  },
+  {
+   "id": "duplicate_sends_to_googl",
+   "name": "Duplicate sends to Google Ads",
+   "questions": [
+    {
+     "id": "duplicate_sends_to_googl_q1",
+     "text": "If someone connects the signed-deal feed in Analytics Data Manager today, can you tell whether those jobs already reach Google Ads?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We'd have to find the person who set up tracking.",
+       "score": 1
+      },
+      {
+       "label": "We know about the offline import. We haven't checked the Analytics connection.",
+       "score": 2
+      },
+      {
+       "label": "We can see both connections. We haven't checked whether they send the same CRM deals.",
+       "score": 3
+      },
+      {
+       "label": "We can name each active route and use its upload records to check whether the same deal IDs went through both.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "duplicate_sends_to_googl_q2",
+     "text": "Google reports more signed-project conversions than you can back up from the CRM. How far can you get with the sheet?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We report the Ads count and the lower cost per signed project.",
+       "score": 1
+      },
+      {
+       "label": "We can show the difference between the totals. We can't check individual sends.",
+       "score": 2
+      },
+      {
+       "label": "We can find some CRM deal IDs that went through both routes by opening the upload files.",
+       "score": 3
+      },
+      {
+       "label": "We can list the deal IDs sent twice, keep each job once in our signed count and show any Ads discrepancy we still can't explain.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Find every route that sends a signed deal",
+     "text": "One job can reach Google through the offline import and again through Analytics. A lower cost per job is a reason to check the sends.",
+     "steps": [
+      "Check the existing offline import and the Analytics Data Manager connection.",
+      "Open the upload records and look for the same deal ID in both."
+     ]
+    },
+    "mid": {
+     "headline": "Put the repeated deal IDs on the sheet",
+     "text": "You can prove a repeat send by finding the same CRM deal behind both uploads.",
+     "steps": [
+      "Compare deal IDs across the active routes for the month you're checking.",
+      "Confirm which route should send the deal before you disable a duplicate connection."
+     ]
+    },
+    "high": {
+     "headline": "Check the first sends after a connection change",
+     "text": "A second route can reopen the gap as soon as someone connects the same feed again.",
+     "steps": [
+      "Have the person who owns uploads check deal IDs after each connection change.",
+      "Pull the signed-project action count again and keep any remaining gap open on the sheet."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ads_reporting_and_the_sp",
+   "name": "Ads reporting and the spend decision",
+   "questions": [
+    {
+     "id": "ads_reporting_and_the_sp_q1",
+     "text": "The upload record shows Google accepted a signed job, and the Conversions column shows zero. What can your team check in the account?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "We can refresh the Conversions column and wait for it to change.",
+       "score": 1
+      },
+      {
+       "label": "We can find the action we think received the job. We haven't checked whether it's primary or secondary.",
+       "score": 2
+      },
+      {
+       "label": "We can confirm which action received the job and whether it's primary or secondary.",
+       "score": 3
+      },
+      {
+       "label": "We can show which action received the job, where that action appears in reporting and why the column we used can show zero.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "ads_reporting_and_the_sp_q2",
+     "text": "Before you approve a spend change, can the person running Google Ads show which conversion actions the campaign is bidding on?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "They send us the total conversions and cost per conversion.",
+       "score": 1
+      },
+      {
+       "label": "They can find the signed-project action in the account. They haven't checked the campaign goal.",
+       "score": 2
+      },
+      {
+       "label": "They can show whether signed projects are in the campaign goal. The budget report still pools them with forms or consults.",
+       "score": 3
+      },
+      {
+       "label": "They can show the actions in the campaign goal and report the signed-project action separately when we review spend.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "ads_reporting_and_the_sp_q3",
+     "text": "When the signed-project action count and the CRM list disagree, what does the person approving the budget get?",
+     "max_score": 4,
+     "answers": [
+      {
+       "label": "The Google Ads total and the spend recommendation.",
+       "score": 1
+      },
+      {
+       "label": "Both totals. We haven't worked through the deal rows.",
+       "score": 2
+      },
+      {
+       "label": "Both totals and a few deals we can explain. We haven't separated the open rows from the count we use.",
+       "score": 3
+      },
+      {
+       "label": "The CRM deal rows, the exact Ads action and column, and a separate list of unresolved deals so they can see which count we can back up.",
+       "score": 4
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "reviewed",
+     "type": "number",
+     "text": "What percentage of signed project value did you check row by row for the last full month with signed projects?",
+     "hint": "Divide the signed value of the rows you reviewed by the total signed value in the CRM for that month. Enter 0 to 100, where 100 means you reviewed every dollar. Enter 0 if you have no review you can show or can't verify the total.",
+     "suffix": "%",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 0,
+     "normalize_formula": "x"
+    },
+    {
+     "id": "explained",
+     "type": "number",
+     "text": "Of the signed value you reviewed, what percentage can you account for on the reconciliation sheet?",
+     "hint": "Use only the signed value you reviewed as the denominator. Count a row when you have evidence that it came from another source, or when you can prove the paid Google click and explain its upload and reporting status. Leave out unverified sources and open discrepancies. Enter 0 to 100, where 100 means you can explain every reviewed dollar. Enter 0 if you reviewed none.",
+     "suffix": "%",
+     "min": 0,
+     "max": 100,
+     "step": 1,
+     "default": 0,
+     "normalize_formula": "x"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Check the column before you move spend",
+     "text": "A zero can come from a reporting setting even when Google received the job. Open the action before you use that zero to cut budget.",
+     "steps": [
+      "Find the action that receives signed projects and check whether it's primary or secondary.",
+      "Check which actions the campaign uses for bidding and which column your team reports."
+     ]
+    },
+    "mid": {
+     "headline": "Show which jobs you can account for",
+     "text": "Two totals tell you there's a gap. The CRM rows tell you how much of the signed value you can explain.",
+     "steps": [
+      "Put the Ads action and reporting column next to the CRM count for the month you checked.",
+      "List the jobs you still can't account for before you compare campaigns on cost per signed project."
+     ]
+    },
+    "high": {
+     "headline": "Bring the sheet to the spend decision",
+     "text": "If a campaign gets more budget for bringing in signed projects, the person approving it should be able to open the jobs behind that decision.",
+     "steps": [
+      "Keep the verified deal IDs with the Ads action count you used in the review.",
+      "Show how much signed value remains unreviewed or unresolved alongside the spend recommendation."
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "unreconciled-value-share",
+   "label": "Share of signed project value you haven't reconciled",
+   "format": "percent",
+   "formula": "100 - reviewed * explained / 100",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which part of the signed-project count do you own?",
+  "answers": [
+   {
+    "label": "I own the business and approve the ad budget",
+    "tag": "owner"
+   },
+   {
+    "label": "I run Google Ads and report what we paid per signed project",
+    "tag": "paid_media"
+   },
+   {
+    "label": "I own the CRM records for signed projects",
+    "tag": "crm"
+   },
+   {
+    "label": "I own tracking and the uploads to Google Ads",
+    "tag": "tracking"
+   }
+  ]
+ }
+}
