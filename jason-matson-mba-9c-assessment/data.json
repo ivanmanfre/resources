@@ -1,0 +1,547 @@
+{
+ "slug": "jason-matson-mba-9c-assessment",
+ "title": "Tasting Room Email Ask Score",
+ "subtitle": "Score one recent shift on who got asked, whose choice you can prove, what reached your email tool, and what guests received first.",
+ "brand": {
+  "accent": "#262d4b",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "who_got_asked",
+   "name": "Who Got Asked",
+   "questions": [
+    {
+     "id": "who_got_asked_q1",
+     "text": "At the busiest point of your recent shift, what did guests hear when they checked out?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We closed the sale without asking about winery emails.",
+       "score": 1
+      },
+      {
+       "label": "We asked where to send the receipt.",
+       "score": 2
+      },
+      {
+       "label": "A cashier asked about winery emails when they remembered.",
+       "score": 3
+      },
+      {
+       "label": "Cashiers asked separately about winery emails, with some guests missed during the rush.",
+       "score": 4
+      },
+      {
+       "label": "We can account for who got a separate winery email ask through the rush.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "who_got_asked_q2",
+     "text": "Who asked to keep in touch with guests who finished a hosted tasting and left without buying?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Our only email ask was at the register.",
+       "score": 1
+      },
+      {
+       "label": "We handed guests a card or pointed them to the website.",
+       "score": 2
+      },
+      {
+       "label": "A host asked when a guest showed interest in a wine.",
+       "score": 3
+      },
+      {
+       "label": "Hosts asked at the end of the tasting, with gaps when another host took over.",
+       "score": 4
+      },
+      {
+       "label": "The host who closed each tasting asked and recorded the guest's answer before they left.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "who_got_asked_q3",
+     "text": "When the shift lead reviewed sales, what could they show you about the email ask?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "They could show sales and club signups.",
+       "score": 1
+      },
+      {
+       "label": "They could show how many email addresses we collected.",
+       "score": 2
+      },
+      {
+       "label": "They could show how many guests said yes, with gaps in who got asked.",
+       "score": 3
+      },
+      {
+       "label": "They could show who got asked and which visits we missed.",
+       "score": 4
+      },
+      {
+       "label": "They reviewed missed asks with the hosts and assigned who would cover those visits on the next shift.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Give the ask to the person who ends the visit",
+     "text": "The guest who spent an hour with a host can leave without going near the register. Put the ask where that guest actually says goodbye.",
+     "steps": [
+      "Have the host ask about winery emails at the end of the tasting and the cashier ask at checkout when the host hasn't already asked.",
+      "Review five departures with the shift lead, including guests who left without wine."
+     ]
+    },
+    "mid": {
+     "headline": "Check the ask during the rush",
+     "text": "You already have people asking. I would look at the busiest hour and see which guests left while the host was setting up the next tasting.",
+     "steps": [
+      "Give the person taking over a table responsibility for any ask the first host missed.",
+      "Review the missed visits alongside the shift's sales and club signups."
+     ]
+    },
+    "high": {
+     "headline": "Check the visits with zero sales",
+     "text": "You can account for the ask when the room is busy. I would check the tours and private tastings separately, since a guest can spend an hour with you and have no sale on record.",
+     "steps": [
+      "Pull the hosted visits that ended without a transaction.",
+      "Check who asked each guest and who recorded the answer."
+     ]
+    }
+   }
+  },
+  {
+   "id": "what_the_guest_chose",
+   "name": "What the Guest Chose",
+   "questions": [
+    {
+     "id": "what_the_guest_chose_q1",
+     "text": "If you open a booking or receipt record from that shift, how can you tell whether the guest wanted winery emails?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We treat an email address on either record as a yes.",
+       "score": 1
+      },
+      {
+       "label": "We ask separately sometimes, but keep the answer with whoever heard it.",
+       "score": 2
+      },
+      {
+       "label": "We put yes in a note, with some records left blank.",
+       "score": 3
+      },
+      {
+       "label": "We record yes or no separately from the address, with gaps in either bookings or receipts.",
+       "score": 4
+      },
+      {
+       "label": "For either record, we can show a separate yes, no, or no answer tied to the visit.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "what_the_guest_chose_q2",
+     "text": "Can you tell which guests declined and which guests were never asked?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We keep the email addresses we collected and have no record of either group.",
+       "score": 1
+      },
+      {
+       "label": "A host can recall individual declines after the shift.",
+       "score": 2
+      },
+      {
+       "label": "Some hosts record declines in visit notes. The others leave the record blank.",
+       "score": 3
+      },
+      {
+       "label": "We can separate declines from missed asks on one visit record, with gaps on other records.",
+       "score": 4
+      },
+      {
+       "label": "We can pull the shift's declines and missed asks as separate counts and find the visit behind each entry.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "what_the_guest_chose_q3",
+     "text": "Pick a guest who said yes. What could you show the DTC lead about that choice?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "An address on the general list.",
+       "score": 1
+      },
+      {
+       "label": "An address and the booking or sale it came from.",
+       "score": 2
+      },
+      {
+       "label": "A host's yes note that we have to match by hand to an address.",
+       "score": 3
+      },
+      {
+       "label": "A dated yes on the guest record, with the visit record kept elsewhere.",
+       "score": 4
+      },
+      {
+       "label": "The dated yes, the address the guest gave for winery emails, and the visit where we asked.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "choices",
+     "type": "number",
+     "text": "Of five guest visits from that shift, how many have no recorded yes or no to winery emails?",
+     "hint": "Use the first five guest visits you can identify from the host log or shift notes, including guests who left without buying. Pick a shift old enough to check the first follow-up. Count booking or receipt addresses with no separate answer as gaps. This check starts at 100 and deducts 20 points per gap.",
+     "suffix": "guest visits",
+     "min": 0,
+     "max": 5,
+     "step": 1,
+     "default": 0,
+     "normalize_formula": "100 - x * 20"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Record the choice beside the visit",
+     "text": "A guest can give you an address to book a tasting or get a receipt. I would check for a separate answer before anyone adds that guest to the winery list.",
+     "steps": [
+      "Record yes, no, or no answer on the visit record your staff already uses.",
+      "Check five old bookings and receipts for a separate yes before adding those addresses to winery emails."
+     ]
+    },
+    "mid": {
+     "headline": "Check bookings and register sales separately",
+     "text": "You may be able to prove a yes from the register and lose the answer on a booked tasting. Pull both kinds of visit before you trust the count.",
+     "steps": [
+      "Open the booking and the purchase record for a guest who did both.",
+      "Keep one dated answer tied to the visit and the address the guest chose for winery emails."
+     ]
+    },
+    "high": {
+     "headline": "Check what happens when a guest declines",
+     "text": "You can prove a yes. Pick a guest who declined at checkout after giving an address for the booking and see what the next person on shift can verify.",
+     "steps": [
+      "Find the decline and the original purpose of the address on the visit record.",
+      "Check that the guest stays out of the tasting follow-up in the email tool."
+     ]
+    }
+   }
+  },
+  {
+   "id": "what_reached_the_email_t",
+   "name": "What Reached the Email Tool",
+   "questions": [
+    {
+     "id": "what_reached_the_email_t_q1",
+     "text": "For the guests who said yes on that shift, who got their records into the email tool?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody had that job.",
+       "score": 1
+      },
+      {
+       "label": "Someone copied addresses when they had time.",
+       "score": 2
+      },
+      {
+       "label": "One person moved the register records, with bookings or tasting notes handled separately.",
+       "score": 3
+      },
+      {
+       "label": "A named person handled the transfer from each source, with some records still waiting past the send date.",
+       "score": 4
+      },
+      {
+       "label": "A named person checked that every recorded yes reached the email tool before the first send was due.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "what_reached_the_email_t_q2",
+     "text": "Open the email tool. What can you tell about the people added after that shift?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We can't find who was added from that shift.",
+       "score": 1
+      },
+      {
+       "label": "We can see who joined the general list that day.",
+       "score": 2
+      },
+      {
+       "label": "We can identify tasting room guests, with some booking or receipt addresses mixed in.",
+       "score": 3
+      },
+      {
+       "label": "We can find the tasting room guests who said yes, with some purchase records still unmatched.",
+       "score": 4
+      },
+      {
+       "label": "We can match the guests who said yes to their visits and see who bought wine.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "what_reached_the_email_t_q3",
+     "text": "How did the DTC lead check for guests missing from the email tool or added without a recorded yes?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We had no check after the shift.",
+       "score": 1
+      },
+      {
+       "label": "We checked that the import ran.",
+       "score": 2
+      },
+      {
+       "label": "We compared the total added with the total who said yes.",
+       "score": 3
+      },
+      {
+       "label": "We matched names against the shift records and left mismatches for someone to review.",
+       "score": 4
+      },
+      {
+       "label": "We checked each record in both directions and resolved every mismatch before the first send.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Put one person on the handoff",
+     "text": "Before you look at another platform, find out who checks that the people who said yes are in the email tool before the first send.",
+     "steps": [
+      "Give one named person the shift's recorded yes list and the first send date.",
+      "Have them match those guests in the tool you already use."
+     ]
+    },
+    "mid": {
+     "headline": "Compare guests by name",
+     "text": "You can have ten guests say yes and ten new names in the email tool with the wrong person on the list. Check the names behind both counts.",
+     "steps": [
+      "Match the shift's yes records to the email tool before sending.",
+      "Resolve missing guests and remove any added to the tasting follow-up without a recorded yes."
+     ]
+    },
+    "high": {
+     "headline": "Check a guest who booked and bought",
+     "text": "You can reconcile the list. I would check a guest who used one address to book and another at checkout, because the follow-up needs to go to the address the guest chose.",
+     "steps": [
+      "Trace both records to the guest's dated answer.",
+      "Verify which address is set to get the first tasting email."
+     ]
+    }
+   }
+  },
+  {
+   "id": "what_guests_got_first",
+   "name": "What Guests Got First",
+   "questions": [
+    {
+     "id": "what_guests_got_first_q1",
+     "text": "For guests who said yes, when was the first tasting follow-up due and what actually went out?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody owned a first send.",
+       "score": 1
+      },
+      {
+       "label": "Guests joined the general list and got whatever campaign came next.",
+       "score": 2
+      },
+      {
+       "label": "We sent a tasting follow-up when someone had time.",
+       "score": 3
+      },
+      {
+       "label": "We had a send deadline and can show the campaign date, with gaps in the guest records.",
+       "score": 4
+      },
+      {
+       "label": "We can show the first message and send date for each guest who said yes and see who missed the deadline.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "what_guests_got_first_q2",
+     "text": "What would the first winery email have shown a guest who bought wine after the tasting?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We can find a receipt and have no first winery email to show.",
+       "score": 1
+      },
+      {
+       "label": "They got the same general email as everyone else on the list.",
+       "score": 2
+      },
+      {
+       "label": "They got a thank-you for visiting that went to buyers and guests who left without wine.",
+       "score": 3
+      },
+      {
+       "label": "They got a buyer email tied to the tasting room visit.",
+       "score": 4
+      },
+      {
+       "label": "They got a buyer email tied to the visit with a reason to buy again based on what they bought.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "what_guests_got_first_q3",
+     "text": "Who checked for guests who said yes but got no first tasting email?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody checked after the visit.",
+       "score": 1
+      },
+      {
+       "label": "Someone checked only when a guest asked about an email.",
+       "score": 2
+      },
+      {
+       "label": "The email lead checked how many messages went out.",
+       "score": 3
+      },
+      {
+       "label": "The email lead matched guests to send records and noted missing sends or bounces.",
+       "score": 4
+      },
+      {
+       "label": "The email lead accounted for missing sends and bounces by guest and fixed the ones they could.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "followups",
+     "type": "number",
+     "text": "Among the recorded yeses in those same five visits, how many have no verified first tasting email?",
+     "hint": "Count a gap if you can't show the message and a send by your deadline, or if the message bounced. If you had no deadline, check the send record as of today. Leave out visits with no recorded choice. This check starts at 100 and deducts 20 points per gap.",
+     "suffix": "guest visits",
+     "min": 0,
+     "max": 5,
+     "step": 1,
+     "default": 0,
+     "normalize_formula": "100 - x * 20"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Give the first email a send date",
+     "text": "I spent about a year on one winery's general list and had to search my inbox to confirm they'd sent anything. Pull up the message a guest from your shift would have seen first.",
+     "steps": [
+      "Assign the first tasting follow-up to the person who runs winery email and give it a send deadline.",
+      "Check a recent guest who said yes for the first message and its send date."
+     ]
+    },
+    "mid": {
+     "headline": "Read the first email as a recent buyer",
+     "text": "Pull the first message a buyer got from that shift. I would give them a reason to order again based on what they bought before putting the next general offer in front of them.",
+     "steps": [
+      "Write a first follow-up for tasting room buyers based on the wine they purchased.",
+      "Check the next shift's buyers against the send records after the deadline."
+     ]
+    },
+    "high": {
+     "headline": "Keep the first send on the shift review",
+     "text": "You can show what guests were sent first. Give the DTC lead time to check the next full shift, especially when a club campaign is due the same week.",
+     "steps": [
+      "Compare the recorded yeses with the first messages sent, including any bounces.",
+      "Assign each unresolved send to the person who can check the address or fix the handoff."
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "visits-with-gaps",
+   "label": "Out of five guest visits, how many lack a recorded choice or a verified first email after a yes",
+   "format": "integer",
+   "formula": "choices + followups",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "What do you own at the winery?",
+  "answers": [
+   {
+    "label": "I run the tasting room or hospitality team",
+    "tag": "hospitality"
+   },
+   {
+    "label": "I run DTC, the wine club, or email",
+    "tag": "dtc"
+   },
+   {
+    "label": "I own or manage the winery",
+    "tag": "winery-lead"
+   },
+   {
+    "label": "I host tastings or work the register",
+    "tag": "tasting-room-staff"
+   }
+  ]
+ }
+}
