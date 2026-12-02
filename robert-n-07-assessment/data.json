@@ -1,7 +1,7 @@
 {
  "slug": "robert-n-07-assessment",
  "title": "Self-Service Gap Audit",
- "subtitle": "Pick one customer task and score how easily people find the route, whether they can finish it, and what they repeat when support takes over, as it works today.",
+ "subtitle": "Pick one customer task and score how easily people find the route, whether they can finish it alone, and what they repeat when support takes over.",
  "brand": {
   "accent": "#0d6efd",
   "hero_badge": "Interactive Assessment"
@@ -14,27 +14,27 @@
    "questions": [
     {
      "id": "finding_the_route_q1",
-     "text": "A customer types their own words for this task into your site search, help centre search or community search. What comes back?",
+     "text": "A customer types the plain words they would use for this task into your site search. What comes back first?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Nothing useful, or a results page customers have told us they ignore",
+       "label": "Nothing useful, or a page that mentions the words in passing",
        "score": 1
       },
       {
-       "label": "A mix of old and new articles, and the right one is rarely in the top three",
+       "label": "A list where the right page sits below the first five results",
        "score": 2
       },
       {
-       "label": "The right article appears, usually below a few near-misses",
+       "label": "The right page is in the top five, mixed with older articles or community threads that give a different answer",
        "score": 3
       },
       {
-       "label": "The right article or form is in the top three for the phrases we have checked",
+       "label": "The right page is first, but its title uses our internal name for the task",
        "score": 4
       },
       {
-       "label": "We tested the phrases customers use in tickets and calls, and the right route comes first for each one",
+       "label": "The right page is first and its title uses the customer's own words",
        "score": 5
       }
      ],
@@ -42,27 +42,27 @@
     },
     {
      "id": "finding_the_route_q2",
-     "text": "A customer is logged into their account and wants to start this task. Where can they begin?",
+     "text": "Where does a customer have to start to reach this task?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Nowhere in the account area. They go back out to the help centre or pick up the phone",
+       "label": "They have to know it exists. There is no link from the account area, the app or order emails",
        "score": 1
       },
       {
-       "label": "There is a link, and it drops them on a generic FAQ page",
+       "label": "One route, buried in a footer or an FAQ hub",
        "score": 2
       },
       {
-       "label": "There is a link to the right article, then they hunt for the form themselves",
+       "label": "Three or more clicks from the help centre home page",
        "score": 3
       },
       {
-       "label": "One click from the account area opens the right form",
+       "label": "Linked from the help centre and from the place in the account where the need comes up",
        "score": 4
       },
       {
-       "label": "The account area offers the task where it is relevant, with their details already loaded",
+       "label": "Offered at the moment it is needed in the account, app, emails and community, all pointing at the same page",
        "score": 5
       }
      ],
@@ -70,27 +70,27 @@
     },
     {
      "id": "finding_the_route_q3",
-     "text": "When did someone outside your team last try to find this route from cold while you watched?",
+     "text": "When did someone last watch a real customer try to find this task without coaching them?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Never. We rely on page views",
+       "label": "Never. Our evidence is the analytics dashboard",
        "score": 1
       },
       {
-       "label": "Over a year ago, or only before the last redesign",
+       "label": "Over a year ago, before the last redesign",
        "score": 2
       },
       {
-       "label": "In the last year, using staff from another department",
+       "label": "In the last year, on the old version of the help centre",
        "score": 3
       },
       {
-       "label": "In the last six months, with real customers",
+       "label": "Since the refresh, with staff or friendly users",
        "score": 4
       },
       {
-       "label": "We watch real customers attempt it every quarter and fix what we see",
+       "label": "In the last three months, with real customers, and we changed something because of it",
        "score": 5
       }
      ],
@@ -99,395 +99,351 @@
    ],
    "recommendations": {
     "low": {
-     "headline": "Customers are walking past your help centre to the phone",
-     "text": "If people can't find the route, you are paying for content nobody reaches. I'd start with the words customers use when they contact you about this task, then search for those words yourself on the site, in the account area and in the community. Write down where you land each time. That list is usually uncomfortable reading, and it is the most useful hour you will spend on this.",
+     "headline": "Customers can't find the route",
+     "text": "If people can't find this task, the help centre does nothing for it, however good the page is. My read is to start with the words customers type and then fix where the link lives. Keep it simple.",
      "steps": [
-      "Pull 50 recent tickets or chats about this task and copy out the exact phrases customers used",
-      "Search each phrase on your site, help centre and community and record where the right answer appears",
-      "Add a direct link to the task from the logged-in account area",
-      "Book one session watching a customer try to find the route without help"
+      "Pull 50 recent search terms and support emails for this task and list the exact words customers use",
+      "Rename the page so its title matches those words",
+      "Add a link at the point in the account or app where the need comes up",
+      "Watch three real customers look for it without helping them"
      ]
     },
     "mid": {
-     "headline": "The route is there, three clicks too deep",
-     "text": "Customers who know what they are looking for will get there. Everyone else gives up and calls. The fix here is usually small and dull, which is why it sits in the backlog. Put the task where people already are, in the account area and at the top of search for the phrases they type, and keep it simple.",
+     "headline": "The route exists, and it's buried",
+     "text": "Customers who know where to look get there. Everyone else contacts you. What I'd do is put the route in front of people at the moment they need it and retire the older pages that compete with it.",
      "steps": [
-      "Pin the right article or form to the top of search for your ten most common customer phrases",
-      "Replace generic FAQ links in the account area with a link to the task itself",
-      "Retest the route with three customers after every content change"
+      "Redirect or archive old articles and community threads that give a different answer",
+      "Add the link to order emails and account pages",
+      "Re-test search with the customer's words after every content change"
      ]
     },
     "high": {
-     "headline": "Customers find it first time",
-     "text": "You have done the hard part and you can prove it. The risk now is drift. New products, new article titles and a platform upgrade will each move the route a little, and nobody will notice until contacts creep back up. Keep watching real people use it.",
+     "headline": "People find it first time",
+     "text": "Search returns the right page in the customer's own words, and the route appears where the need starts. Findability slips each time a product or a name changes, so keep testing it.",
      "steps": [
-      "Schedule a quarterly findability test with real customers on this task",
-      "Add new customer phrases from tickets to your search tuning every month",
-      "Run the same audit on your second highest-volume task"
+      "Re-run the search test each quarter with fresh customer terms",
+      "Add this task's search terms to your release checklist"
      ]
     }
    }
   },
   {
-   "id": "finishing_the_task",
-   "name": "Finishing the task",
+   "id": "finishing_it_alone",
+   "name": "Finishing it alone",
    "questions": [
     {
-     "id": "finishing_the_task_q1",
-     "text": "A customer has found the route. What do you know about the step where people drop out?",
+     "id": "finishing_it_alone_q1",
+     "text": "Once a customer lands on the right page, what can they do there today?",
      "max_score": 5,
      "answers": [
       {
-       "label": "We don't know which step that is",
+       "label": "Read an article that ends with 'contact us to complete this'",
        "score": 1
       },
       {
-       "label": "Analytics shows the step, and nobody owns fixing it",
+       "label": "Download a form and email or post it back",
        "score": 2
       },
       {
-       "label": "We know the step and a fix is in the backlog",
+       "label": "Fill in a web form that creates a ticket someone processes by hand",
        "score": 3
       },
       {
-       "label": "We changed that step last quarter and checked whether completions moved",
+       "label": "Complete most steps online, with one step that still needs an agent",
        "score": 4
       },
       {
-       "label": "Every step has a completion rate we review monthly, and the worst one has a named owner",
+       "label": "Complete the whole task online and get confirmation on screen",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "finishing_the_task_q2",
-     "text": "At the last step, what does the customer's submit button do today?",
+     "id": "finishing_it_alone_q2",
+     "text": "What happens to a customer whose case is slightly unusual, such as a second account, an old order or a name that doesn't match?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Sends an email to a shared inbox that someone reads when they can",
+       "label": "The page has no route for them and they find out after filling everything in",
        "score": 1
       },
       {
-       "label": "Creates a ticket, and a person finishes the task by hand",
+       "label": "They hit an error message with no next step",
        "score": 2
       },
       {
-       "label": "Completes some cases automatically and queues the rest for a person",
+       "label": "The page tells them to call us",
        "score": 3
       },
       {
-       "label": "Completes standard cases in the core system, and the customer sees confirmation straight away",
+       "label": "The page spots the case early and offers a specific next step",
        "score": 4
       },
       {
-       "label": "Completes it end to end, and the customer can track status in their account without contacting us",
+       "label": "Common edge cases are handled on the page, and rare ones pass to support with everything already filled in",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "finishing_the_task_q3",
-     "text": "If your help centre has had a refresh, what did you find when you compared completions on this task before and after?",
+     "id": "finishing_it_alone_q3",
+     "text": "Of the people who start this task online, what share finish without contacting you?",
      "max_score": 5,
      "answers": [
       {
-       "label": "We haven't measured completions before or after",
+       "label": "We don't track starts or completions for this task",
        "score": 1
       },
       {
-       "label": "Page views went up, and we assumed completions did too",
+       "label": "Under a quarter, as far as we can tell",
        "score": 2
       },
       {
-       "label": "Completions stayed about the same despite the new design",
+       "label": "Somewhere between a quarter and a half",
        "score": 3
       },
       {
-       "label": "Completions rose, and we can show the numbers",
+       "label": "Between half and three quarters, and we know where the rest drop out",
        "score": 4
       },
       {
-       "label": "Completions rose and contacts about this task fell, and both sit on a dashboard someone checks weekly",
+       "label": "Over three quarters, measured, and we review the drop-out point every month",
        "score": 5
       }
      ],
      "type": "likert"
-    },
-    {
-     "id": "starts",
-     "type": "number",
-     "text": "Roughly how many customers start this task online each month?",
-     "hint": "Use your analytics figure for people reaching the first step. If you enter 0 because nobody measures it, that counts against you.",
-     "suffix": "customers/month",
-     "min": 0,
-     "max": 1000000,
-     "step": 50,
-     "default": 2000,
-     "normalize_formula": "x > 0 ? 100 : 0"
-    },
-    {
-     "id": "escalation",
-     "type": "number",
-     "text": "Of those, what percentage end up contacting support to finish it?",
-     "hint": "Count chat, phone, email and tickets about this task within a week of the online attempt. The cost figures divide this by 100 to turn it into a share.",
-     "suffix": "%",
-     "min": 0,
-     "max": 100,
-     "step": 1,
-     "default": 15,
-     "normalize_formula": "Math.max(0, 100 - x)"
     }
    ],
    "recommendations": {
     "low": {
-     "headline": "Your customers are waiting for someone to press a button",
-     "text": "I had this at a Waitrose self-checkout. A camera above the till could see me, and the checkout still called an assistant to approve the ibuprofen. If your form ends in a shared inbox or a ticket, your customers are in the same queue. You have installed self-service on the front and kept the manual process behind it. Join the two up for one task and measure completions, because page views will tell you the refresh worked when it didn't.",
+     "headline": "Customers read about the task, then call you",
+     "text": "If the article ends with 'contact us', every reader who needs the task becomes a contact. I'd put budget into the completion step before writing any more content.",
      "steps": [
-      "Map every step of this task from first click to completion and mark which ones a person touches",
-      "Find the single step with the biggest drop-out and give it a named owner",
-      "Connect the final submit to the system that does the work for your most common case",
-      "Start reporting completions for this task, with page views as a secondary figure"
+      "Map each step of the task and mark which ones need a person today",
+      "Build the online version of the highest-volume step first",
+      "Show a confirmation on screen when the task completes",
+      "Start counting starts and completions for this task"
      ]
     },
     "mid": {
-     "headline": "It works, and it still feels like a 22-year-old aircraft",
-     "text": "I flew to Budapest on a two-year-old A320neo and came back on an A319 built over 22 years ago. Both got me home. One felt current and one felt like hard work. Your task completes for some people, and the rest end up in a queue. The gap is usually the exceptions, the cases your automation was never built to handle.",
+     "headline": "The common path works, unusual cases fall out",
+     "text": "The main route works for the straightforward customer. The second account, the old order and the name that doesn't match still end up with support, usually after the customer has filled everything in.",
      "steps": [
-      "List the five most common reasons a submission falls out to a person",
-      "Automate the most common exception with a clear rule",
-      "Show customers the status of their request in their account",
-      "Compare completions on this task month by month for the next quarter"
+      "List the five edge cases that reach support most often for this task",
+      "Detect each one at the first step and offer a specific next step",
+      "Pass any case the page can't handle to support with the details attached"
      ]
     },
     "high": {
-     "headline": "Customers finish without you",
-     "text": "The task completes end to end and you can prove it with numbers. Good. Now protect it. Every platform change, policy change or new product variant is a chance for a manual step to sneak back in. Keep an eye on the escalation rate and treat any rise as a fault.",
+     "headline": "Customers finish this on their own",
+     "text": "You measure completion and know where the rest drop out. The next gain sits in the rare cases and in keeping the page right as the process behind it changes.",
      "steps": [
-      "Set an alert if the escalation percentage for this task rises month on month",
-      "Review drop-out by step after every release",
-      "Use this task as the template for the next one you join up"
+      "Review the drop-out step every month",
+      "Assign one owner to the page and the process behind it"
      ]
     }
    }
   },
   {
-   "id": "the_handover",
-   "name": "The handover",
+   "id": "when_support_takes_over",
+   "name": "When support takes over",
    "questions": [
     {
-     "id": "the_handover_q1",
-     "text": "A customer gets stuck and moves to chat, phone or a ticket. What does the agent see?",
+     "id": "when_support_takes_over_q1",
+     "text": "A customer gives up on self-service and contacts support. What does the agent see?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Nothing. The customer starts again from their name and account number",
+       "label": "Nothing. The customer starts from zero",
        "score": 1
       },
       {
-       "label": "Their account details, with nothing about what they tried online",
+       "label": "The customer's account, with no sign they tried online",
        "score": 2
       },
       {
-       "label": "A note that they visited the help centre, with no detail of the steps",
+       "label": "A note that they visited the help centre, with no detail",
        "score": 3
       },
       {
-       "label": "The pages they viewed and the form fields they filled in",
+       "label": "The pages they viewed and the step where they stopped",
        "score": 4
       },
       {
-       "label": "The exact step they stopped at, what they entered and any error, before the agent says hello",
+       "label": "Everything they entered, the step that failed and why, in the ticket before the agent says hello",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "the_handover_q2",
-     "text": "From the first attempt online to the task being done, how many times does the customer give the same information?",
+     "id": "when_support_takes_over_q2",
+     "text": "How much does the customer repeat that they already typed online?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Three or more times, across the form, the bot and the agent",
+       "label": "They re-explain the whole problem and re-enter every detail",
        "score": 1
       },
       {
-       "label": "Twice, usually the order or account number and the reason for contact",
+       "label": "They re-enter most details after passing ID checks a second time",
        "score": 2
       },
       {
-       "label": "Once more, to confirm details the agent can mostly see",
+       "label": "They repeat some details because the form and the ticketing system store them differently",
        "score": 3
       },
       {
-       "label": "Only to pass identity checks",
+       "label": "They confirm what we already have and add one or two facts",
        "score": 4
       },
       {
-       "label": "Never. Identity and context carry across from the self-service attempt",
+       "label": "They repeat nothing, and the agent picks up at the failed step",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "the_handover_q3",
-     "text": "When your virtual assistant or bot can't help with this task, how does it hand over?",
+     "id": "when_support_takes_over_q3",
+     "text": "If a chatbot or virtual assistant is part of this task, what happens when it hands over to a person?",
      "max_score": 5,
      "answers": [
       {
-       "label": "It shows a phone number or contact form, and the conversation is lost",
+       "label": "There is no handover. The bot loops or ends the chat",
        "score": 1
       },
       {
-       "label": "It opens a ticket with the transcript attached, which agents rarely read",
+       "label": "The customer is told to call or email and starts again",
        "score": 2
       },
       {
-       "label": "It passes a summary to the agent, and the summary is often wrong",
+       "label": "The transcript passes over and the agent reads it while the customer waits",
        "score": 3
       },
       {
-       "label": "It passes a reliable summary and the customer's details into the agent's screen",
+       "label": "The transcript passes over with a short summary and the customer's intent tagged",
        "score": 4
       },
       {
-       "label": "It passes the summary and the step reached, and agents rate each handover so it improves",
+       "label": "The summary, intent and collected details arrive in the right queue and the agent continues from the last answer",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "repeatmins",
+     "id": "handovers",
      "type": "number",
-     "text": "On a typical handover for this task, how many minutes does the agent spend re-collecting details the customer already gave online?",
-     "hint": "Listen to five calls or read five chats. 0 means the agent starts with everything; 30 means the whole contact goes on rebuilding context. The hours figures divide by 60 minutes per hour, and the yearly figure multiplies by 12 months.",
+     "text": "In a typical month, how many times does this one task end up with a support agent?",
+     "hint": "Count calls, emails, chats and tickets for this task only. For scoring, 0 contacts scores 100 and 1,000 or more scores 0.",
+     "suffix": "contacts",
+     "min": 0,
+     "max": 100000,
+     "step": 10,
+     "default": 200,
+     "normalize_formula": "Math.max(0, 100 - x * 100 / 1000)"
+    },
+    {
+     "id": "rework",
+     "type": "number",
+     "text": "On each of those contacts, how many minutes does the agent spend re-collecting details the customer already gave online?",
+     "hint": "Include repeat ID checks, re-asking for order numbers and working out what the customer tried. We convert to hours using 60 minutes and to a year using 12 months. For scoring, 0 minutes scores 100 and 20 or more scores 0.",
      "suffix": "minutes",
      "min": 0,
-     "max": 30,
+     "max": 60,
      "step": 1,
-     "default": 6,
-     "normalize_formula": "Math.max(0, 100 - x * 100 / 30)"
+     "default": 4,
+     "normalize_formula": "Math.max(0, 100 - x * 100 / 20)"
     }
    ],
    "recommendations": {
     "low": {
-     "headline": "Your customers are paying for the gap between your systems",
-     "text": "Every time someone repeats their account number, they learn that the website and the contact centre are two different companies. Look at the hours figure in your results. That is agent time spent asking questions you already have the answers to. You don't need a new platform to fix the worst of it. Pass what the customer entered online to the agent who picks up the contact.",
+     "headline": "Your customers start again at the handover",
+     "text": "This is the part customers remember. They tried to help themselves, it didn't work, and then they're asked for the same order number twice. Look at your repeat hours figure. You pay for that time every month.",
      "steps": [
-      "Listen to five handover calls for this task and write down every question the customer had already answered",
-      "Send the form data and last step reached into the agent's view for this one task",
-      "Remove the identity questions the customer already passed when logged in",
-      "Measure handover minutes again after one month"
+      "Pass the details from the online form into the ticket automatically",
+      "Show the agent the step where the customer stopped",
+      "Remove the second ID check when the customer is already signed in",
+      "Track minutes spent re-collecting details on each contact"
      ]
     },
     "mid": {
-     "headline": "The agent has some of the story",
-     "text": "Your agents can see who the customer is and roughly where they've been. The customer still fills in the blanks. Close that last part and the contact gets shorter, and the customer stops feeling like they wasted their time trying online first.",
+     "headline": "The agent gets part of the story",
+     "text": "Support can see the customer tried and still has to ask what happened. Each re-asked question costs agent minutes and customer patience.",
      "steps": [
-      "Add the exact step and any error message to the handover record",
-      "Check bot summaries against twenty real transcripts and fix the most common mistake",
-      "Ask agents to flag every handover where they had to re-ask for something"
+      "Store form fields and ticket fields in the same structure",
+      "Add a short summary and the customer's intent to every bot or form handover",
+      "Route the handover to the queue that owns this task"
      ]
     },
     "high": {
-     "headline": "The handover carries the whole story",
-     "text": "When support takes over, the customer carries on from where they stopped. That is rare, and it's worth protecting. Use the agent ratings and the summaries you already have to find which questions customers still ask, then feed those back into the self-service route.",
+     "headline": "Support picks up where the customer stopped",
+     "text": "The agent sees what the customer entered and where it failed, so the conversation starts at the problem. Use those failed steps as your list of what to fix online next.",
      "steps": [
-      "Review agent handover ratings monthly and act on the lowest-rated cases",
-      "Feed the top three handover reasons back into the article or form for this task",
-      "Run the same handover check on your next highest-volume task"
+      "Review failed steps from handovers each month",
+      "Feed the top failure back into the self-service route"
      ]
     }
    }
   },
   {
-   "id": "ownership_and_honest_num",
-   "name": "Ownership and honest numbers",
+   "id": "joined_up_systems",
+   "name": "Joined-up systems",
    "questions": [
     {
-     "id": "ownership_and_honest_num_q1",
-     "text": "Who owns this task from the first search to the moment it is done?",
+     "id": "joined_up_systems_q1",
+     "text": "Think of every system this task touches, such as the help centre, community, account area, CRM and ticketing. How do they share what the customer did?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Nobody. Search sits with marketing, forms with IT and contacts with service",
+       "label": "They don't. Each team sees only its own system",
        "score": 1
       },
       {
-       "label": "Each team owns its piece and they meet when something breaks",
+       "label": "Someone copies details between systems by hand",
        "score": 2
       },
       {
-       "label": "One person coordinates it, with no say over the other teams' backlogs",
+       "label": "Overnight exports or batch syncs, so support sees yesterday's picture",
        "score": 3
       },
       {
-       "label": "One named owner with a budget and a say over each piece",
+       "label": "Most systems connect live, with one gap we work around",
        "score": 4
       },
       {
-       "label": "One named owner, and every team reports against the same success measure",
+       "label": "Every system this task touches reads and writes the same customer record in real time",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "ownership_and_honest_num_q2",
-     "text": "When you report self-service success to leadership, what number do you use for this task?",
+     "id": "joined_up_systems_q2",
+     "text": "Is there a step in this task where a person exists only to press a button a system could press?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Help centre visits or article views",
+       "label": "Several, and nobody owns removing them",
        "score": 1
       },
       {
-       "label": "Deflection, counted as anyone who viewed an article and didn't contact us that day",
+       "label": "One or two, and we treat them as normal",
        "score": 2
       },
       {
-       "label": "Deflection, checked against contacts over the following week",
+       "label": "We know where they are and have a plan with no date",
        "score": 3
       },
       {
-       "label": "Online completions as a share of all attempts",
+       "label": "One left, scheduled to go this year",
        "score": 4
       },
       {
-       "label": "Online completions plus contacts per completed task, tracked month by month",
-       "score": 5
-      }
-     ],
-     "type": "likert"
-    },
-    {
-     "id": "ownership_and_honest_num_q3",
-     "text": "Your community or knowledge base answers questions about this task. How do those answers get back into the main route?",
-     "max_score": 5,
-     "answers": [
-      {
-       "label": "They don't. Good community answers stay buried in threads",
-       "score": 1
-      },
-      {
-       "label": "Someone copies the best ones into articles when they have time",
-       "score": 2
-      },
-      {
-       "label": "Moderators tag answers for the knowledge team each week",
-       "score": 3
-      },
-      {
-       "label": "Tagged answers create article updates with an owner and a due date",
-       "score": 4
-      },
-      {
-       "label": "Tagging and summarisation flag repeat questions automatically, and the route changes within the month",
+       "label": "None. Every manual step needs real human judgement",
        "score": 5
       }
      ],
@@ -496,31 +452,118 @@
    ],
    "recommendations": {
     "low": {
-     "headline": "Everyone owns a piece and nobody owns the outcome",
-     "text": "This is the KISS problem. Marketing owns search, IT owns the form and service owns the calls, so each team can report success while the customer goes round in circles. Article views will make a refreshed help centre look like a win whatever happens to the customer. Give one person this task and agree the number every team reports against.",
+     "headline": "Each system knows a different part of the customer",
+     "text": "I had this at a Waitrose self-checkout. The camera could see me, the till could see the ibuprofen, and I still waited for someone to press a button because nothing was connected. The technology is often already in place. The joining up is what's missing.",
      "steps": [
-      "Name one owner for this task from search to completion",
-      "Replace article views with online completions in your next leadership report",
-      "Ask your community moderators for the ten questions about this task that come up most",
-      "Turn the top three community answers into updates to the main route this month"
+      "Draw every system this task touches on one page, with the data each one holds",
+      "Mark each place a person copies data between systems",
+      "Connect the highest-volume copy step first"
      ]
     },
     "mid": {
-     "headline": "You measure it, and the measure flatters you",
-     "text": "Deflection counted on the same day will tell you the help centre is doing well while the phone keeps ringing. Check contacts over a week and the picture changes. You have the structure in place. Tighten the measure so it reflects what customers manage to do.",
+     "headline": "Connected, with a few manual buttons left",
+     "text": "Most of the data flows. The remaining manual steps have no date to go, so they tend to stay another year.",
      "steps": [
-      "Extend your deflection window to seven days and compare the two figures",
-      "Give the task owner a say over the backlog items that affect completion",
-      "Set a due date on every tagged community answer"
+      "Put a date and an owner on each remaining manual step",
+      "Move this task's data from overnight syncs to live updates"
      ]
     },
     "high": {
-     "headline": "One owner, one honest number",
-     "text": "You have an owner, a measure that holds up and a way for community answers to improve the route. That puts you ahead of most of the brands I talk to. Keep the models and tagging trained on your own community so the answers fit how your customers talk, and keep the governance clear as you add more AI to the process.",
+     "headline": "Your systems work as one for this task",
+     "text": "The customer record is shared and people step in only where judgement is needed. Keep it simple as you add AI or new channels. Each new piece should read and write the same record.",
      "steps": [
-      "Review the success measure with leadership every quarter",
-      "Check that automated tagging and summaries use models trained on your own community content",
-      "Repeat this audit on a second task and compare the scores"
+      "Check any new tool against the shared customer record before you buy it",
+      "Re-test the handover after every platform upgrade"
+     ]
+    }
+   }
+  },
+  {
+   "id": "scoring_what_customers_c",
+   "name": "Scoring what customers can do today",
+   "questions": [
+    {
+     "id": "scoring_what_customers_c_q1",
+     "text": "When you last reported on this task, what did you count as success?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Articles published, or the help centre going live",
+       "score": 1
+      },
+      {
+       "label": "Page views and search volume",
+       "score": 2
+      },
+      {
+       "label": "Article ratings and 'was this helpful' clicks",
+       "score": 3
+      },
+      {
+       "label": "Contact rate for this task before and after changes",
+       "score": 4
+      },
+      {
+       "label": "Completions without contact, plus what customers repeated when they did contact us",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "scoring_what_customers_c_q2",
+     "text": "If your help centre was refreshed recently, how did you score this task in your own review?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We scored the new design and content plan, including pages still in progress",
+       "score": 1
+      },
+      {
+       "label": "We scored what the help centre will do once the next phase lands",
+       "score": 2
+      },
+      {
+       "label": "We scored the live pages and tested them ourselves",
+       "score": 3
+      },
+      {
+       "label": "We scored the live pages against real customer attempts, and the number dropped",
+       "score": 4
+      },
+      {
+       "label": "We score only what a customer can complete today, and the refresh had to earn its score like everything else",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You're scoring the plan",
+     "text": "A refreshed help centre is a good thing. If the score counts pages in progress or the next phase, it tells you what you hope customers can do. I'd rather know what they can do this morning.",
+     "steps": [
+      "Re-score this task on live pages only",
+      "Report completions without contact as the headline number",
+      "Remove articles published from your success measures"
+     ]
+    },
+    "mid": {
+     "headline": "Live pages, internal testers",
+     "text": "You score what's live, which is the hard part. The gap left is who does the testing. Staff know where everything is, and customers don't.",
+     "steps": [
+      "Recruit five real customers to attempt this task",
+      "Record where each one hesitates or gives up",
+      "Share the before and after contact rate with the whole team"
+     ]
+    },
+    "high": {
+     "headline": "You score what customers can do today",
+     "text": "You've let a refreshed help centre score poorly when real customers struggled, and changed it from that evidence. Run the same audit on your next highest-volume task.",
+     "steps": [
+      "Pick the next task by support contact volume",
+      "Run this audit on it with the same rules"
      ]
     }
    }
@@ -543,51 +586,44 @@
  },
  "computed_outputs": [
   {
-   "id": "handovers",
-   "label": "Customers handed to support each month on this task",
-   "format": "integer",
-   "formula": "Math.round(starts * escalation / 100)",
-   "show_in_result": true
-  },
-  {
-   "id": "repeathours",
-   "label": "Agent hours a month spent re-asking for details customers already gave online",
+   "id": "repeat-hours-month",
+   "label": "Agent hours a month spent re-collecting details on this one task",
    "format": "hours_per_period",
-   "formula": "Math.round(starts * escalation / 100 * repeatmins / 60)",
+   "formula": "handovers * rework / 60",
    "show_in_result": true
   },
   {
-   "id": "repeatyear",
-   "label": "Agent hours a year on the same re-asking",
+   "id": "repeat-hours-year",
+   "label": "Agent hours a year spent re-collecting details on this one task",
    "format": "hours",
-   "formula": "Math.round(starts * escalation / 100 * repeatmins / 60 * 12)",
+   "formula": "handovers * rework / 60 * 12",
    "show_in_result": true
   }
  ],
  "schema_version": "v2",
  "persona_selector": {
   "id": "role",
-  "text": "Which of these is closest to your role?",
+  "text": "Which best describes your role?",
   "answers": [
    {
-    "label": "I run customer service or the contact centre",
-    "tag": "service_lead"
+    "label": "Head of customer service or contact centre",
+    "tag": "cs-lead"
    },
    {
-    "label": "I own the website, help centre or digital self-service",
-    "tag": "digital_owner"
+    "label": "Digital, knowledge base or community lead",
+    "tag": "digital-lead"
    },
    {
-    "label": "I manage the community or knowledge base",
-    "tag": "community_knowledge"
+    "label": "Product or ecommerce owner",
+    "tag": "product-owner"
    },
    {
-    "label": "I'm a founder or operations lead in a smaller brand",
-    "tag": "founder_ops"
+    "label": "Founder or managing director",
+    "tag": "founder"
    },
    {
-    "label": "I lead IT or the platforms behind customer service",
-    "tag": "it_platforms"
+    "label": "IT or platform owner",
+    "tag": "it-lead"
    }
   ]
  }
