@@ -3,7 +3,7 @@
  "title": "GEO Pilot Approval Template Score",
  "subtitle": "Scores your GEO pilot case part by part against an approval template: scope, buyer questions, AI baseline, budget and time frame, qualified lead definition and who decides.",
  "brand": {
-  "accent": "#e7e7e7",
+  "accent": "#000000",
   "hero_badge": "Interactive Assessment"
  },
  "estimated_minutes": 8,
