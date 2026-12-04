@@ -1,5 +1,5 @@
 # Resource smoke failures
 
-Deploy: f234d578122b0ccf3f4ecd3b8807e1c8a513f75d at 2026-12-02T15:40:22.574Z
+Deploy: ccf36a9466ae8c55b3d2b8cc1b04c1333ebf5ed8 at 2026-12-04T11:43:01.862Z
 
-- jason-matson-mba-9c-assessment: data.json HTTP 404
+- suzie-kidger-19-assessment: data.json HTTP 404
