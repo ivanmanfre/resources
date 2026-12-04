@@ -1,0 +1,638 @@
+{
+ "slug": "suzie-kidger-19-assessment",
+ "title": "Holiday Hours Readiness Score",
+ "subtitle": "How ready your Google profile, other maps, website and team are for Christmas, New Year, Easter and bank holiday hours, before a customer finds a locked door.",
+ "brand": {
+  "accent": "#c9a96e",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "your_google_business_pro",
+   "name": "Your Google Business Profile",
+   "questions": [
+    {
+     "id": "your_google_business_pro_q1",
+     "text": "Last Christmas, what did your Google Business Profile say on the days you were shut or on shorter hours?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I don't know. I've never checked it over the holidays",
+       "score": 1
+      },
+      {
+       "label": "It showed our normal hours, and a customer told us they'd turned up to find us closed",
+       "score": 2
+      },
+      {
+       "label": "I added some holiday hours but missed a day or two between Christmas and New Year",
+       "score": 3
+      },
+      {
+       "label": "Every changed day was in, but I only added them in the last week of December",
+       "score": 4
+      },
+      {
+       "label": "Every changed day was in by early December, and I checked how it looked on a phone",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_google_business_pro_q2",
+     "text": "Open your profile right now. Where are this year's Christmas and New Year hours?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I can't remember how to log in to the profile",
+       "score": 1
+      },
+      {
+       "label": "I can log in, but I've never used 'Add holiday hours'",
+       "score": 2
+      },
+      {
+       "label": "I know where it is, but nothing's in for this year yet",
+       "score": 3
+      },
+      {
+       "label": "Christmas Day, Boxing Day and New Year's Day are in, the days in between aren't",
+       "score": 4
+      },
+      {
+       "label": "Every day from Christmas Eve to the 2nd of January is in, open or shut",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_google_business_pro_q3",
+     "text": "If you decide to close at short notice (snow, illness, a dead afternoon), what happens on Google?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing. Customers still see us as open",
+       "score": 1
+      },
+      {
+       "label": "We tape a sign to the door and leave Google as it is",
+       "score": 2
+      },
+      {
+       "label": "We update it the next day, once someone remembers",
+       "score": 3
+      },
+      {
+       "label": "We update it the same day, usually after someone's already turned up",
+       "score": 4
+      },
+      {
+       "label": "Whoever makes the call to close updates Google before the door gets locked",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_google_business_pro_q4",
+     "text": "When did you last look at your profile the way a customer sees it, by searching your name on a phone?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Never. I only ever see the dashboard",
+       "score": 1
+      },
+      {
+       "label": "Over a year ago",
+       "score": 2
+      },
+      {
+       "label": "Some time this year",
+       "score": 3
+      },
+      {
+       "label": "In the last month",
+       "score": 4
+      },
+      {
+       "label": "This week, and I checked the hours line for the next fortnight",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Customers will see 'Open' on Google while your door is locked",
+     "text": "Unless you add holiday hours, Google shows your normal hours right through Christmas. A customer checks, drives over, finds a handwritten sign on the glass and spends their money at the next place. It takes about two minutes to fix in your Google Business Profile. If you can't get into the profile at all, give me a shout and I'll help you get access back.",
+     "steps": [
+      "Log in to your Google Business Profile and confirm you're listed as an owner or manager",
+      "Open Hours, then Add holiday hours, and enter every changed day from Christmas Eve to the 2nd of January",
+      "Search your business name on your phone and check the hours line for each of those dates"
+     ]
+    },
+    "mid": {
+     "headline": "Your holiday hours are in, with gaps",
+     "text": "You know where holiday hours live. The gaps tend to be the days between Christmas and New Year, and the same-day closures when someone's ill or the weather turns. Those are exactly the days a customer drives over trusting what Google told them.",
+     "steps": [
+      "Add the in-between days (27th to 31st December) even if you're only closing an hour early",
+      "Agree that whoever decides to close updates Google before locking up",
+      "Put next year's Christmas hours in during the first week of December"
+     ]
+    },
+    "high": {
+     "headline": "Your Google profile is ready for the holidays",
+     "text": "Every changed day is in, it's in early, and you check it on a phone. Keep the same habit for Easter and the May bank holidays, which are easy to forget because they don't feel like holidays until the day arrives.",
+     "steps": [
+      "Add Easter and every 2027 bank holiday now, while you're logged in",
+      "Check the profile on your phone the day before each holiday",
+      "Look at your profile's calls and directions figures after the break to see how many people used it"
+     ]
+    }
+   }
+  },
+  {
+   "id": "other_maps_and_listings",
+   "name": "Other maps and listings",
+   "questions": [
+    {
+     "id": "other_maps_and_listings_q1",
+     "text": "Apart from Google, where else do your opening hours appear?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No idea",
+       "score": 1
+      },
+      {
+       "label": "I know there are others, like Apple Maps and Facebook, but I've never logged in to them",
+       "score": 2
+      },
+      {
+       "label": "I've claimed a couple, but they show our normal hours over the holidays",
+       "score": 3
+      },
+      {
+       "label": "Apple Maps, Bing and Facebook get our holiday hours, the directories don't",
+       "score": 4
+      },
+      {
+       "label": "I keep a written list of every place our hours appear and update each one for every holiday",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "other_maps_and_listings_q2",
+     "text": "Search your business in Apple Maps on an iPhone. What does it say about Boxing Day?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I've never seen our Apple Maps listing",
+       "score": 1
+      },
+      {
+       "label": "It's there, but we've never claimed it",
+       "score": 2
+      },
+      {
+       "label": "We've claimed it, but it shows normal hours over Christmas",
+       "score": 3
+      },
+      {
+       "label": "This year's hours are in, but nobody's checked how they look",
+       "score": 4
+      },
+      {
+       "label": "It shows this year's Christmas hours and I've checked it myself",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "other_maps_and_listings_q3",
+     "text": "Ask ChatGPT or Google AI Mode \"Is (your business name) open on Boxing Day?\" What comes back?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I've never asked an AI tool anything about our business",
+       "score": 1
+      },
+      {
+       "label": "It says we're open as normal, and we aren't",
+       "score": 2
+      },
+      {
+       "label": "It says it doesn't know and tells people to check Google",
+       "score": 3
+      },
+      {
+       "label": "It gets Christmas right but gets bank holidays wrong",
+       "score": 4
+      },
+      {
+       "label": "It gives the right hours, and I check it every holiday season",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Customers on Apple Maps and AI tools may be seeing your normal hours",
+     "text": "Google gets the attention, but plenty of customers search on an iPhone, in Bing, on Facebook, or by asking ChatGPT whether you're open. If those listings show your normal hours, the customer still ends up at a locked door. Start by finding out what each one says.",
+     "steps": [
+      "Search your business name in Apple Maps, Bing Maps and Facebook and write down what each one shows",
+      "Claim your Apple Maps listing through Apple Business Connect",
+      "Add your Christmas and New Year hours to every listing you've claimed"
+     ]
+    },
+    "mid": {
+     "headline": "Your other listings are half done",
+     "text": "You've claimed some of the places your hours appear, but the holiday hours don't always reach them. AI answers draw on these listings and your website, so one stale listing can get repeated back to a customer as fact.",
+     "steps": [
+      "Write a list of every listing that shows your hours",
+      "Update holiday hours on each listing the same day you update Google",
+      "Ask ChatGPT and Google AI Mode whether you're open on Boxing Day and note the answer"
+     ]
+    },
+    "high": {
+     "headline": "Your hours read the same wherever customers look",
+     "text": "You keep a list, you update it every holiday, and you've checked what AI tools say about you. Every month or two, ask a few real customer questions in AI Mode, ChatGPT and Perplexity and note who gets named, because those answers can change without you touching anything.",
+     "steps": [
+      "Add new listings to your list when you spot them, such as local directories and booking sites",
+      "Re-ask the AI tools about your hours a week before each holiday",
+      "Merge or remove any duplicate listings you find"
+     ]
+    }
+   }
+  },
+  {
+   "id": "your_website_on_a_phone",
+   "name": "Your website on a phone",
+   "questions": [
+    {
+     "id": "your_website_on_a_phone_q1",
+     "text": "On your phone, how long does it take to find your Christmas opening hours on your website?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "They aren't on the website",
+       "score": 1
+      },
+      {
+       "label": "They're on a page somewhere, but I'd have to dig for them",
+       "score": 2
+      },
+      {
+       "label": "They're on the contact page, below the normal hours",
+       "score": 3
+      },
+      {
+       "label": "There's a note on the home page I can see without scrolling",
+       "score": 4
+      },
+      {
+       "label": "Home page and contact page both show them, they match Google, and they come down after New Year",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_website_on_a_phone_q2",
+     "text": "On your phone, can you tap your phone number on the home page without closing anything first?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I'd have to close a cookie banner, a newsletter pop-up and a chat bubble first",
+       "score": 1
+      },
+      {
+       "label": "One or two things sit over the top before I can see it",
+       "score": 2
+      },
+      {
+       "label": "It's there, but it isn't tappable, so I'd have to copy it",
+       "score": 3
+      },
+      {
+       "label": "It's tappable once I scroll down a bit",
+       "score": 4
+      },
+      {
+       "label": "It's tappable at the top of the page with nothing in the way",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_website_on_a_phone_q3",
+     "text": "Do the hours on your website match the hours on Google right now?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I've never compared them",
+       "score": 1
+      },
+      {
+       "label": "They say different things and I'm not sure which is right",
+       "score": 2
+      },
+      {
+       "label": "Normal hours match, holiday hours are only on one of them",
+       "score": 3
+      },
+      {
+       "label": "They match now, but last Easter they didn't",
+       "score": 4
+      },
+      {
+       "label": "They match, and someone checks both side by side before every holiday",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Customers on a phone can't find your hours or your number",
+     "text": "A customer who checks your site on their phone and can't see your Christmas hours, or has to close three things to find your number, goes back to Google and rings the next business. I've done exactly that myself. Grab your phone and look at your site the way a customer would.",
+     "steps": [
+      "Add your Christmas and New Year hours near the top of your home page and your contact page",
+      "Make your phone number tappable at the top of the page on mobile",
+      "Remove any pop-up that covers the number on a phone"
+     ]
+    },
+    "mid": {
+     "headline": "Your hours are on the site, but hard to reach on a phone",
+     "text": "The information is there, but a customer on their phone has to scroll, dig or copy and paste to use it. In December, your holiday hours should be the first thing someone sees, and they should match Google exactly.",
+     "steps": [
+      "Move the holiday hours note near the top of the mobile home page so it shows without scrolling",
+      "Compare your website hours with Google side by side and fix any difference",
+      "Set a reminder to take the note down on the 3rd of January"
+     ]
+    },
+    "high": {
+     "headline": "Your website backs up what Google says",
+     "text": "Your hours match, your number is one tap away, and someone checks before each holiday. If someone else built your site, ask them for a holiday hours block you can edit yourself, so you're never waiting on a developer on Christmas Eve.",
+     "steps": [
+      "Test the site on an iPhone and an Android phone before each holiday",
+      "Ask your web developer for an editable holiday hours block on the home page",
+      "Recheck that your site still matches Google whenever you change either one"
+     ]
+    }
+   }
+  },
+  {
+   "id": "who_keeps_it_updated_and",
+   "name": "Who keeps it updated, and when",
+   "questions": [
+    {
+     "id": "who_keeps_it_updated_and_q1",
+     "text": "Who is responsible for updating your hours everywhere before a holiday?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody in particular. Whoever notices",
+       "score": 1
+      },
+      {
+       "label": "I assume our web person or agency does it, but I've never asked",
+       "score": 2
+      },
+      {
+       "label": "Me, when I remember",
+       "score": 3
+      },
+      {
+       "label": "One named person, but the steps aren't written down anywhere",
+       "score": 4
+      },
+      {
+       "label": "One named person with a written list of every place to update, and a cover person if they're off",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "who_keeps_it_updated_and_q2",
+     "text": "Which holidays are in your calendar as reminders to update your hours?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "None",
+       "score": 1
+      },
+      {
+       "label": "Christmas, once it's almost here",
+       "score": 2
+      },
+      {
+       "label": "Christmas and New Year",
+       "score": 3
+      },
+      {
+       "label": "Christmas, New Year and Easter",
+       "score": 4
+      },
+      {
+       "label": "Every bank holiday for the year, each with a reminder two weeks before",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "who_keeps_it_updated_and_q3",
+     "text": "After you've updated your hours, does anyone check what customers actually see?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No. Once it's done, it's done",
+       "score": 1
+      },
+      {
+       "label": "Only if a customer complains",
+       "score": 2
+      },
+      {
+       "label": "I check Google and nothing else",
+       "score": 3
+      },
+      {
+       "label": "I check Google and the website on my laptop",
+       "score": 4
+      },
+      {
+       "label": "Someone checks Google, Apple Maps and the website on a phone the day before each holiday",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "leadtime",
+     "type": "number",
+     "text": "For the next bank holiday, how many days before it will your holiday hours be live on Google?",
+     "hint": "Count back from the holiday itself. 14 days or more counts as full marks, since customers often plan trips a week or two ahead.",
+     "suffix": "days",
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "default": 3,
+     "normalize_formula": "Math.min(100, x * 100 / 14)"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Nobody owns your holiday hours",
+     "text": "If nobody's named, the update tends to happen on Christmas Eve or not at all. Holiday hours take a few minutes per listing, so the fix is giving the job to one person and putting the dates in the calendar now.",
+     "steps": [
+      "Name one person who updates your hours before every holiday",
+      "Put every 2027 bank holiday in their calendar with a reminder 14 days before",
+      "Write a list of every place your hours appear and share it with them"
+     ]
+    },
+    "mid": {
+     "headline": "Someone does it, but everything's in their head",
+     "text": "You've got a person and some dates, which is most of the work. The risk is that person being off sick in December, or Easter and the May bank holidays slipping because they aren't on the list. Write it down so anyone in the team could do it.",
+     "steps": [
+      "Write the update steps and the list of listings in one shared document",
+      "Name a cover person for when the usual person is off",
+      "Add Easter Monday and both May bank holidays to the reminders"
+     ]
+    },
+    "high": {
+     "headline": "Your holiday hours have an owner and a routine",
+     "text": "One named person, a written list, reminders for every bank holiday and a check on a phone the day before. Fold that check into your monthly website routine so a wrong listing gets caught in March as well as December.",
+     "steps": [
+      "Review the listings list every quarter and add any new ones",
+      "Log what you changed and when, so you can trace what happened if a customer complains",
+      "Ask a friend to look you up on their own phone before Christmas and tell you what they see"
+     ]
+    }
+   }
+  },
+  {
+   "id": "what_s_riding_on_it",
+   "name": "What's riding on it",
+   "questions": [
+    {
+     "id": "changedays",
+     "type": "number",
+     "text": "Between Christmas Eve and the 2nd of January, on how many days are your hours different from normal?",
+     "hint": "Count closed days and shorter days. That window is 10 days, so 10 changed days counts as the highest exposure.",
+     "suffix": "days",
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "default": 5,
+     "normalize_formula": "Math.max(0, 100 - x * 10)"
+    },
+    {
+     "id": "maptakings",
+     "type": "number",
+     "text": "On a normal trading day, roughly how much do customers who found you on Google or maps spend with you?",
+     "hint": "A rough figure is fine. Your till, booking system, or the calls and directions in your Google Business Profile are good starting points. £2,000 or more a day counts as the highest exposure.",
+     "suffix": "£ a day",
+     "min": 0,
+     "max": 20000,
+     "step": 50,
+     "default": 500,
+     "normalize_formula": "Math.max(0, 100 - x / 20)"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "A big slice of your December takings depends on listings being right",
+     "text": "You've got lots of changed days and a good share of your custom comes through Google and maps. Each of those days is a day a wrong listing can send someone to a locked door and on to the next business. There's still time to get it right before Christmas.",
+     "steps": [
+      "Enter every changed day on Google this week",
+      "Update Apple Maps, Facebook and your website on the same day",
+      "Check every listing on your phone on the 23rd of December"
+     ]
+    },
+    "mid": {
+     "headline": "Some of your takings are exposed over the break",
+     "text": "Your exposure sits in the middle. Fewer changed days or an earlier update both bring it down, and getting your hours live a fortnight ahead gives customers time to plan around you.",
+     "steps": [
+      "Get your holiday hours live at least 14 days before each holiday",
+      "Group your changed days into simple blocks where you can, because 'closed 25th to 27th' is easier to list correctly than five different short days",
+      "Check your Google Business Profile calls and directions from last year's break to see how many people relied on it"
+     ]
+    },
+    "high": {
+     "headline": "Your hours go live early and your exposure is small",
+     "text": "You have few changed days, or your hours go live well ahead, so a wrong listing has less room to cost you. Keep the same lead time for Easter and the bank holidays. If you'd like a second pair of eyes on your listings before then, give me a shout and I'll take a look.",
+     "steps": [
+      "Put your Easter 2027 hours live by mid-March (Easter Sunday is 28 March)",
+      "Keep the same 14-day lead time for every bank holiday",
+      "Recheck the figure in your results each December as your takings change"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "takings-at-stake",
+   "label": "Normal-day spend from Google and maps customers across your changed-hours days",
+   "format": "currency",
+   "formula": "changedays * maptakings",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which best describes you?",
+  "answers": [
+   {
+    "label": "I run a shop or showroom",
+    "tag": "shop"
+   },
+   {
+    "label": "I run a café, restaurant or pub",
+    "tag": "hospitality"
+   },
+   {
+    "label": "I run a salon, clinic or studio that people book into",
+    "tag": "appointments"
+   },
+   {
+    "label": "I run a trade or service business with premises customers visit",
+    "tag": "trades"
+   },
+   {
+    "label": "I look after the listings and website for a local business",
+    "tag": "marketer"
+   }
+  ]
+ }
+}
