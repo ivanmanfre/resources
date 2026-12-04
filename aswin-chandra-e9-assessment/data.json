@@ -1,0 +1,630 @@
+{
+ "slug": "aswin-chandra-e9-assessment",
+ "title": "Stale Listings Score",
+ "subtitle": "How likely ChatGPT, Gemini and Claude are to repeat an old name, address, opening hours, service or language about your business.",
+ "brand": {
+  "accent": "#c4230c",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "your_own_website_and_pro",
+   "name": "Your own website and profiles",
+   "questions": [
+    {
+     "id": "your_own_website_and_pro_q1",
+     "text": "Open your website, your Google Business Profile and your LinkedIn page side by side. How well do the company name, address, phone and opening hours match?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never compared them, and I would guess at least one is out of date",
+       "score": 1
+      },
+      {
+       "label": "I compared them once, found differences, and some are still unfixed",
+       "score": 2
+      },
+      {
+       "label": "Name and address match, the hours or phone number differ somewhere",
+       "score": 3
+      },
+      {
+       "label": "All three match, and I checked within the last 6 months",
+       "score": 4
+      },
+      {
+       "label": "All three match, and I update them on the same day anything changes",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_own_website_and_pro_q2",
+     "text": "Think of the exact word a client types when looking for a business like yours. How does your website use that word?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never checked which word clients use",
+       "score": 1
+      },
+      {
+       "label": "We describe ourselves with our own internal term, which clients rarely say",
+       "score": 2
+      },
+      {
+       "label": "We use the client's word in one language only",
+       "score": 3
+      },
+      {
+       "label": "We use the client's word in our main language and checked it in one other",
+       "score": 4
+      },
+      {
+       "label": "We checked the client's word in every language our clients use, and those exact words are on the site",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "your_own_website_and_pro_q3",
+     "text": "The last time you stopped offering a service, what happened to the pages that described it?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Old service pages are still live, and I am not sure which ones",
+       "score": 1
+      },
+      {
+       "label": "We removed the menu link, and the old page still exists",
+       "score": 2
+      },
+      {
+       "label": "We deleted the pages on our site, and outside profiles still list the old service",
+       "score": 3
+      },
+      {
+       "label": "We updated the site and our main profiles within a month",
+       "score": 4
+      },
+      {
+       "label": "We keep a list of every page that names our services and update all of them together",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your own pages disagree with each other",
+     "text": "An AI assistant can only describe you with words it has already seen about you. If your site says you open at 8 and your Google profile says 9, you gave it two answers and no way to pick the right one. Start with the pages you control, because they are the fastest to fix.",
+     "steps": [
+      "Put your website, Google Business Profile and LinkedIn page side by side and list every difference in name, address, phone, hours and services",
+      "Fix all of them on the same day",
+      "Write down the word your clients type for what you do and put it on your homepage"
+     ]
+    },
+    "mid": {
+     "headline": "The basics match, the details drift",
+     "text": "Name and address usually get fixed first. Hours, phone numbers and old service pages stay wrong because nobody on the team is responsible for them, and those are the details a caller acts on.",
+     "steps": [
+      "Name one person who updates every profile when hours or services change",
+      "Delete or redirect service pages for work you no longer offer",
+      "Recheck your site and main profiles every quarter and write down the date"
+     ]
+    },
+    "high": {
+     "headline": "Your own words are in order",
+     "text": "Your site and profiles say the same thing. The bigger risk now sits on pages other people control and in languages you have not tested yet.",
+     "steps": [
+      "Keep the same-day update habit",
+      "Move your attention to directories and old press",
+      "Test your category word in every language your clients use"
+     ]
+    }
+   }
+  },
+  {
+   "id": "listings_other_people_co",
+   "name": "Listings other people control",
+   "questions": [
+    {
+     "id": "listings_other_people_co_q1",
+     "text": "Directories, chamber listings, review sites and map apps all describe your business. How well do you know them?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I could name two of them at most",
+       "score": 1
+      },
+      {
+       "label": "I know several exist, and I have never claimed any",
+       "score": 2
+      },
+      {
+       "label": "I claimed the big ones, and I have never opened the smaller directories",
+       "score": 3
+      },
+      {
+       "label": "I have a written list and edit access to most of them",
+       "score": 4
+      },
+      {
+       "label": "I have a written list with who controls each one, and I checked every entry this year",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "listings_other_people_co_q2",
+     "text": "Search your old address or old phone number in quotes. What comes back?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never tried this",
+       "score": 1
+      },
+      {
+       "label": "Several pages still show the old details next to our name",
+       "score": 2
+      },
+      {
+       "label": "A few pages show old details, and my correction requests got no reply",
+       "score": 3
+      },
+      {
+       "label": "One or two pages are left, and correction requests are sent and dated",
+       "score": 4
+      },
+      {
+       "label": "No page shows the old details, or we have never moved or changed numbers",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "unchecked",
+     "type": "number",
+     "text": "How many pages or profiles that mention your business have you NOT opened in the last 12 months?",
+     "hint": "Count directories, review sites, map apps, chamber listings, partner pages and old articles. Each unchecked page lowers this sub-score by 10 points, so 10 or more scores zero.",
+     "suffix": "pages",
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "default": 8,
+     "normalize_formula": "Math.max(0, 100 - x * 10)"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Other people are describing your business",
+     "text": "Building our fiduciary index, the part that surprised me most was how little of what AI knows about a company comes from the company itself. Directories, chambers and review sites supply a lot of it, and you have not opened most of them.",
+     "steps": [
+      "Search your company name, your old address and your old phone number in quotes and list every page that comes back",
+      "Claim every listing that allows it",
+      "Send a correction request for each listing with old details and write down the date you sent it"
+     ]
+    },
+    "mid": {
+     "headline": "The big listings are claimed, the small ones are open",
+     "text": "Claimed profiles stay current. The small directories you never opened keep your old phone number, and an assistant with web search on can still find them.",
+     "steps": [
+      "Turn your list into a sheet with the URL, who controls the page and the last date you checked it",
+      "Work through the unchecked pages, five per week",
+      "Follow up on any correction that got no reply after two weeks"
+     ]
+    },
+    "high": {
+     "headline": "You watch the listings you do not own",
+     "text": "You know where you are listed and who can edit each page. Keep the dates in the sheet, because a third party can edit a listing you checked last year without telling you.",
+     "steps": [
+      "Recheck the full list once a year",
+      "Add a new listing to the sheet on the day you find it",
+      "Ask partners who link to you to use your current name and details"
+     ]
+    }
+   }
+  },
+  {
+   "id": "old_press_and_the_name_t",
+   "name": "Old press and the name trail",
+   "questions": [
+    {
+     "id": "old_press_and_the_name_t_q1",
+     "text": "Think of the articles written about you over the years. How many still carry an old name, an old address or a service you no longer offer?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I do not know which articles exist",
+       "score": 1
+      },
+      {
+       "label": "I know of some with old details, and I have contacted nobody",
+       "score": 2
+      },
+      {
+       "label": "I asked one or two publishers for an update and never followed up",
+       "score": 3
+      },
+      {
+       "label": "Every article I know about is updated or carries a correction",
+       "score": 4
+      },
+      {
+       "label": "I keep a coverage list, and pages with our current details now outnumber the old ones",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "old_press_and_the_name_t_q2",
+     "text": "If your company changed its name, how far did the new name reach?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We changed the website and the logo, and nothing else",
+       "score": 1
+      },
+      {
+       "label": "Website plus our social profiles",
+       "score": 2
+      },
+      {
+       "label": "Website, profiles and the main directories",
+       "score": 3
+      },
+      {
+       "label": "All of the above, plus update requests to old press and partner pages",
+       "score": 4
+      },
+      {
+       "label": "We tracked every page with the old name until the new name appeared more often, or we never renamed",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "old_press_and_the_name_t_q3",
+     "text": "Ask an AI assistant about firms in your sector. Which name and details does it use for you?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never asked",
+       "score": 1
+      },
+      {
+       "label": "It uses an old name or confuses us with another firm",
+       "score": 2
+      },
+      {
+       "label": "It mixes old and current details in the same answer",
+       "score": 3
+      },
+      {
+       "label": "It uses our current name with one or two old details",
+       "score": 4
+      },
+      {
+       "label": "It uses our current name and current details in every answer I checked",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "The old name is still winning",
+     "text": "A Luxembourg company renamed in October 2025. A year later we counted 68 AI answers with the old name and 4 with the new one. The firm had updated its website, and years of articles, directories and partner pages still carried the old name. Those pages outnumbered the new ones.",
+     "steps": [
+      "List every article and page you can find that uses an old name, address or service",
+      "Ask each publisher for an update or a short correction note",
+      "Publish new pages with your current name so they start to outnumber the old ones",
+      "Ask an assistant about your sector and count which name it uses"
+     ]
+    },
+    "mid": {
+     "headline": "The trail is partly cleaned up",
+     "text": "You fixed the pages you know about. The models learned from years of pages, including the ones you forgot, and with web search on they mostly find pages that still use the old details.",
+     "steps": [
+      "Search the old name in quotes and go past the first page of results",
+      "Count old-name pages against current-name pages every quarter",
+      "Rerun the same sector question and note the month the old name stops showing up"
+     ]
+    },
+    "high": {
+     "headline": "AI repeats your current name",
+     "text": "In the answers you checked, the assistants used your current name and current details. Keep the coverage list going, because every journalist who writes about you copies details from somewhere.",
+     "steps": [
+      "Send new press contacts a short fact sheet with your current name, address and services",
+      "Add every new article to the coverage list",
+      "Repeat the old-name search once a year"
+     ]
+    }
+   }
+  },
+  {
+   "id": "every_language_your_clie",
+   "name": "Every language your clients use",
+   "questions": [
+    {
+     "id": "every_language_your_clie_q1",
+     "text": "In how many of your clients' languages does your business have a description written for that language?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "One language, and our clients use at least three",
+       "score": 1
+      },
+      {
+       "label": "One language, plus a machine translation nobody reviewed",
+       "score": 2
+      },
+      {
+       "label": "Two languages written properly, the others missing",
+       "score": 3
+      },
+      {
+       "label": "Every client language on our site, and outside profiles in one language only",
+       "score": 4
+      },
+      {
+       "label": "Every client language on our site and on our main outside profiles",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "every_language_your_clie_q2",
+     "text": "ChatGPT often runs searches in English before it answers a French or German question. How well does the English web know your business?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never looked at English pages about us",
+       "score": 1
+      },
+      {
+       "label": "Almost no English page mentions us",
+       "score": 2
+      },
+      {
+       "label": "A few English pages exist, some with old details",
+       "score": 3
+      },
+      {
+       "label": "We have an English page on our site and a few current English listings",
+       "score": 4
+      },
+      {
+       "label": "Current English pages exist on our site and elsewhere, with the same details as our other languages",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "every_language_your_clie_q3",
+     "text": "Have you asked AI assistants about your business in each language your clients use?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Never, or only in English",
+       "score": 1
+      },
+      {
+       "label": "Once, in my own language",
+       "score": 2
+      },
+      {
+       "label": "In two languages",
+       "score": 3
+      },
+      {
+       "label": "In every client language, at least once",
+       "score": 4
+      },
+      {
+       "label": "In every client language, on a schedule, comparing what changes",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "AI may describe you in a language you never wrote in",
+     "text": "Peec AI analysed over 20 million of the background searches ChatGPT runs before it answers. For non-English prompts, 43% of those searches were in English. If the English web barely knows you, a French-speaking client can get an answer without your name in it.",
+     "steps": [
+      "Write a short description of your business in each language your clients use",
+      "Add a current English page, even if none of your clients speak English",
+      "Ask ChatGPT, Gemini and Claude about your business in each client language and save the answers"
+     ]
+    },
+    "mid": {
+     "headline": "Some languages are covered, the others are guesses",
+     "text": "Your site covers some client languages well and relies on translation for the rest. Translation can change the industry you belong to. When I asked for the best fiduciaries in Luxembourg, ChatGPT and Claude read the word as two different industries and agreed on exactly one firm.",
+     "steps": [
+      "Check that your category word means the same thing in every language you use",
+      "Bring your outside profiles up to the same languages as your site",
+      "Ask the same question in each language and compare the shortlists"
+     ]
+    },
+    "high": {
+     "headline": "You exist in every language your clients use",
+     "text": "Your details read the same in each client language, and you test them on a schedule. Watch the category word most closely, since a model has to know what you are before it can name you.",
+     "steps": [
+      "Keep the language checks on the same schedule as your other checks",
+      "Update every language version on the day one of them changes",
+      "Add a language when a new client group starts searching in it"
+     ]
+    }
+   }
+  },
+  {
+   "id": "dated_ai_checks",
+   "name": "Dated AI checks",
+   "questions": [
+    {
+     "id": "dated_ai_checks_q1",
+     "text": "When you check what AI says about your business, what do you write down?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I do not check",
+       "score": 1
+      },
+      {
+       "label": "I read the answer and move on",
+       "score": 2
+      },
+      {
+       "label": "I take screenshots with no date",
+       "score": 3
+      },
+      {
+       "label": "I save the answer with the date",
+       "score": 4
+      },
+      {
+       "label": "I save the answer with the date, the assistant and the model version",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "dated_ai_checks_q2",
+     "text": "A new model came out last month. What happens to your baseline?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I did not know a new model came out",
+       "score": 1
+      },
+      {
+       "label": "I compare against last month's results as if nothing changed",
+       "score": 2
+      },
+      {
+       "label": "I noticed the release and did not rerun anything",
+       "score": 3
+      },
+      {
+       "label": "I rerun my questions on the new model when I find out",
+       "score": 4
+      },
+      {
+       "label": "I rerun the same questions on the new model and start a new baseline, kept apart from the old one",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "months",
+     "type": "number",
+     "text": "How many months ago did you last ask ChatGPT, Gemini or Claude what they say about your business?",
+     "hint": "Never checked? Enter 24. Each month lowers this sub-score by one twelfth, so 12 months or more scores zero.",
+     "suffix": "months",
+     "min": 0,
+     "max": 36,
+     "step": 1,
+     "default": 6,
+     "normalize_formula": "Math.max(0, 100 - x * 100 / 12)"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You have no record of what AI said about you",
+     "text": "In November, Anthropic, Google and OpenAI shipped new models within 8 days. A new model can give a different shortlist for the same question. Without a date and a model version, you cannot tell whether you dropped out or the model changed.",
+     "steps": [
+      "Write 5 questions a client would ask to find a business like yours",
+      "Ask them in ChatGPT, Gemini and Claude this week",
+      "Save every answer with the date, the assistant and the model version"
+     ]
+    },
+    "mid": {
+     "headline": "You check, and the checks cannot be compared",
+     "text": "A screenshot with no date or model name tells you what one answer said once. When the model changes, last month's number stops being a fair comparison.",
+     "steps": [
+      "Add the date and the model version to every saved answer",
+      "Ask each question several times, since one run is a snapshot",
+      "Start a new baseline every time a model changes"
+     ]
+    },
+    "high": {
+     "headline": "Your checks carry dates and versions",
+     "text": "You can tell a model change from a real drop in visibility. Google's AI Mode header no longer shows which Gemini model answered, so write down when the version was hidden from you.",
+     "steps": [
+      "Keep one baseline per model version",
+      "Note any answer where you could not see the model version",
+      "Rerun your full question set within a week of each major release"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "unchecked-pages-total",
+   "label": "Pages AI can read that you have not opened this year",
+   "format": "integer",
+   "formula": "unchecked",
+   "show_in_result": true
+  },
+  {
+   "id": "unchecked-share-of-year",
+   "label": "Share of the past 12 months with no check on what AI says about you",
+   "format": "percent",
+   "formula": "Math.min(100, months * 100 / 12)",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which describes you best?",
+  "answers": [
+   {
+    "label": "I run a local business with walk-in or phone customers",
+    "tag": "local_business"
+   },
+   {
+    "label": "I run a professional firm (fiduciaire, accounting, legal or advisory)",
+    "tag": "professional_firm"
+   },
+   {
+    "label": "We changed our name, address or services in the last 3 years",
+    "tag": "recent_change"
+   },
+   {
+    "label": "I handle marketing for someone else's company",
+    "tag": "marketing_lead"
+   }
+  ]
+ }
+}
