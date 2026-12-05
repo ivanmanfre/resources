@@ -3,7 +3,7 @@
  "title": "HubSpot Portal Health Score",
  "subtitle": "Scores how far a revenue leader can trust their HubSpot portal today across lead definition, pipeline, ownership, data flow, lists, sequences and reports.",
  "brand": {
-  "accent": "#123d2f",
+  "accent": "#fb4b01",
   "hero_badge": "Interactive Assessment"
  },
  "estimated_minutes": 8,
