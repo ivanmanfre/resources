@@ -3,7 +3,7 @@
  "title": "Product Teardown Score",
  "subtitle": "Score the product buyers see today on clarity, finish and focus, the three things that decide whether a deal moves after the demo.",
  "brand": {
-  "accent": "#797979",
+  "accent": "#000000",
   "hero_badge": "Interactive Assessment"
  },
  "estimated_minutes": 8,
