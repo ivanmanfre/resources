@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="DesignX">
 
 <meta name="twitter:card" content="summary">
-
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&amp;display=swap">
 <!-- shared.js self-heals a shared.css <link> onto document.head when none is
      present, which would land AFTER the block below and win the cascade on
      source order. Linking it ourselves here keeps our rules last. -->
@@ -27,23 +27,23 @@
   --ground-ink-soft: #515357;
   --ground-line: #d5d5d6;
   --surface: #ffffff;
-  --ink: #14161c;
-  --ink-soft: #515357;
-  --ink-mute: #7b7d80;
-  --hairline: #dcdcdd;
-  --sunk: #f6f6f6;
-  --accent: #797979;
+  --ink: #000000;
+  --ink-soft: #424242;
+  --ink-mute: #707070;
+  --hairline: #d9d9d9;
+  --sunk: #f5f5f5;
+  --accent: #000000;
   --accent-ink: #ffffff;
-  --accent-readable: #797979;
-  --accent-on-ground: #797979;
+  --accent-readable: #000000;
+  --accent-on-ground: #000000;
   --radius: 4px;
   --radius-sm: min(4px, 8px);
-  --font-body: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-head: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-head: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --logo-max-h: 48px;
   --bar-bg: #ffffff;
-  --bar-ink: #14161c;
-  --bar-line: #d9dadb;
+  --bar-ink: #000000;
+  --bar-line: #d6d6d6;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -122,19 +122,19 @@ a { color: inherit; }
 #lmc-root {
   --paper: #ffffff;
   --paper-raise: #ffffff;
-  --paper-sunk: #f6f6f6;
-  --ink: #14161c;
-  --ink-soft: #515357;
-  --ink-mute: #7b7d80;
-  --hairline: #dcdcdd;
-  --hairline-bold: #dcdcdd;
-  --accent: #797979;
-  --accent-light: #797979;
-  --accent-ink: #797979;
-  --accent-soft: #f6f6f6;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-drama: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --paper-sunk: #f5f5f5;
+  --ink: #000000;
+  --ink-soft: #424242;
+  --ink-mute: #707070;
+  --hairline: #d9d9d9;
+  --hairline-bold: #d9d9d9;
+  --accent: #000000;
+  --accent-light: #000000;
+  --accent-ink: #000000;
+  --accent-soft: #f5f5f5;
+  --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-drama: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   display: block; min-height: 620px;
   background: var(--sunk); border: 1px solid var(--hairline); border-radius: var(--radius);
 }
@@ -227,7 +227,7 @@ a { color: inherit; }
 
 <header class="in-head">
   <div class="wrap in-head-in">
-    <span class="mark"><span class="wordmark">DesignX</span></span>
+    <span class="mark"><img class="logo-img" src="https://bjbvqvzbzczjbatgmccb.supabase.co/storage/v1/object/public/lm-og/story-logo-ryan-perdue-b3-b1796466349-657dcd59.png" alt="DesignX logo"></span>
     <span class="in-domain">DESIGNX.IO</span>
   </div>
 </header>
