@@ -1,0 +1,590 @@
+{
+ "slug": "seth-rexilius-d5-assessment",
+ "title": "Shelf Test Score",
+ "subtitle": "Scores the pack you sell today against a stranger's three-second glance from six feet, across legibility, category cues, brand recognition, price match and range.",
+ "brand": {
+  "accent": "#b8a775",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "six_foot_legibility",
+   "name": "Six-Foot Legibility",
+   "questions": [
+    {
+     "id": "six_foot_legibility_q1",
+     "text": "Prop your current pack on a shelf and step back six feet. What can you read?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing clearly. Brand name, product name and claims blur into one block of type.",
+       "score": 1
+      },
+      {
+       "label": "The logo if I squint. The product name disappears.",
+       "score": 2
+      },
+      {
+       "label": "Brand and product name hold up. Everything else turns into texture.",
+       "score": 3
+      },
+      {
+       "label": "Brand and product name read cleanly, and one claim holds up too.",
+       "score": 4
+      },
+      {
+       "label": "Brand, product and the one message I care about all read in under three seconds.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "six_foot_legibility_q2",
+     "text": "Cover the pack with your hand, then uncover it for three seconds. Where does your eye land first?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I can't say. Five things on the front compete at the same weight.",
+       "score": 1
+      },
+      {
+       "label": "On a claim badge or a burst someone added late in the process.",
+       "score": 2
+      },
+      {
+       "label": "On the illustration, and I find the brand second or third.",
+       "score": 3
+      },
+      {
+       "label": "On the brand mark, with the product name a clear second.",
+       "score": 4
+      },
+      {
+       "label": "On the one thing I chose to lead with, and my eye moves in the order I planned.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "six_foot_legibility_q3",
+     "text": "How many separate messages sit on your front panel today?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Seven or more. Every retailer request and certification badge ended up on the front.",
+       "score": 1
+      },
+      {
+       "label": "Five or six, and we still argue about which ones to cut.",
+       "score": 2
+      },
+      {
+       "label": "Four. Two of them could move to the back panel.",
+       "score": 3
+      },
+      {
+       "label": "Three, each with a clear rank in size.",
+       "score": 4
+      },
+      {
+       "label": "One lead message, with everything else held to the side or back panel.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your pack blurs at six feet",
+     "text": "I'd start here before anything else. A shopper gives you about three seconds, and right now they spend it squinting. You've added so many messages to the front that the one you care about got smaller.",
+     "steps": [
+      "Print your front panel at actual size, tape it to a wall and read it from six feet.",
+      "Pick one lead message and move everything else to the side or back panel.",
+      "Size the brand and product name for the far read before you place a single claim."
+     ]
+    },
+    "mid": {
+     "headline": "The far read holds and the focal point drifts",
+     "text": "Your brand survives the distance. Where the eye goes after that is still up for grabs, and in my experience it goes to whatever someone added last.",
+     "steps": [
+      "Run the cover-and-uncover test with five people and write down where each one looked first.",
+      "Rank every front-panel element by size and cut anything below third place."
+     ]
+    },
+    "high": {
+     "headline": "Your front panel reads in one look",
+     "text": "You've done the hard part. Shoppers can read you from across the aisle and the eye moves where you planned. Protect it, because every retailer will ask you to add something.",
+     "steps": [
+      "Write down the hierarchy rules so the next SKU follows them.",
+      "Re-run the six-foot check on every new proof before it goes to print."
+     ]
+    }
+   }
+  },
+  {
+   "id": "category_cues",
+   "name": "Category Cues",
+   "questions": [
+    {
+     "id": "category_cues_q1",
+     "text": "A shopper who has never heard of you sees your pack for three seconds. Could they name what's inside?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I doubt it. Friends have guessed the wrong aisle.",
+       "score": 1
+      },
+      {
+       "label": "Only after they read the small print.",
+       "score": 2
+      },
+      {
+       "label": "They'd get the aisle and probably miss the product type.",
+       "score": 3
+      },
+      {
+       "label": "Yes, from color, shape and imagery working together.",
+       "score": 4
+      },
+      {
+       "label": "Yes, and they'd also guess roughly where we sit on price.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "category_cues_q2",
+     "text": "How does your pack sit against the category codes on the shelf around it?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I've never stood in the aisle and looked at us next to competitors.",
+       "score": 1
+      },
+      {
+       "label": "We copy the category leader so closely that shoppers mistake us for them.",
+       "score": 2
+      },
+      {
+       "label": "We broke the codes for style, and shoppers sometimes skip past us.",
+       "score": 3
+      },
+      {
+       "label": "We keep the codes shoppers rely on and break one on purpose.",
+       "score": 4
+      },
+      {
+       "label": "I know which codes we keep and which we break, and I've watched shoppers in the aisle find us.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "strangers",
+     "type": "number",
+     "text": "Show your current pack for three seconds to 10 people outside your company. How many correctly named the product category?",
+     "hint": "Show it cold with zero explanation and count only clear right answers. Run it before you trust any other score here.",
+     "suffix": "of 10",
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "default": 5,
+     "normalize_formula": "x * 10"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Shoppers can't tell what you sell",
+     "text": "If a stranger can't name the product in three seconds, they walk past. Your story and your ingredients never get read.",
+     "steps": [
+      "Stand in your aisle and photograph your pack next to the five nearest competitors.",
+      "List the color, shape and imagery codes the category uses, then mark which ones your pack carries.",
+      "Re-run the 10-stranger test after every change."
+     ]
+    },
+    "mid": {
+     "headline": "Shoppers get the aisle and miss the product",
+     "text": "People place you in the right section. They lose you on what exactly you are, and usually that comes down to one code broken too many or none broken at all.",
+     "steps": [
+      "Ask the strangers who missed what they thought it was and write their exact words down.",
+      "Choose one category code to keep loud and one to break on purpose."
+     ]
+    },
+    "high": {
+     "headline": "You own your category read",
+     "text": "Strangers know what you are, and you broke a code on purpose to get noticed. That's the call you can't fully prove on a slide, and you made it anyway.",
+     "steps": [
+      "Recheck the aisle every quarter, since competitors will copy the code you broke.",
+      "Keep the 10-stranger test in your approval process for every new SKU."
+     ]
+    }
+   }
+  },
+  {
+   "id": "brand_before_flavor",
+   "name": "Brand Before Flavor",
+   "questions": [
+    {
+     "id": "brand_before_flavor_q1",
+     "text": "Line up your SKUs and cover every flavor name. Can a shopper tell they come from one brand?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No. Each SKU looks like a different company made it.",
+       "score": 1
+      },
+      {
+       "label": "Barely. The logo is small and changes position across the range.",
+       "score": 2
+      },
+      {
+       "label": "Mostly. The logo holds, and each flavor color overpowers it.",
+       "score": 3
+      },
+      {
+       "label": "Yes. The brand block sits in the same spot at the same size on every pack.",
+       "score": 4
+      },
+      {
+       "label": "Yes, from across the aisle, before anyone reads a word.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "brand_before_flavor_q2",
+     "text": "When a returning customer scans your shelf, what do they find first?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Neither. They scan the shelf twice or ask a store employee.",
+       "score": 1
+      },
+      {
+       "label": "The flavor color, and then they hunt for our name.",
+       "score": 2
+      },
+      {
+       "label": "The flavor, and they find the brand a beat later.",
+       "score": 3
+      },
+      {
+       "label": "Our brand block first, then the flavor.",
+       "score": 4
+      },
+      {
+       "label": "Our brand from six feet, then the exact flavor within a second.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "brandfirst",
+     "type": "number",
+     "text": "Show the same 10 people a photo of your shelf section for three seconds. How many could point to your brand?",
+     "hint": "Use a real photo of your current shelf set. Count a point only when they find you without help.",
+     "suffix": "of 10",
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "default": 5,
+     "normalize_formula": "x * 10"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your flavors are louder than your brand",
+     "text": "You've let each SKU go its own way, so a returning customer has to hunt for you every trip. People buy you once and then lose you on the shelf.",
+     "steps": [
+      "Lock one brand block with a fixed position and size across every SKU.",
+      "Move flavor color into one zone of the pack so it sorts the range without covering the brand."
+     ]
+    },
+    "mid": {
+     "headline": "Shoppers find the flavor, then you",
+     "text": "Your logo holds across the range and the flavor colors still win the first look. Returning customers get to you a second slower than they should.",
+     "steps": [
+      "Increase the brand block size until it reads before the flavor name at six feet.",
+      "Pull flavor color back from the edges so your brand owns the outline of the pack."
+     ]
+    },
+    "high": {
+     "headline": "Shoppers find you first",
+     "text": "People read your brand from six feet and sort the flavor within a second. That's the order you want, and it gets harder to hold as the range grows.",
+     "steps": [
+      "Set a rule for the brand block that no flavor launch can override.",
+      "Test the full shelf photo again every time you add a SKU."
+     ]
+    }
+   }
+  },
+  {
+   "id": "look_to_price_match",
+   "name": "Look-to-Price Match",
+   "questions": [
+    {
+     "id": "look_to_price_match_q1",
+     "text": "Put your pack next to the three products priced closest to yours. What does a shopper see?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We look cheaper than all three, and we cost more than two of them.",
+       "score": 1
+      },
+      {
+       "label": "We look like a store brand at a branded price.",
+       "score": 2
+      },
+      {
+       "label": "We look like the same tier, with nothing on the pack that earns our price.",
+       "score": 3
+      },
+      {
+       "label": "We look worth the price, and the materials and finish back it up.",
+       "score": 4
+      },
+      {
+       "label": "We look like the obvious pick at our price, and I've watched shoppers agree.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "look_to_price_match_q2",
+     "text": "How did your current materials and print finish get chosen?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We took whatever the co-packer quoted lowest.",
+       "score": 1
+      },
+      {
+       "label": "Cost came first, and we cut the premium finish late.",
+       "score": 2
+      },
+      {
+       "label": "We picked one premium touch and spread the budget thin everywhere else.",
+       "score": 3
+      },
+      {
+       "label": "We chose finishes to match our price tier and tested a printed proof on shelf.",
+       "score": 4
+      },
+      {
+       "label": "Every material choice ties to the price we charge, and I've checked the printed pack under store lighting.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "look_to_price_match_q3",
+     "text": "When did you last raise your price, and what did you change on the pack?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We've raised price twice and the pack is the same one we launched with.",
+       "score": 1
+      },
+      {
+       "label": "We raised price and added a bigger claim badge.",
+       "score": 2
+      },
+      {
+       "label": "We raised price and refreshed the colors only.",
+       "score": 3
+      },
+      {
+       "label": "We raised price and reviewed the full front panel against the new tier.",
+       "score": 4
+      },
+      {
+       "label": "We moved pack and price together, and I can show the before and after side by side.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your pack looks cheaper than you charge",
+     "text": "Shoppers compare in three seconds and right now you lose that comparison. You end up apologizing for packaging at a price your product already earns.",
+     "steps": [
+      "Buy the three products priced closest to yours and set them next to your pack under store lighting.",
+      "Request a printed proof with one finish upgrade and compare it on shelf before you commit.",
+      "Review the front panel every time you change price."
+     ]
+    },
+    "mid": {
+     "headline": "You look like your tier and stop there",
+     "text": "Shoppers see you as a fair option. When three packs look equally fair, people grab the one they already know.",
+     "steps": [
+      "Name one material or finish that would make you the obvious pick at your price.",
+      "Cost it per unit and decide with real numbers in front of you."
+     ]
+    },
+    "high": {
+     "headline": "Your pack earns its price",
+     "text": "Shoppers see the price and the pack and they agree with both. Keep that match as you grow, since printer and supplier changes wear it down quietly over time.",
+     "steps": [
+      "Approve every reprint from a physical proof under store lighting.",
+      "Re-run the three-competitor comparison when you take your next price increase."
+     ]
+    }
+   }
+  },
+  {
+   "id": "range_consistency",
+   "name": "Range Consistency",
+   "questions": [
+    {
+     "id": "range_consistency_q1",
+     "text": "How was your newest SKU designed?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Someone put it together over a weekend from an old file.",
+       "score": 1
+      },
+      {
+       "label": "Our printer adapted the last SKU and we approved the proof.",
+       "score": 2
+      },
+      {
+       "label": "We matched the old pack by eye, with no written rules.",
+       "score": 3
+      },
+      {
+       "label": "We followed a written system for logo slot, type sizes and color zones.",
+       "score": 4
+      },
+      {
+       "label": "We followed the system, then checked the new SKU on shelf next to the full range before print.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "range_consistency_q2",
+     "text": "Photograph your whole range in one row. What do you see?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Different logo sizes, fonts and layouts. It reads like three brands.",
+       "score": 1
+      },
+      {
+       "label": "One or two SKUs that look like another company made them.",
+       "score": 2
+      },
+      {
+       "label": "A family look with small drifts in type and spacing.",
+       "score": 3
+      },
+      {
+       "label": "One system with consistent placement, and a few colors fighting each other.",
+       "score": 4
+      },
+      {
+       "label": "One brand block from end to end, with flavor colors that sort the range at a glance.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your range reads like three brands",
+     "text": "Each new SKU got built from whatever file was closest, and you can see it on shelf. A shopper who liked one flavor has no easy way to spot the others.",
+     "steps": [
+      "Photograph the full range in one row and circle every place the logo, type or layout drifts.",
+      "Write a one-page pack system for logo slot, type sizes and color zones.",
+      "Rebuild the outlier SKUs first, starting with the ones that sit next to your best seller."
+     ]
+    },
+    "mid": {
+     "headline": "A family look with drift",
+     "text": "The range hangs together. You're letting small changes in spacing and type add up with every SKU, and in two more launches you'll see it from across the aisle.",
+     "steps": [
+      "Measure logo size and position on every SKU and correct anything off by more than a few millimeters.",
+      "Give your printer the written system and ask them to check proofs against it."
+     ]
+    },
+    "high": {
+     "headline": "One brand from end to end",
+     "text": "Your range reads as one brand and the colors sort it at a glance. Hold that standard on every launch, because one rushed SKU is all it takes to break the row.",
+     "steps": [
+      "Check every new SKU on shelf next to the full row before print.",
+      "Review the system once a year against what's inside the box today."
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "missed-category",
+   "label": "Strangers out of 10 who couldn't name your category in three seconds",
+   "format": "integer",
+   "formula": "10 - strangers",
+   "show_in_result": true
+  },
+  {
+   "id": "missed-brand",
+   "label": "Strangers out of 10 who couldn't find your brand on the shelf",
+   "format": "integer",
+   "formula": "10 - brandfirst",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which one are you?",
+  "answers": [
+   {
+    "label": "Founder or owner of a food, beverage or wellness brand",
+    "tag": "founder"
+   },
+   {
+    "label": "Marketing or brand lead at a CPG company",
+    "tag": "brand-lead"
+   },
+   {
+    "label": "In-house designer at a consumer brand",
+    "tag": "in-house-designer"
+   },
+   {
+    "label": "Agency or freelance designer working on CPG packs",
+    "tag": "agency-designer"
+   }
+  ]
+ }
+}
