@@ -1,0 +1,620 @@
+{
+ "slug": "shmuel-herschberg-09-assessment",
+ "title": "Scale Readiness Score: Can Your Account Take More Budget?",
+ "subtitle": "Scores whether your paid media account can take more budget across five areas: why winners win, decision speed, idea count, the second order, and margin at volume.",
+ "brand": {
+  "accent": "#f97316",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "why_your_winners_win",
+   "name": "Why Your Winners Win",
+   "questions": [
+    {
+     "id": "why_your_winners_win_q1",
+     "text": "Pick your current top-spending ad. Can you say why it wins without opening Ads Manager?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No. We know it has the best ROAS and that's all we know.",
+       "score": 1
+      },
+      {
+       "label": "We have a guess, and nobody has written it down.",
+       "score": 2
+      },
+      {
+       "label": "We can name the hook, but we've never tested it on a second ad.",
+       "score": 3
+      },
+      {
+       "label": "We can name the hook and the problem it solves, and one other ad proves it.",
+       "score": 4
+      },
+      {
+       "label": "We can name the angle, the proof, and the buyer it lands with, and it has won in at least two formats.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "discounted",
+     "type": "number",
+     "text": "Of your top 10 winning ads from the last 30 days, how many have the price or the discount as their best line?",
+     "hint": "Pile 1 test. Take the offer away and it's a product photo with good timing. 0 scores full marks and 10 scores zero.",
+     "suffix": "ads",
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "default": 5,
+     "normalize_formula": "Math.round(100 - x * 10)"
+    },
+    {
+     "id": "why_your_winners_win_q3",
+     "text": "When a winner fades, what happens next?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We pause it and launch whatever is next in the queue.",
+       "score": 1
+      },
+      {
+       "label": "We make new versions of the same ad with different colors and text.",
+       "score": 2
+      },
+      {
+       "label": "We guess at a reason and brief a new angle on that guess.",
+       "score": 3
+      },
+      {
+       "label": "We check whether the angle, the offer, or the audience wore out before we brief anything.",
+       "score": 4
+      },
+      {
+       "label": "We have a written record of why it won, so the next brief starts from that reason.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You're scaling a result you can't explain",
+     "text": "If you can't say why an ad wins, more budget buys more of the same mystery. Sort your winners into two piles before you touch spend. Pile 1 won on the discount. Pile 2 won on the angle and would have sold at full price. Pile 2 is your roadmap.",
+     "steps": [
+      "Pull your top 10 ads from the last 30 days and mark every one where the price is the best line",
+      "Write one sentence per Pile 2 ad naming the hook, the problem, and the proof",
+      "Put Pile 1 back in the drawer until your next sale event"
+     ]
+    },
+    "mid": {
+     "headline": "You know what wins. Prove it twice.",
+     "text": "You can name the hook. The next step is proving the reason holds on a second ad, because one winner can still be luck and good timing.",
+     "steps": [
+      "Brief one new ad on the exact reason your top winner works",
+      "Log the reason next to every winner in a shared sheet",
+      "Check the log before you brief anything after a fade"
+     ]
+    },
+    "high": {
+     "headline": "Your winners come with a written reason",
+     "text": "You have a record of why things work, which is the hardest thing to build in a paid account. Keep it current. What worked 12 months ago in creative is already being rewritten.",
+     "steps": [
+      "Re-test your top reason in a new format every quarter",
+      "Share the winner log with whoever writes briefs",
+      "Retire a reason from the log once it loses twice"
+     ]
+    }
+   }
+  },
+  {
+   "id": "how_fast_budget_moves",
+   "name": "How Fast Budget Moves",
+   "questions": [
+    {
+     "id": "latency",
+     "type": "number",
+     "text": "When your media buyer flags a new winner, how many hours pass before budget actually moves to it?",
+     "hint": "Count from the flag to the change going live, including the wait for approval. 2 hours or less scores full marks and 72 hours or more scores zero.",
+     "suffix": "hours",
+     "min": 0,
+     "max": 168,
+     "step": 1,
+     "default": 24,
+     "normalize_formula": "x <= 2 ? 100 : x >= 72 ? 0 : Math.round(100 - (x - 2) / 70 * 100)"
+    },
+    {
+     "id": "how_fast_budget_moves_q2",
+     "text": "Who can raise budget on a winner tomorrow without asking anyone?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody. Every increase waits for the founder.",
+       "score": 1
+      },
+      {
+       "label": "The media buyer can make small bumps, and nobody agreed on what small means.",
+       "score": 2
+      },
+      {
+       "label": "One person can, up to a number we agreed on, with the founder as backup.",
+       "score": 3
+      },
+      {
+       "label": "Two people can, each with a written dollar limit that covers a normal week.",
+       "score": 4
+      },
+      {
+       "label": "The buyer has a written limit and a rule for going past it, and both held during BFCM.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_fast_budget_moves_q3",
+     "text": "If your best angle fatigues on a Friday night, what's ready to go?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing. We start writing a brief on Monday.",
+       "score": 1
+      },
+      {
+       "label": "A few ideas in someone's notes, none produced.",
+       "score": 2
+      },
+      {
+       "label": "Produced ads exist, but each one still needs sign-off.",
+       "score": 3
+      },
+      {
+       "label": "Two or three backup creatives are approved and sitting in the account.",
+       "score": 4
+      },
+      {
+       "label": "Approved backups for every live angle, with a rule for when they swap in.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "A proven winner waits too long for a yes",
+     "text": "Every hour a working ad sits in an approval queue, the window gets smaller. Measure your latency before you measure your ROAS. The fix is a name and a dollar number, written down.",
+     "steps": [
+      "Name one person who can move budget without asking anyone",
+      "Write the dollar amount they can move before they need a yes",
+      "Get three backup creatives approved and loaded into the account this week"
+     ]
+    },
+    "mid": {
+     "headline": "You're fast in a normal week",
+     "text": "Someone can move budget and the limits work when things are quiet. Test them against a sale weekend. Last Black Friday the median brand paid 84% more per 1,000 Meta impressions than in September, so every slow hour costs more.",
+     "steps": [
+      "Write a rule for moves above the limit, including who signs off within an hour",
+      "Approve backups for every live angle before the next sale event",
+      "Time your flag-to-live hours on the next three winners"
+     ]
+    },
+    "high": {
+     "headline": "Short distance from working to scaled",
+     "text": "The buyer has a limit, a rule for going past it, and backups ready. Keep the limits current as spend grows. A limit set at $30K a month will slow you down at $100K.",
+     "steps": [
+      "Review approval limits every time monthly spend moves up a level",
+      "Keep approved backups for every live angle",
+      "Report flag-to-live hours as a standing number in your weekly review"
+     ]
+    }
+   }
+  },
+  {
+   "id": "real_creative_ideas",
+   "name": "Real Creative Ideas",
+   "questions": [
+    {
+     "id": "angles",
+     "type": "number",
+     "text": "Of your 20 highest-spend ads in the last 30 days, how many distinct angles are there?",
+     "hint": "An angle is a different hook, problem, or proof. 50 versions of one angle is still one angle. 8 or more scores full marks.",
+     "suffix": "angles",
+     "min": 1,
+     "max": 20,
+     "step": 1,
+     "default": 4,
+     "normalize_formula": "x >= 8 ? 100 : Math.round(x / 8 * 100)"
+    },
+    {
+     "id": "real_creative_ideas_q2",
+     "text": "How does a new ad get briefed in your account?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We remake the last winner with a new background or first frame.",
+       "score": 1
+      },
+      {
+       "label": "We pull from a swipe file of what competitors are running.",
+       "score": 2
+      },
+      {
+       "label": "Someone writes a new hook, and the problem and proof stay the same.",
+       "score": 3
+      },
+      {
+       "label": "Each brief names a new problem or buyer, and we track which angle it belongs to.",
+       "score": 4
+      },
+      {
+       "label": "Briefs come from customer reviews, objections, and creator content, and every one is tagged to an angle we can count.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "real_creative_ideas_q3",
+     "text": "If you doubled spend next month, how many angles could Meta test that it hasn't already learned?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "None. We'd be pushing the same idea harder.",
+       "score": 1
+      },
+      {
+       "label": "One, and it's still in production.",
+       "score": 2
+      },
+      {
+       "label": "Two or three, all variations on our main hook.",
+       "score": 3
+      },
+      {
+       "label": "Three or four with different problems or buyers, ready to launch.",
+       "score": 4
+      },
+      {
+       "label": "Five or more distinct angles, produced and approved, with creators feeding new hooks every week.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You have a lot of ads and very few ideas",
+     "text": "Meta rewards idea count, and 50 versions of one angle still count as one. You're paying to teach the algorithm the same lesson over and over. Count angles first, then brief for new ones.",
+     "steps": [
+      "Tag every live ad with the angle it belongs to",
+      "Pull three new problems straight from customer reviews",
+      "Brief one angle per problem before you make another variation"
+     ]
+    },
+    "mid": {
+     "headline": "You have a few real angles and thin headroom",
+     "text": "You have enough ideas for today's budget. More spend needs more angles. Small creators on affiliate are the cheapest way I know to add hooks and faces you could never produce in-house.",
+     "steps": [
+      "Report angle count in your weekly review",
+      "Run a small creator test on affiliate to source new hooks",
+      "Keep three unlaunched angles approved at all times"
+     ]
+    },
+    "high": {
+     "headline": "Your idea count can carry more spend",
+     "text": "You have enough distinct angles that new budget teaches Meta something new. Keep the count honest as the team grows and the pressure to remake winners creeps back in.",
+     "steps": [
+      "Keep tagging every ad to an angle and review the count weekly",
+      "Add creators on affiliate as a steady source of new hooks",
+      "Cut angles that have stopped teaching the account anything"
+     ]
+    }
+   }
+  },
+  {
+   "id": "after_the_first_order",
+   "name": "After the First Order",
+   "questions": [
+    {
+     "id": "after_the_first_order_q1",
+     "text": "What does a first-time buyer receive from you in the 30 days after their order?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "An order confirmation, a shipping email, then the regular promo blasts.",
+       "score": 1
+      },
+      {
+       "label": "A generic welcome flow written for subscribers who never bought.",
+       "score": 2
+      },
+      {
+       "label": "A post-purchase flow that's the same for every product.",
+       "score": 3
+      },
+      {
+       "label": "A post-purchase flow by product, with how-to content and a timed second-order offer.",
+       "score": 4
+      },
+      {
+       "label": "A flow by product and by first-order discount level, tested against a holdout.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "after_the_first_order_q2",
+     "text": "Do you know what share of first-time buyers place a second order within 90 days?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "No idea.",
+       "score": 1
+      },
+      {
+       "label": "We could pull it, but we've never looked.",
+       "score": 2
+      },
+      {
+       "label": "We know the number for the whole store.",
+       "score": 3
+      },
+      {
+       "label": "We know it by acquisition channel and by first product.",
+       "score": 4
+      },
+      {
+       "label": "We know it by channel, first product, and whether they came in on a discount, and it sets our CPA target.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "after_the_first_order_q3",
+     "text": "Where are your emails landing right now?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We assume the inbox. We've never checked.",
+       "score": 1
+      },
+      {
+       "label": "We look at open rates and figure it's fine.",
+       "score": 2
+      },
+      {
+       "label": "We checked inbox placement once, before a big promotion.",
+       "score": 3
+      },
+      {
+       "label": "We monitor inbox placement and sender reputation every month.",
+       "score": 4
+      },
+      {
+       "label": "We monitor placement every week, and our email frequency has a cap we keep during promos.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You pay for the first order and walk away from the second",
+     "text": "If a new buyer gets a shipping email and then promo blasts, you end up asking paid media to carry the full cost of every customer on one order. That gets expensive fast when you raise spend.",
+     "steps": [
+      "Build a post-purchase flow for your top three products",
+      "Pull your 90-day second-order rate this week",
+      "Check inbox placement before your next big promotion"
+     ]
+    },
+    "mid": {
+     "headline": "You have a flow. Measure what it returns.",
+     "text": "Split second-order rate by channel and first product. A buyer who came in on 30% off behaves differently from a full-price buyer, and you should set CPA targets with that in mind.",
+     "steps": [
+      "Split the post-purchase flow by product",
+      "Pull second-order rate by channel and by first product",
+      "Move inbox placement checks to a monthly schedule"
+     ]
+    },
+    "high": {
+     "headline": "You know what a buyer is worth after order one",
+     "text": "You can pay more to acquire a customer because you know what they spend next. Watch your email frequency. Email too much and you train people to ignore you.",
+     "steps": [
+      "Test the post-purchase flow against a holdout twice a year",
+      "Set first-order CPA targets with the second order counted in",
+      "Cap email frequency during promos and keep the cap"
+     ]
+    }
+   }
+  },
+  {
+   "id": "margin_at_higher_volume",
+   "name": "Margin at Higher Volume",
+   "questions": [
+    {
+     "id": "margin_at_higher_volume_q1",
+     "text": "Do you know the CPA where a new customer stops being profitable?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We manage to a ROAS target someone set a while ago.",
+       "score": 1
+      },
+      {
+       "label": "We know our blended ROAS, and nobody has done the margin math.",
+       "score": 2
+      },
+      {
+       "label": "We have a breakeven CPA on first-order margin.",
+       "score": 3
+      },
+      {
+       "label": "We have a breakeven CPA and a target that counts the second order.",
+       "score": 4
+      },
+      {
+       "label": "We have breakeven and target CPA by product, updated when costs or discounts change.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "margin_at_higher_volume_q2",
+     "text": "What happens to your CPA when you raise spend 30% in a week?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We've never raised it that fast, so we don't know.",
+       "score": 1
+      },
+      {
+       "label": "It jumped last time and we pulled back without checking why.",
+       "score": 2
+      },
+      {
+       "label": "It rises, and we watch it day to day with no ceiling.",
+       "score": 3
+      },
+      {
+       "label": "We know roughly how much it rises, and we have a ceiling where we stop.",
+       "score": 4
+      },
+      {
+       "label": "We've scaled in steps, logged CPA at each one, and know the spend level where margin goes negative.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "margin_at_higher_volume_q3",
+     "text": "How much of your volume depends on a discount?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Almost all of it. Full-price weeks barely sell.",
+       "score": 1
+      },
+      {
+       "label": "More than half, and the discount keeps getting deeper.",
+       "score": 2
+      },
+      {
+       "label": "About half, with a promo calendar we stick to.",
+       "score": 3
+      },
+      {
+       "label": "Under a third, and full-price ads carry the account outside sale events.",
+       "score": 4
+      },
+      {
+       "label": "We track discount share every month, and it held flat or dropped while spend went up.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You can't see where scaling starts losing money",
+     "text": "You can hit an old ROAS target and still lose money at the next spend level. Before you raise budget, find the CPA where a new customer stops being profitable. That's your red line. Push toward it hard and never cross it.",
+     "steps": [
+      "Calculate breakeven CPA from first-order margin",
+      "Raise spend in steps and log CPA at each one",
+      "Count what share of last month's revenue came in on a discount"
+     ]
+    },
+    "mid": {
+     "headline": "You know breakeven. Map the curve.",
+     "text": "You have the number. Find the spend level where CPA crosses it before you get there with real budget.",
+     "steps": [
+      "Add second-order value to your target CPA",
+      "Set a weekly CPA ceiling where you stop scaling",
+      "Log CPA at every spend step for the next 60 days"
+     ]
+    },
+    "high": {
+     "headline": "You know where your red line is",
+     "text": "You've logged CPA at each step and you know where margin goes negative. Keep discount share flat as you grow. Discount too often and your full price stops being real.",
+     "steps": [
+      "Update breakeven CPA whenever costs or discounts change",
+      "Scale in steps and stop at the logged ceiling",
+      "Report discount share next to spend every month"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "discount-share",
+   "label": "Share of your top 10 winners that sell the price (Pile 1)",
+   "format": "percent",
+   "formula": "discounted * 10",
+   "show_in_result": true
+  },
+  {
+   "id": "ads-per-idea",
+   "label": "Ads per real idea in your top 20",
+   "format": "decimal",
+   "formula": "20 / Math.max(angles, 1)",
+   "show_in_result": true
+  },
+  {
+   "id": "winner-wait",
+   "label": "Hours a proven winner waits for budget",
+   "format": "hours",
+   "formula": "latency",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which seat are you in?",
+  "answers": [
+   {
+    "label": "Founder or CEO approving the spend",
+    "tag": "founder"
+   },
+   {
+    "label": "In-house marketing lead",
+    "tag": "marketing_lead"
+   },
+   {
+    "label": "Media buyer running the account",
+    "tag": "media_buyer"
+   },
+   {
+    "label": "Agency partner managing the account",
+    "tag": "agency"
+   }
+  ]
+ }
+}
