@@ -1,7 +1,7 @@
 {
  "slug": "steve-scutellaro-a8-assessment",
  "title": "Agency Partner Fit Score",
- "subtitle": "Score your current or shortlisted agency on six things that decide fit, and find out how much of the weekly work you can see.",
+ "subtitle": "Rate your current or shortlisted agency on how much of the weekly work you can see, how fast decisions move, and whether the contract and measurement favor you.",
  "brand": {
   "accent": "#ef483e",
   "hero_badge": "Interactive Assessment"
@@ -10,31 +10,31 @@
  "categories": [
   {
    "id": "team_transparency",
-   "name": "Team Transparency",
+   "name": "Team transparency",
    "questions": [
     {
      "id": "team_transparency_q1",
-     "text": "If your CEO asked tomorrow who at the agency worked on your brand last week, what could you tell them?",
+     "text": "If you asked today who on the agency side worked on your business this week, what would you get back?",
      "max_score": 5,
      "answers": [
       {
-       "label": "I'd have to ask my account lead and wait for an answer",
+       "label": "The team slide from the original pitch deck",
        "score": 1
       },
       {
-       "label": "I know the account lead and the creative director by name, the rest is a guess",
+       "label": "The account lead could name a few people, with no hours attached",
        "score": 2
       },
       {
-       "label": "I have the staffing plan from the pitch, and I couldn't say if it still matches reality",
+       "label": "Names and rough hours, a few days after we asked",
        "score": 3
       },
       {
-       "label": "I get a monthly staffing report with names and rough hours",
+       "label": "A weekly staffing report that we get but rarely open",
        "score": 4
       },
       {
-       "label": "I see names, roles and hours by week, and I've met most of the people doing the work",
+       "label": "Names, roles and hours in a shared view we check every week",
        "score": 5
       }
      ],
@@ -42,27 +42,27 @@
     },
     {
      "id": "team_transparency_q2",
-     "text": "When the senior people from the pitch meeting stopped showing up, how did you find out?",
+     "text": "When senior people from the pitch roll off your account, how do you find out?",
      "max_score": 5,
      "answers": [
       {
-       "label": "I'm not sure they did stop, I've never checked",
+       "label": "We noticed months later because the work changed",
        "score": 1
       },
       {
-       "label": "I noticed months later when a new face ran a meeting",
+       "label": "A new face showed up in a meeting with no introduction",
        "score": 2
       },
       {
-       "label": "The agency mentioned it in passing on a status call",
+       "label": "The account lead mentioned it after it happened",
        "score": 3
       },
       {
-       "label": "The agency told me ahead of time and introduced the replacement",
+       "label": "We get notice before the change, with the replacement named",
        "score": 4
       },
       {
-       "label": "The people from the pitch still run the account, and any change comes to me in writing with a reason",
+       "label": "Senior staffing changes need our sign-off before they happen",
        "score": 5
       }
      ],
@@ -70,27 +70,27 @@
     },
     {
      "id": "team_transparency_q3",
-     "text": "How do you see what the agency did on your business this week?",
+     "text": "How does your agency share bad news, like a missed date, a test that flopped or a budget overspend?",
      "max_score": 5,
      "answers": [
       {
-       "label": "I see finished work when it's presented, nothing in between",
+       "label": "We find out from our own dashboards or from our boss",
        "score": 1
       },
       {
-       "label": "A weekly status deck that mostly lists meetings",
+       "label": "It shows up buried on slide 30 of a monthly deck",
        "score": 2
       },
       {
-       "label": "A shared project tracker that gets updated when someone remembers",
+       "label": "They tell us when we ask directly",
        "score": 3
       },
       {
-       "label": "A live tracker plus a weekly call where I can ask about anything on it",
+       "label": "They flag it within a week, with a fix attached",
        "score": 4
       },
       {
-       "label": "Live access to work in progress, hours and spend, and I've opened it in the last two weeks",
+       "label": "They call the same day with the number and what they are changing",
        "score": 5
       }
      ],
@@ -99,73 +99,72 @@
     {
      "id": "visibility",
      "type": "number",
-     "text": "Think about last week. What share of the agency work billed to you could you describe in detail right now, what it was and who did it?",
-     "hint": "Be honest, a rough percentage is fine. We use this with your monthly fee to show what you pay for work you can't describe.",
+     "text": "Of the hours your agency bills you each month, what share can you tie to a named person and a piece of work you have actually seen?",
+     "hint": "Your best guess is fine. 100% means every billed hour maps to an output you could point to. This number scores directly as your sub-score.",
      "suffix": "%",
      "min": 0,
      "max": 100,
      "step": 5,
      "default": 40,
-     "normalize_formula": "Math.max(0, Math.min(100, x))"
+     "normalize_formula": "x"
     }
    ],
    "recommendations": {
     "low": {
-     "headline": "You're paying for a team you can't name",
-     "text": "If you can't name who worked on your brand last week, you can't tell if the pitch team is still on it. Good agencies drift this way without meaning to. Ask for the names and the hours, and see how fast they come back.",
+     "headline": "You're paying for work you can't see",
+     "text": "If you can't name who worked on your business this week, you have no way to judge what the invoice is buying. I'd want the staffing view on my desk before the next invoice gets paid. A team doing good work has no problem showing you who did it.",
      "steps": [
-      "Ask for last week's staffing by name, role and hours",
-      "Compare it with the team in the pitch deck",
-      "Put staffing changes in writing as a contract term"
+      "Ask for names, roles and hours on your account for the last four weeks",
+      "Compare that list to the team that showed up in the pitch",
+      "Write a weekly staffing view into the contract as a deliverable"
      ]
     },
     "mid": {
-     "headline": "You see the team, a month late",
-     "text": "You know the core people, and the picture is a month old by the time you get it. Small, nimble agency teams can show you this weekly without extra work. If yours needs a month, ask why.",
+     "headline": "You see some of it, mostly when you ask",
+     "text": "You get answers when you push, which means your visibility depends on how much energy you have that week. Make it the default so your time goes into the work itself.",
      "steps": [
-      "Move the staffing report from monthly to weekly",
-      "Get read access to the agency's project tracker",
-      "Meet the people doing the work at least once a quarter"
+      "Set a standing weekly status with hours by person",
+      "Agree that bad news gets flagged within 48 hours",
+      "Require sign-off before senior people roll off your account"
      ]
     },
     "high": {
-     "headline": "You can see the work",
-     "text": "You know who's on your business and what they did last week. That's rare, and worth protecting when budgets or teams change.",
+     "headline": "You can see the week",
+     "text": "You know who is on your business and what they did. Keep an eye on it as the account grows, since every new person added is another place where hours can go unseen.",
      "steps": [
-      "Keep the weekly view in the next contract renewal",
-      "Use the hours data in your next scope conversation",
-      "Give your finance lead the same view"
+      "Review the staffing view once a quarter with the agency lead",
+      "Share your own internal numbers so the agency sees what you see"
      ]
     }
    }
   },
   {
    "id": "speed_to_decision",
-   "name": "Speed to Decision",
+   "name": "Speed to decision",
    "questions": [
     {
      "id": "speed_to_decision_q1",
-     "text": "A concept is ready for review. How long until you have a decision both sides sign off on?",
+     "text": "How many rounds does a typical piece of work go through before your team says yes?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Weeks, and it usually takes three or more rounds",
+       "label": "Five or more, and the brief usually changed somewhere in the middle",
        "score": 1
       },
       {
-       "label": "About two weeks, with notes coming from people who weren't in the room",
+       "label": "Three or four, with feedback from layers we never met",
        "score": 2
       },
       {
-       "label": "About a week, with one consolidated round of feedback",
+       "label": "Two or three, mostly on small changes",
        "score": 3
       },
       {
-       "label": "Two or three days, with the decision maker in the review",
+       "label": "One or two, because the agency pressure-tests ideas with us early",
        "score": 4
       },
       {
-       "label": "Same day or next day, because the people who can say yes are in the room and they say it",
+       "label": "Usually one, because we built the answer together in the room",
        "score": 5
       }
      ],
@@ -173,174 +172,156 @@
     },
     {
      "id": "speed_to_decision_q2",
-     "text": "When a campaign goes sideways mid-flight, what happens in the first 24 hours?",
+     "text": "Something breaks in your category on a Tuesday. When could your agency have a response in front of you?",
      "max_score": 5,
      "answers": [
       {
-       "label": "I find out from my boss or from the comments",
+       "label": "Next quarter, through the planning cycle",
        "score": 1
       },
       {
-       "label": "The agency flags it, then we schedule a meeting to discuss",
+       "label": "Two to three weeks, after a scope conversation",
        "score": 2
       },
       {
-       "label": "The agency flags it with options, and I chase approvals internally",
+       "label": "Within a week",
        "score": 3
       },
       {
-       "label": "The agency flags it with a recommendation and I approve it that day",
+       "label": "Within two days, with media already scoped",
        "score": 4
       },
       {
-       "label": "We agreed in advance who can act on what, and the fix is live before the next status call",
+       "label": "Live the same week, because the approval path is agreed in advance",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "speed_to_decision_q3",
-     "text": "How many people at the agency touch a request before work starts?",
-     "max_score": 5,
-     "answers": [
-      {
-       "label": "I don't know, requests disappear into account management for days",
-       "score": 1
-      },
-      {
-       "label": "Four or more handoffs, and I hear about each one",
-       "score": 2
-      },
-      {
-       "label": "Two or three handoffs, usually inside a couple of days",
-       "score": 3
-      },
-      {
-       "label": "One account lead routes it and work starts within a day",
-       "score": 4
-      },
-      {
-       "label": "The account lead points it at the right person and I can see it moving the same day",
-       "score": 5
-      }
-     ],
-     "type": "likert"
+     "id": "chasing",
+     "type": "number",
+     "text": "How many hours a week does your team spend chasing the agency for status, files or answers?",
+     "hint": "Count everyone on your side. 0 hours scores 100 and each hour takes off 10 points. The yearly figure multiplies your weekly hours by 52 weeks.",
+     "suffix": "hours/week",
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "default": 6,
+     "normalize_formula": "Math.max(0, 100 - x * 10)"
     }
    ],
    "recommendations": {
     "low": {
-     "headline": "Decisions take weeks",
-     "text": "When a concept needs three rounds and two weeks, you pay for the waiting and the work goes out late. My read is that a lot of that time sits on the client side, and the fix starts with who's in the review.",
+     "headline": "Your approvals are slower than your market",
+     "text": "If a good idea takes five rounds and three weeks, the moment has passed by the time it runs. I've watched great work die in approval layers. Count your rounds and cut the layers that add opinions without adding answers.",
      "steps": [
-      "Put the person who can say yes in every concept review",
-      "Send one consolidated round of notes per review",
-      "Agree in writing who can approve in-flight changes and up to what spend"
+      "Name one decision-maker on your side for each project",
+      "Agree a maximum of two review rounds before work starts",
+      "Log the hours your team spends chasing status for one month"
      ]
     },
     "mid": {
-     "headline": "Decisions take days",
-     "text": "You get to a decision in about a week. The gap left is the in-flight call, when something goes sideways and waits for a meeting.",
+     "headline": "Decent pace, with drag in the middle",
+     "text": "You move fast when it matters and the routine work still sits in inboxes. Agree in advance who can say yes to what, and your agency can respond the same week something happens.",
      "steps": [
-      "Set a 24-hour response rule for in-flight issues",
-      "Ask the agency to bring a recommendation with every flag",
-      "Cut one handoff from the request process"
+      "Write down approval limits by budget size",
+      "Bring the agency into the brief early so first rounds land closer"
      ]
     },
     "high": {
-     "headline": "You decide fast",
-     "text": "Your decision makers are in the room and your agency moves the same day. Keep it that way as the account grows, since teams tend to slow down as headcount goes up.",
+     "headline": "You can move in days",
+     "text": "You've built an approval path that lets good ideas ship while they still matter. Use that speed on purpose and keep some budget ready for the moments you can't plan for.",
      "steps": [
-      "Write the approval rules into the scope of work",
-      "Review the in-flight playbook every six months",
-      "Track days from brief to approval each quarter"
+      "Hold a reactive budget line each quarter",
+      "Run a short review after each fast-turn project to see what slowed you down"
      ]
     }
    }
   },
   {
-   "id": "creative_and_media_toget",
-   "name": "Creative and Media Together",
+   "id": "creative_and_media_in_th",
+   "name": "Creative and media in the same room",
    "questions": [
     {
-     "id": "creative_and_media_toget_q1",
-     "text": "When the big idea for your last campaign was developed, where was the media team?",
+     "id": "creative_and_media_in_th_q1",
+     "text": "When does your media team or media agency first see a creative idea?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Media is a different agency and saw the idea after it was sold",
+       "label": "After it's produced, when they're told to buy space for it",
        "score": 1
       },
       {
-       "label": "Same agency, and media got the brief once creative was approved",
+       "label": "At final presentation, when changing it is expensive",
        "score": 2
       },
       {
-       "label": "Media was in the kickoff, then went off to plan separately",
+       "label": "At concepting, through a handoff document",
        "score": 3
       },
       {
-       "label": "Media and creative shared the brief and reviewed concepts together",
+       "label": "In the brief, before any ideas exist",
        "score": 4
       },
       {
-       "label": "Media and creative were in the room ideating together, and the placements shaped the idea",
+       "label": "They ideate with creative from day one, in the same room",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "creative_and_media_toget_q2",
-     "text": "The last time a placement underperformed, what happened to the creative?",
+     "id": "creative_and_media_in_th_q2",
+     "text": "How many separate agencies or teams have to agree before one campaign goes live?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Nothing, the same creative ran until the flight ended",
+       "label": "Four or more, and they mostly talk to each other through us",
        "score": 1
       },
       {
-       "label": "Media asked for new assets and waited weeks for them",
+       "label": "Three, with us running the coordination calls",
        "score": 2
       },
       {
-       "label": "Creative swapped in another version and nobody explained why",
+       "label": "Two that work together when we push them",
        "score": 3
       },
       {
-       "label": "Media and creative agreed a change within the week",
+       "label": "Two with a shared plan and one lead",
        "score": 4
       },
       {
-       "label": "Both teams look at the same numbers every week and adjust creative and spend together",
+       "label": "One team that owns both the idea and where it runs",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "creative_and_media_toget_q3",
-     "text": "How often do you hear that people are seeing your ad over and over, the same spot on repeat?",
+     "id": "creative_and_media_in_th_q3",
+     "text": "When a campaign underperforms, what happens between creative and media?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Often, and nobody at the agency has raised it",
+       "label": "Each side explains the miss in separate meetings with us",
        "score": 1
       },
       {
-       "label": "Sometimes, and the agency says it's within plan",
+       "label": "Media cuts spend and creative never hears why",
        "score": 2
       },
       {
-       "label": "Rarely, caps exist and nobody checks them against how many versions we have",
+       "label": "They meet when we ask, and a fix takes weeks",
        "score": 3
       },
       {
-       "label": "Rarely, caps are set per platform and reported monthly",
+       "label": "They look at the same numbers and agree a fix within a week",
        "score": 4
       },
       {
-       "label": "Almost never, the team sets frequency caps based on the creative versions available and checks them weekly",
+       "label": "Creative gets rebuilt from what media is seeing while the campaign is still live",
        "score": 5
       }
      ],
@@ -349,61 +330,59 @@
    ],
    "recommendations": {
     "low": {
-     "headline": "Creative and media are working apart",
-     "text": "When media sees the idea after it's sold, they're buying space for something they had no hand in. I've done my best work when creative and media were ideating in the same room, and you can ask for that on your next brief.",
+     "headline": "Your creative and media teams work in separate buildings",
+     "text": "When media first sees an idea after it's produced, they're buying space for something they had no say in, and the plan has to bend around it. The best work I've been part of came from creative and media ideating in the same room.",
      "steps": [
-      "Brief creative and media together, same day, same document",
-      "Have media present in the first concept review",
-      "Ask both teams to report against one shared set of numbers"
+      "Put media in the brief meeting for your next campaign",
+      "Ask both teams for one shared plan with one owner",
+      "Review results with creative and media at the same table"
      ]
     },
     "mid": {
-     "headline": "They start together, then split up",
-     "text": "Creative and media kick off as one team and drift apart once production starts. A weekly look at the same numbers keeps them together, so the creative changes when the placement data says it should.",
+     "headline": "They talk, mostly through you",
+     "text": "You're carrying information between teams, which slows every decision and puts you in the middle of every disagreement. Get them working with each other directly and step back.",
      "steps": [
-      "Set one weekly review with both teams on the same dashboard",
-      "Make frequency caps a joint call between creative and media",
-      "Plan enough creative versions for the length of the flight"
+      "Set a joint weekly working session for creative and media",
+      "Give both teams the same performance dashboard"
      ]
     },
     "high": {
-     "headline": "Creative and media work as one team",
-     "text": "Your placements shape the idea and the numbers shape the creative. Protect this if anyone pitches you on splitting the two across separate agencies.",
+     "headline": "One team, one plan",
+     "text": "Creative and media are ideating together and you can see it in the work. Protect that setup when someone suggests splitting the work across agencies to save on fees.",
      "steps": [
-      "Keep both teams on one brief and one scorecard",
-      "Bring media into ideation on the next big campaign",
-      "Share the frequency data with your brand team"
+      "Keep one owner accountable for both the idea and the placement",
+      "Use in-flight results to rebuild creative while the campaign runs"
      ]
     }
    }
   },
   {
    "id": "practical_ai_use",
-   "name": "Practical AI Use",
+   "name": "Practical AI use",
    "questions": [
     {
      "id": "practical_ai_use_q1",
-     "text": "Ask your agency what AI does on your account today. What answer would you get?",
+     "text": "When you ask your agency how they use AI on your account, what do you get?",
      "max_score": 5,
      "answers": [
       {
-       "label": "A vague answer, or a hype deck about the future",
+       "label": "A hype deck about the future of the industry",
        "score": 1
       },
       {
-       "label": "A list of tools they pay for, with no link to my work",
+       "label": "A list of tools with no tie to your work",
        "score": 2
       },
       {
-       "label": "Examples from other clients, nothing specific to my account",
+       "label": "A couple of examples, with no effect on time or cost you can see",
        "score": 3
       },
       {
-       "label": "Specific tasks on my account where AI is used, and who checks the output",
+       "label": "Specific tasks where AI is used and what it changed in hours or turnaround",
        "score": 4
       },
       {
-       "label": "Specific tasks, the time saved, and where that time went back into my work",
+       "label": "Named tasks, before and after numbers, and where they keep humans on purpose",
        "score": 5
       }
      ],
@@ -411,55 +390,27 @@
     },
     {
      "id": "practical_ai_use_q2",
-     "text": "Has AI changed what you pay or what you get from your agency?",
+     "text": "When AI makes your agency faster, where does that show up for you?",
      "max_score": 5,
      "answers": [
       {
-       "label": "I don't know, it's never come up",
+       "label": "We have no idea whether it has made them faster",
        "score": 1
       },
       {
-       "label": "The agency mentioned efficiencies and my fees didn't move",
+       "label": "As far as we can tell, they bill the same hours for less work",
        "score": 2
       },
       {
-       "label": "I'm getting more versions or more volume for the same fee",
+       "label": "We asked and got a vague answer",
        "score": 3
       },
       {
-       "label": "We discussed it and adjusted scope or fees",
+       "label": "Faster turnaround shows up in our timelines",
        "score": 4
       },
       {
-       "label": "AI savings are written into the contract and reviewed each quarter",
-       "score": 5
-      }
-     ],
-     "type": "likert"
-    },
-    {
-     "id": "practical_ai_use_q3",
-     "text": "Where does your agency draw the line on AI in your creative?",
-     "max_score": 5,
-     "answers": [
-      {
-       "label": "I don't know where the line is",
-       "score": 1
-      },
-      {
-       "label": "There's a line, and I've never seen it written down",
-       "score": 2
-      },
-      {
-       "label": "They follow my company's policy when I remind them",
-       "score": 3
-      },
-      {
-       "label": "They have a written policy covering rights, disclosure and human review",
-       "score": 4
-      },
-      {
-       "label": "They have a written policy, tell me upfront when work is made by people only or with AI, and I've signed off on it",
+       "label": "The savings show up in our fees or as more work for the same fee",
        "score": 5
       }
      ],
@@ -468,61 +419,59 @@
    ],
    "recommendations": {
     "low": {
-     "headline": "AI is a black box on your account",
-     "text": "Forget the hype. What matters is whether your agency uses the tools better than the next one, and you can't judge that when nobody can tell you what the tools do on your work.",
+     "headline": "You can't tell what AI is doing for you",
+     "text": "Forget the hype. What you want to know is whether your agency uses the tools better than the next one and whether you see any of that in time or fees. Right now you don't know either.",
      "steps": [
-      "Ask for a list of tasks on your account where AI is used",
-      "Ask who checks the output before you see it",
-      "Get the agency's written AI policy, or ask them to write one"
+      "Ask for three tasks on your account where AI is used today",
+      "Ask what each one changed in hours or turnaround",
+      "Ask where they keep humans on purpose and why"
      ]
     },
     "mid": {
-     "headline": "You know where AI shows up on your work",
-     "text": "The next question is what it saves and where that time goes. If the agency is faster, some of that should come back to you as more work or a different fee.",
+     "headline": "Some examples, no numbers",
+     "text": "You've seen the tools used, and you can't connect them to your timeline or your invoice. Ask for before and after numbers on the tasks they've already told you about.",
      "steps": [
-      "Ask for time saved per AI-assisted task",
-      "Decide together where saved hours go back into your work",
-      "Add AI use to the quarterly business review"
+      "Agree two AI-assisted tasks to measure this quarter",
+      "Write into the next scope how time savings get shared"
      ]
     },
     "high": {
-     "headline": "You can see the AI on your account",
-     "text": "You know the tasks, the savings and the policy. The agencies that win with AI have the best practitioners using the tools well, and yours sounds like one of them.",
+     "headline": "AI shows up in your timeline and your fees",
+     "text": "Your agency uses the tools well and you can see the effect. You're working with good practitioners who use better tools, and that is the team that wins.",
      "steps": [
-      "Write AI savings terms into the next renewal",
-      "Review the AI policy once a year with legal",
-      "Ask what the agency would test next on your account"
+      "Review AI use and its effect on fees every six months",
+      "Keep asking where human craft stays in the process"
      ]
     }
    }
   },
   {
    "id": "fair_terms_and_outcome_m",
-   "name": "Fair Terms and Outcome Measurement",
+   "name": "Fair terms and outcome measurement",
    "questions": [
     {
      "id": "fair_terms_and_outcome_m_q1",
-     "text": "What does your agency get measured on today?",
+     "text": "How were the terms in your current agency contract set?",
      "max_score": 5,
      "answers": [
       {
-       "label": "Delivering the assets in the scope of work",
+       "label": "Procurement's template, with long payment terms and broad indemnification the agency signed under pressure",
        "score": 1
       },
       {
-       "label": "Delivery plus channel metrics like impressions and reach",
+       "label": "One-sided terms, and we've seen the quality of the team drop since",
        "score": 2
       },
       {
-       "label": "Channel metrics plus a brand study once a year",
+       "label": "Standard terms nobody has read since signing",
        "score": 3
       },
       {
-       "label": "Business outcomes we agreed at kickoff, reported quarterly",
+       "label": "Terms we negotiated together, with payment dates both sides can meet",
        "score": 4
       },
       {
-       "label": "An outcome we set before the work started, measured at every step, with part of the fee tied to it",
+       "label": "Terms we review each year, with fair payment, scoped liability and a clean exit for both sides",
        "score": 5
       }
      ],
@@ -530,71 +479,97 @@
     },
     {
      "id": "fair_terms_and_outcome_m_q2",
-     "text": "How do the payment and liability terms in your MSA look from the agency's side?",
+     "text": "What is your agency paid against?",
      "max_score": 5,
      "answers": [
       {
-       "label": "I've never read the MSA, procurement handled it",
+       "label": "Hours and deliverables, with nothing tied to results",
        "score": 1
       },
       {
-       "label": "120-day payment terms and global indemnification the agency signed under pressure",
+       "label": "Hours, plus a yearly review that's mostly about the relationship",
        "score": 2
       },
       {
-       "label": "Standard terms nobody has discussed since signing",
+       "label": "Hours, with a few agreed KPIs we check sometimes",
        "score": 3
       },
       {
-       "label": "Terms we negotiated together, with payment timing the agency agreed to openly",
+       "label": "A fee tied in part to outcomes we agreed upfront",
        "score": 4
       },
       {
-       "label": "Terms both sides would sign again, with clear payment timing and liability limited to what each side controls",
+       "label": "Outcomes set before work starts, measured at each step, with a share of the fee at stake",
        "score": 5
       }
      ],
      "type": "likert"
     },
     {
-     "id": "retainer",
+     "id": "fair_terms_and_outcome_m_q3",
+     "text": "How does your agency report on whether the work moved the business?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Impressions and awards",
+       "score": 1
+      },
+      {
+       "label": "Reach, clicks and views in a monthly deck",
+       "score": 2
+      },
+      {
+       "label": "Channel metrics plus the occasional brand lift study",
+       "score": 3
+      },
+      {
+       "label": "Brand and sales measures we agreed at the start",
+       "score": 4
+      },
+      {
+       "label": "A shared scorecard that starts from the business outcome and gets checked at every step",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "fees",
      "type": "number",
-     "text": "What do you pay your agency per month in fees, before media spend?",
-     "hint": "Fees only. This number is unscored, it prices the visibility gap from the first section. The yearly figure multiplies it by 12 months.",
-     "suffix": "$/mo",
+     "text": "What do you pay your agency or agencies per month, all in?",
+     "hint": "Retainer plus project fees. This number sizes the dollar cost only and holds a neutral 50 in your score. The yearly figure multiplies the monthly amount by 12 months.",
+     "suffix": "$/month",
      "min": 0,
-     "max": 2000000,
+     "max": 5000000,
      "step": 5000,
-     "default": 60000,
+     "default": 150000,
      "normalize_formula": "50"
     }
    ],
    "recommendations": {
     "low": {
-     "headline": "Nobody agreed what winning looks like",
-     "text": "If your agency is measured on delivering assets, you'll get assets. We start every engagement with the outcome and measure toward it at every step, and you should expect that from whoever you hire. Read the MSA as well. When an agency signs 120-day payment terms or global indemnification under pressure, you end up paying for it in the work.",
+     "headline": "You're paying for hours and measuring impressions",
+     "text": "When the terms are one-sided and the fee follows hours, your agency's best move is to protect itself. Long payment terms and global indemnification cost you in quality, because good teams price in the risk or leave. Start from the outcome you need and pay against it.",
      "steps": [
-      "Agree one business outcome before the next piece of work starts",
-      "Read your MSA with the agency and flag anything either side would refuse to sign again",
-      "Tie a small part of the fee to the outcome"
+      "Read the payment and liability terms in your MSA this week",
+      "Agree three business outcomes with your agency before the next brief",
+      "Move part of the fee onto those outcomes"
      ]
     },
     "mid": {
-     "headline": "You measure outcomes once in a while",
-     "text": "You have outcomes on paper, and you check them quarterly or yearly. Move the reporting closer to the work so you can change course mid-flight.",
+     "headline": "Some outcomes, still mostly hours",
+     "text": "You have KPIs, and the money still follows hours. Tie a slice of the fee to the outcomes you already track and check them at each step.",
      "steps": [
-      "Report on the agreed outcome monthly",
-      "Link each workstream to the outcome it moves",
-      "Review payment and liability terms at renewal"
+      "Pick one campaign to pilot an outcome-based fee",
+      "Set a shared scorecard both sides review monthly"
      ]
     },
     "high": {
-     "headline": "Outcomes and terms both sides would sign again",
-     "text": "You set the outcome before the work starts and track it as you go, and the terms are fair on both sides. That's the setup where an agency does its best work for you.",
+     "headline": "You pay for results on fair terms",
+     "text": "You start from the outcome, measure the movement along the way, and the contract holds both sides to it. Keep reviewing the terms each year so they stay fair as the scope changes.",
      "steps": [
-      "Share outcome results with the full agency team beyond the account lead",
-      "Revisit the fee link each year",
-      "Use these terms as the template for your next agency"
+      "Review the MSA with your agency once a year",
+      "Add a mid-year outcome check to catch drift early"
      ]
     }
    }
@@ -617,43 +592,46 @@
  },
  "computed_outputs": [
   {
-   "id": "unseen-monthly",
-   "label": "Monthly fees on work you can't describe",
+   "id": "unseen-fees-monthly",
+   "label": "Monthly agency fees you can't tie to work you've seen",
    "format": "currency_per_period",
-   "formula": "retainer * (100 - Math.max(0, Math.min(100, visibility))) / 100",
+   "formula": "fees * (100 - visibility) / 100",
    "show_in_result": true
   },
   {
-   "id": "unseen-annual",
-   "label": "Yearly fees on work you can't describe",
+   "id": "unseen-fees-yearly",
+   "label": "Yearly agency fees you can't tie to work you've seen",
    "format": "currency",
-   "formula": "retainer * 12 * (100 - Math.max(0, Math.min(100, visibility))) / 100",
+   "formula": "fees * (100 - visibility) / 100 * 12",
+   "show_in_result": true
+  },
+  {
+   "id": "chasing-hours-yearly",
+   "label": "Hours a year your team spends chasing the agency",
+   "format": "hours",
+   "formula": "chasing * 52",
    "show_in_result": true
   }
  ],
  "schema_version": "v2",
  "persona_selector": {
   "id": "role",
-  "text": "Which best describes you?",
+  "text": "Which of these best describes you?",
   "answers": [
    {
-    "label": "CMO or head of marketing",
+    "label": "CMO or head of marketing at an enterprise brand",
     "tag": "cmo"
    },
    {
-    "label": "VP or director of brand",
-    "tag": "brand-lead"
+    "label": "Brand or marketing director managing one or more agency partners",
+    "tag": "brand_director"
    },
    {
-    "label": "Head of growth or performance marketing",
-    "tag": "growth-lead"
+    "label": "Marketing operations or procurement lead who owns the agency contract",
+    "tag": "ops_procurement"
    },
    {
-    "label": "Marketing operations or procurement",
-    "tag": "procurement"
-   },
-   {
-    "label": "Founder running marketing myself",
+    "label": "Founder or GM running marketing at a growing brand",
     "tag": "founder"
    }
   ]
