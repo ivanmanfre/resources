@@ -1,0 +1,623 @@
+{
+ "slug": "martin-finn-f3-assessment",
+ "title": "Thailand Market-Entry Checklist, Scored",
+ "subtitle": "Scores how ready your English-first marketing is for Thai buyers across Thai search, local reviews, agency briefs, report context and campaign timing.",
+ "brand": {
+  "accent": "#ec3737",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "thai_language_search",
+   "name": "Thai-language search",
+   "questions": [
+    {
+     "id": "budget",
+     "type": "number",
+     "text": "What is your monthly marketing budget for Thailand, in Thai baht?",
+     "hint": "Ads, SEO retainer and listings combined. Any figure you can name scores full marks here. A blank means nobody on your side knows it.",
+     "suffix": "THB",
+     "min": 0,
+     "max": 10000000,
+     "step": 5000,
+     "default": 150000,
+     "normalize_formula": "x > 0 ? 100 : 0"
+    },
+    {
+     "id": "thaipercent",
+     "type": "number",
+     "text": "What share of that budget runs on Thai-language keywords, Thai ads and Thai landing pages?",
+     "hint": "Your best estimate. The result screen multiplies the remaining share by your budget, then by 12 months for a yearly figure.",
+     "suffix": "%",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 30,
+     "normalize_formula": "x"
+    },
+    {
+     "id": "thai_language_search_q3",
+     "text": "When a Thai buyer searches for what you sell in Thai script, what comes up?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never typed our main service into Google in Thai, or asked someone to",
+       "score": 1
+      },
+      {
+       "label": "We show up for our brand name in English and that is about it",
+       "score": 2
+      },
+      {
+       "label": "A machine-translated page of ours ranks for a few Thai terms",
+       "score": 3
+      },
+      {
+       "label": "We rank on page one for a handful of Thai terms a native speaker picked",
+       "score": 4
+      },
+      {
+       "label": "A Thai speaker on the team checks our Thai rankings every month and briefs the fixes",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "thai_language_search_q4",
+     "text": "Who chose the Thai keywords your campaigns target?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody, we target English keywords only",
+       "score": 1
+      },
+      {
+       "label": "We translated our English list word for word",
+       "score": 2
+      },
+      {
+       "label": "Our agency picked them and I never asked how",
+       "score": 3
+      },
+      {
+       "label": "A native Thai marketer built the list from Thai search data",
+       "score": 4
+      },
+      {
+       "label": "A native Thai marketer built it, and I asked which of our English terms mean something different in Thai",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "thai_language_search_q5",
+     "text": "Where does a Thai visitor land after clicking your ad?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "An English page",
+       "score": 1
+      },
+      {
+       "label": "An English page with a translate button",
+       "score": 2
+      },
+      {
+       "label": "A translated Thai page nobody on the team has read in full",
+       "score": 3
+      },
+      {
+       "label": "A Thai page written by a native speaker, with an English form and checkout",
+       "score": 4
+      },
+      {
+       "label": "A Thai page end to end, including the form, the LINE contact and the thank-you message",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Thai buyers are searching and finding someone else",
+     "text": "I still can't read Thai after 17 years here, so I never trust my own eyes on Thai search. If nobody on your side has typed your main service into Google in Thai script, you have no idea who is winning those buyers. Start there this week.",
+     "steps": [
+      "Ask a Thai colleague to search your top 5 services in Thai and screenshot page one",
+      "Have a native Thai marketer rebuild your keyword list from Thai search data",
+      "Rewrite your best landing page in Thai end to end, including the form"
+     ]
+    },
+    "mid": {
+     "headline": "Your Thai search is half built",
+     "text": "You rank for some Thai terms, and that is a start. The gap usually sits in the words a Thai buyer uses that a translated list never had. I learned this on job titles, where the same word meant something different here, and it cost us.",
+     "steps": [
+      "Compare your Thai keyword list against the words your sales team hears on calls",
+      "Click through every Thai landing page form, LINE link and thank-you message yourself with a Thai colleague",
+      "Put Thai rankings in the same monthly report as English rankings"
+     ]
+    },
+    "high": {
+     "headline": "Thai search sits with a native owner",
+     "text": "A Thai speaker owns this and you ask good questions about it. Keep asking. Thai search habits change, and the person who built your list two years ago may have moved on.",
+     "steps": [
+      "Review the Thai keyword list every quarter with the person who owns it",
+      "Test one new Thai landing page each quarter against the current one"
+     ]
+    }
+   }
+  },
+  {
+   "id": "local_listings_and_revie",
+   "name": "Local listings and reviews",
+   "questions": [
+    {
+     "id": "local_listings_and_revie_q1",
+     "text": "What does your Google Business Profile look like to a Thai buyer?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I am unsure we have one",
+       "score": 1
+      },
+      {
+       "label": "It exists in English with our office address",
+       "score": 2
+      },
+      {
+       "label": "It has Thai categories, but the hours or phone number are out of date",
+       "score": 3
+      },
+      {
+       "label": "It is complete in Thai and English and someone updates it each quarter",
+       "score": 4
+      },
+      {
+       "label": "It is complete in both languages, with Thai photos and posts, and one named person owns it",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "local_listings_and_revie_q2",
+     "text": "When a Thai customer leaves a review, what happens next?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody on the team would see it",
+       "score": 1
+      },
+      {
+       "label": "Someone sees it weeks later",
+       "score": 2
+      },
+      {
+       "label": "We reply in English",
+       "score": 3
+      },
+      {
+       "label": "A Thai speaker replies within a few days",
+       "score": 4
+      },
+      {
+       "label": "A Thai speaker replies within 48 hours and flags anything that points to a service problem",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "local_listings_and_revie_q3",
+     "text": "Beyond Google, how do you handle the Thai platforms buyers check, such as your LINE Official Account, Facebook page, Pantip threads and industry directories?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never checked any of them",
+       "score": 1
+      },
+      {
+       "label": "We have a Facebook page in English",
+       "score": 2
+      },
+      {
+       "label": "We set up one or two once and left them",
+       "score": 3
+      },
+      {
+       "label": "We are active on the main ones our Thai buyers use",
+       "score": 4
+      },
+      {
+       "label": "We asked recent Thai clients which ones they checked before calling us, and we keep those current",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Thai reviews are arriving with nobody watching",
+     "text": "When a client goes out of their way to write us a good review, that means more to me than an award. The bad ones matter as much. A Thai buyer who reads a review left unanswered for weeks assumes nobody is home.",
+     "steps": [
+      "Claim and complete your Google Business Profile in Thai and English",
+      "Name one Thai speaker who answers every review within 48 hours",
+      "Ask your last 5 Thai clients which sites they checked before they called you"
+     ]
+    },
+    "mid": {
+     "headline": "Your listings exist and drift",
+     "text": "You are set up on the main platforms and someone checks them now and then. Give the job to one person by name. In my experience a shared job ends up with nobody doing it.",
+     "steps": [
+      "Put one person's name against each listing",
+      "Answer every Thai review in Thai",
+      "Check hours, phone and address on every listing each quarter"
+     ]
+    },
+    "high": {
+     "headline": "Your local presence has an owner",
+     "text": "You know where your Thai buyers look and someone keeps it current. Now read the reviews for what they teach you. Thai customers will write things in a review they would never say to your face.",
+     "steps": [
+      "Pull the recurring complaints from Thai reviews into your quarterly planning",
+      "Share the best Thai reviews with the team members they mention"
+     ]
+    }
+   }
+  },
+  {
+   "id": "how_you_brief_your_agenc",
+   "name": "How you brief your agency or team",
+   "questions": [
+    {
+     "id": "how_you_brief_your_agenc_q1",
+     "text": "When you brief a Thai agency or Thai staff, how do you find out what they think is wrong with the plan?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I assume they would tell me",
+       "score": 1
+      },
+      {
+       "label": "I ask 'any questions?' at the end of the meeting",
+       "score": 2
+      },
+      {
+       "label": "I ask for feedback by email afterwards",
+       "score": 3
+      },
+      {
+       "label": "I ask specific questions about risks, costs and local rules, one at a time",
+       "score": 4
+      },
+      {
+       "label": "I ask specific questions, then ask what I should be asking that I have missed",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_you_brief_your_agenc_q2",
+     "text": "How do you handle job titles and marketing terms that may mean something different to your Thai team than to you?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I have never thought to check",
+       "score": 1
+      },
+      {
+       "label": "It has happened, and we found out after the work was delivered",
+       "score": 2
+      },
+      {
+       "label": "It has happened, and we caught it halfway through a project",
+       "score": 3
+      },
+      {
+       "label": "We define key terms in writing at the start of each project",
+       "score": 4
+      },
+      {
+       "label": "We keep a shared Thai and English glossary that every new hire reads in week one",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_you_brief_your_agenc_q3",
+     "text": "In a briefing meeting with Thai colleagues, how do you run who speaks when?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I talk most of the meeting and ask if everyone agrees",
+       "score": 1
+      },
+      {
+       "label": "I lay out the plan, then ask for opinions in front of the group",
+       "score": 2
+      },
+      {
+       "label": "I ask for opinions first, in front of the group",
+       "score": 3
+      },
+      {
+       "label": "I ask for opinions first and follow up one to one afterwards",
+       "score": 4
+      },
+      {
+       "label": "I speak last when I need to learn something, and give people a private channel to disagree",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your team answers the question you asked, and stops there",
+     "text": "This one cost us a huge tax bill in our second year. Here you often get advice only when you ask for it by name, and 'any questions?' at the end of a meeting gets you silence. As a manager, clarification is your job.",
+     "steps": [
+      "Write down 3 risks you want your agency to comment on before each brief",
+      "Ask people one to one after every group meeting",
+      "Start a Thai and English glossary of job titles and marketing terms"
+     ]
+    },
+    "mid": {
+     "headline": "You ask good questions and context still goes missing",
+     "text": "You ask specific questions, which puts you well ahead of where I started. Add one more to every brief. Ask what you should have asked. It feels odd the first few times, and it is the question that would have saved us that tax bill.",
+     "steps": [
+      "End every brief by asking what you missed",
+      "Follow up in writing within a day so quieter team members can reply privately",
+      "Review the glossary with your agency at the start of each new project"
+     ]
+    },
+    "high": {
+     "headline": "You brief like someone who has paid for it before",
+     "text": "You speak last when you need to learn, and your team has a private way to disagree. With people from 11 countries on our team, I have seen how much that changes what you hear. Keep it going as new people join.",
+     "steps": [
+      "Add every new misunderstanding to the glossary the week it happens",
+      "Run one briefing each quarter where a Thai team member leads and you only listen"
+     ]
+    }
+   }
+  },
+  {
+   "id": "context_in_your_reports",
+   "name": "Context in your reports",
+   "questions": [
+    {
+     "id": "context_in_your_reports_q1",
+     "text": "When your monthly marketing report arrives, what does it tell you?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Numbers only, and I could not explain them to my business partner",
+       "score": 1
+      },
+      {
+       "label": "Numbers and charts in English",
+       "score": 2
+      },
+      {
+       "label": "Numbers with a short summary of what went up and down",
+       "score": 3
+      },
+      {
+       "label": "Numbers with the reason for each change and what the team plans next",
+       "score": 4
+      },
+      {
+       "label": "Numbers, reasons, next steps, and anything I did not ask about that the team thinks I should know",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "context_in_your_reports_q2",
+     "text": "The last time a marketing cost or result surprised you, how did you find out?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "A bill arrived and I had no idea why",
+       "score": 1
+      },
+      {
+       "label": "I spotted it myself in the numbers weeks later",
+       "score": 2
+      },
+      {
+       "label": "Someone answered when I asked, with no background around the answer",
+       "score": 3
+      },
+      {
+       "label": "The team raised it in the next report and explained the cause",
+       "score": 4
+      },
+      {
+       "label": "The team flagged it before it happened and gave me options",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your reports give answers with no background",
+     "text": "We used to get numbers with nothing around them. When the tax bill came, we had the figures and no idea why. If you see a drop with no reason attached, you are guessing, and guessing is expensive here.",
+     "steps": [
+      "Ask for one line of reasoning under every number that moved",
+      "Add a section to each report for things you did not ask about",
+      "Read the report once a month with the person who wrote it"
+     ]
+    },
+    "mid": {
+     "headline": "You get reasons, and surprises still slip through",
+     "text": "Your team explains changes after they happen. The next step is hearing about them before. In my experience the person closest to the account usually saw it coming and waited to be asked.",
+     "steps": [
+      "Add a 'what could go wrong next month' line to every report",
+      "Tell your team you would rather hear bad news early, and thank them when they do it"
+     ]
+    },
+    "high": {
+     "headline": "Your team tells you before it costs you",
+     "text": "You get context and early warnings. That took trust on both sides, so protect it. Never punish the person who brings you the bad number.",
+     "steps": [
+      "Share the report with your Thai team leads before it reaches you, so they add their own read",
+      "Ask your agency once a year what they stopped putting in reports and why"
+     ]
+    }
+   }
+  },
+  {
+   "id": "campaign_timing",
+   "name": "Campaign timing",
+   "questions": [
+    {
+     "id": "campaign_timing_q1",
+     "text": "How is your Thailand marketing calendar built?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "It copies our home-market calendar",
+       "score": 1
+      },
+      {
+       "label": "Our home calendar, plus Songkran",
+       "score": 2
+      },
+      {
+       "label": "We add Thai holidays when someone reminds us",
+       "score": 3
+      },
+      {
+       "label": "A Thai team member builds it around Thai holidays, paydays and shopping days like 11.11",
+       "score": 4
+      },
+      {
+       "label": "It follows the weeks our Thai buyers decide to buy, checked against last year's Thai sales data",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "campaign_timing_q2",
+     "text": "Before Songkran or a long weekend, what happens to your campaigns?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing changes, and nobody checks who is watching the account",
+       "score": 1
+      },
+      {
+       "label": "Ads keep running and leads sit unanswered over the break",
+       "score": 2
+      },
+      {
+       "label": "We pause everything to be safe",
+       "score": 3
+      },
+      {
+       "label": "We plan spend and staffing for the break two weeks ahead",
+       "score": 4
+      },
+      {
+       "label": "We plan a month ahead, know from past data which services rise or drop, and set who answers leads during the break",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your campaigns run on a home-country calendar",
+     "text": "Timing is everything in a sale. An insurance letter that arrives the week your policy expires gets read, and the same letter a month early goes in the bin. Thai buyers decide around Songkran, paydays and shopping days, and you miss all of them on a home-market calendar.",
+     "steps": [
+      "Ask a Thai team member to mark buying weeks, holidays and paydays on next year's calendar",
+      "Name who answers leads during Songkran and every long weekend",
+      "Set holiday budgets 4 weeks before each break"
+     ]
+    },
+    "mid": {
+     "headline": "You know the Thai calendar and react to it late",
+     "text": "The holidays are on the calendar, and the planning starts close to the date. Move it earlier. A lead that arrives on the first day of Songkran and waits five days for a reply has gone cold.",
+     "steps": [
+      "Pull last year's Thai results by week and mark where enquiries rose and fell",
+      "Brief holiday campaigns a month ahead",
+      "Set an auto-reply in Thai for every break that tells buyers when they will hear back"
+     ]
+    },
+    "high": {
+     "headline": "Your timing follows your Thai buyers",
+     "text": "You plan around when your buyers decide, and you check it against real data. That is the sale that brings a customer back again and again. Keep testing the quieter weeks too.",
+     "steps": [
+      "Test one campaign in a week you usually skip",
+      "Compare this year's timing against last year's after every major holiday"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "english-monthly",
+   "label": "Monthly budget running outside Thai-language search",
+   "format": "currency_per_period",
+   "formula": "budget * (100 - thaipercent) / 100",
+   "show_in_result": true
+  },
+  {
+   "id": "english-yearly",
+   "label": "The same budget over 12 months",
+   "format": "currency",
+   "formula": "budget * (100 - thaipercent) / 100 * 12",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which one are you?",
+  "answers": [
+   {
+    "label": "Foreign founder running a business in Thailand",
+    "tag": "foreign-founder"
+   },
+   {
+    "label": "Marketing lead at an English-first brand entering Thailand",
+    "tag": "marketing-lead"
+   },
+   {
+    "label": "Regional manager overseeing Thailand from another APAC office",
+    "tag": "regional-manager"
+   },
+   {
+    "label": "Thai team member reporting into a foreign-run business",
+    "tag": "thai-team"
+   }
+  ]
+ }
+}
