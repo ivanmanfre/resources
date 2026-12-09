@@ -1,5 +1,5 @@
 # Resource smoke failures
 
-Deploy: 1183b4d630bc24be018f5b88216fa71460252ee7 at 2026-12-08T06:39:14.114Z
+Deploy: 7ab66e958627ef343b0917c93fe9d24756c99e15 at 2026-12-09T09:33:03.179Z
 
-- martin-finn-f3-assessment: data.json HTTP 404
+- hasan-saleem-27-assessment: data.json HTTP 404
