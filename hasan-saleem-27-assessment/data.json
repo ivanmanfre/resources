@@ -1,0 +1,636 @@
+{
+ "slug": "hasan-saleem-27-assessment",
+ "title": "Content Refresh Readiness Score",
+ "subtitle": "Scores how well you keep older pages ranking and quotable in search and AI answers, and counts the pages you published once and never touched again.",
+ "brand": {
+  "accent": "#14bad7",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "how_you_pick_pages_to_re",
+   "name": "How You Pick Pages to Refresh",
+   "questions": [
+    {
+     "id": "how_you_pick_pages_to_re_q1",
+     "text": "When you decide which older page to refresh next, what drives the choice?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing does. Older pages only get opened when something breaks.",
+       "score": 1
+      },
+      {
+       "label": "Whatever someone on the team remembers or happens to like.",
+       "score": 2
+      },
+      {
+       "label": "A yearly sweep of the site, page by page, with no ranking data in front of us.",
+       "score": 3
+      },
+      {
+       "label": "Search Console data. We pull pages that lost clicks or impressions and work down the list.",
+       "score": 4
+      },
+      {
+       "label": "A standing list scored on lost traffic, lost positions, and pages that used to rank top 3, reviewed every month.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_you_pick_pages_to_re_q2",
+     "text": "Think of your best page from three or more years ago that used to rank top 3. Where is it today?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I don't know which of our pages used to rank top 3.",
+       "score": 1
+      },
+      {
+       "label": "It dropped off and nobody has opened it since.",
+       "score": 2
+      },
+      {
+       "label": "I know it dropped, it's on a list, and it hasn't been touched yet.",
+       "score": 3
+      },
+      {
+       "label": "We refreshed it once and never checked how it performed after.",
+       "score": 4
+      },
+      {
+       "label": "We refreshed it, tracked the recovery, and it's back on page one or climbing.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_you_pick_pages_to_re_q3",
+     "text": "When Search Console flags a page as trending or slipping, what happens in the next 30 days?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody on the team reads those notifications.",
+       "score": 1
+      },
+      {
+       "label": "Someone sees it and it goes nowhere.",
+       "score": 2
+      },
+      {
+       "label": "It gets logged, and work happens when there's spare time.",
+       "score": 3
+      },
+      {
+       "label": "Slipping pages get a refresh ticket with an owner and a date.",
+       "score": 4
+      },
+      {
+       "label": "Slipping pages get refreshed within the month, and trending pages get new internal links pointed at them.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your old winners are dropping and no one is watching",
+     "text": "I had a post from May 2010 that held the top spot on Google and then vanished from the results around 2014. It sat untouched for six years. When I refreshed it in November 2020, it climbed back to number 2. You probably have pages like that right now, and you can't refresh them until you can see them.",
+     "steps": [
+      "Export 16 months of Search Console data and sort pages by lost clicks.",
+      "Flag every URL that once ranked in the top 3 and now sits past page one.",
+      "Pick five of those pages and give each one a named owner and a date this month."
+     ]
+    },
+    "mid": {
+     "headline": "You have the data. Give it a schedule.",
+     "text": "You already know which pages are slipping. What's missing is a fixed monthly slot, so a page that dropped in March gets its refresh in April.",
+     "steps": [
+      "Set one monthly review where every slipping page gets a refresh ticket.",
+      "Track each refreshed URL for 90 days and write down where it landed.",
+      "Point internal links from new posts at the pages Search Console marks as trending."
+     ]
+    },
+    "high": {
+     "headline": "Your refresh queue runs on data. Push it further.",
+     "text": "You pick pages on lost traffic and you track the recovery. The next gain sits in AI answers, where a page can lose its citations while its blue-link ranking holds.",
+     "steps": [
+      "Add AI answer citations as a column in your refresh scoring.",
+      "Compare refreshed pages against pages you left alone so you can see what each refresh earned you."
+     ]
+    }
+   }
+  },
+  {
+   "id": "how_current_your_data_an",
+   "name": "How Current Your Data and Links Are",
+   "questions": [
+    {
+     "id": "how_current_your_data_an_q1",
+     "text": "Open a page you published in 2022 or earlier. What year are the stats on it from?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Older than the page itself, and some of the sources are gone.",
+       "score": 1
+      },
+      {
+       "label": "The year we published, never revisited.",
+       "score": 2
+      },
+      {
+       "label": "A few numbers updated, the rest left as they were.",
+       "score": 3
+      },
+      {
+       "label": "Updated in the last 12 months, on our top pages only.",
+       "score": 4
+      },
+      {
+       "label": "Every stat on pages that earn traffic is dated, sourced, and checked at least once a year.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_current_your_data_an_q2",
+     "text": "How do you handle broken or outdated outbound links on older pages?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have never checked.",
+       "score": 1
+      },
+      {
+       "label": "We fix them when a reader emails us.",
+       "score": 2
+      },
+      {
+       "label": "We run a crawl once in a while and fix the worst ones.",
+       "score": 3
+      },
+      {
+       "label": "A scheduled crawl every quarter, with fixes done before the next run.",
+       "score": 4
+      },
+      {
+       "label": "A monthly crawl, broken links replaced with current sources, and dead references swapped for our own newer data where we have it.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "how_current_your_data_an_q3",
+     "text": "When you publish a new page, what happens to the older pages on the same topic?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing. They never get a link to the new page.",
+       "score": 1
+      },
+      {
+       "label": "We add links when we remember.",
+       "score": 2
+      },
+      {
+       "label": "We add a link from one or two older pages.",
+       "score": 3
+      },
+      {
+       "label": "Every new page gets internal links from the strongest older pages on that topic.",
+       "score": 4
+      },
+      {
+       "label": "We update older pages both ways, add internal links in and out, and merge thin overlapping pages into one.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your pages quote a world that no longer exists",
+     "text": "A page with 2019 stats tells a reader and an answer engine that nobody has looked at it in years. When I refreshed my 2010 post, new data points and new internal and external links were the first things I added. Readers trust a current number, and assistants would rather cite one.",
+     "steps": [
+      "Crawl your site for broken outbound links and fix the top 50 pages by traffic.",
+      "Replace every stat older than two years on your top 20 pages with a dated, sourced figure.",
+      "Add links from your newest posts to the older pages on the same topic."
+     ]
+    },
+    "mid": {
+     "headline": "Your top pages are current. The long tail is aging.",
+     "text": "You did the work where traffic is highest. The pages below that line still carry old numbers and dead links, and Google reads the whole topic cluster together.",
+     "steps": [
+      "Schedule a quarterly crawl and fix broken links before the next one runs.",
+      "Merge thin pages that answer the same question into one stronger page.",
+      "Date every stat on the page so readers can see when you checked it."
+     ]
+    },
+    "high": {
+     "headline": "Your data is current. Make it citable.",
+     "text": "A sourced, dated figure is the line an assistant can lift with confidence. Your own original data is the strongest version of that, because nobody else can publish it.",
+     "steps": [
+      "Publish one original data point a quarter from your own properties or client work.",
+      "Swap third-party stats for your own numbers wherever you have them."
+     ]
+    }
+   }
+  },
+  {
+   "id": "titles_and_meta_descript",
+   "name": "Titles and Meta Descriptions",
+   "questions": [
+    {
+     "id": "titles_and_meta_descript_q1",
+     "text": "When did you last rewrite the title and meta description of a page older than two years?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Never. Titles are whatever we wrote on publish day.",
+       "score": 1
+      },
+      {
+       "label": "Only when a page got a full rewrite.",
+       "score": 2
+      },
+      {
+       "label": "A handful of times, without tracking what changed.",
+       "score": 3
+      },
+      {
+       "label": "On every major refresh, and we compare click-through before and after.",
+       "score": 4
+      },
+      {
+       "label": "On a schedule for pages with high impressions and low clicks, tested and tracked in Search Console.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "titles_and_meta_descript_q2",
+     "text": "After a major update, what do you do with the publish date and the title?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Neither changes, so the page still looks like it was written years ago.",
+       "score": 1
+      },
+      {
+       "label": "We bump the date on small edits, and readers and engines can see through it.",
+       "score": 2
+      },
+      {
+       "label": "We update the date on big changes and leave the title alone.",
+       "score": 3
+      },
+      {
+       "label": "We update both the date and the title on a major update.",
+       "score": 4
+      },
+      {
+       "label": "Date and title (for example 'Updated 2026') change on major updates only, and the page shows a visible note of what changed.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your titles still describe the year you published",
+     "text": "When I updated my 2010 post, I changed the title and added '(Updated 2020)' next to the new date. That one change told readers the page was current before they clicked. Titles and meta descriptions are the cheapest part of a refresh, and they take minutes to rewrite.",
+     "steps": [
+      "Pull pages with high impressions and low click-through from Search Console.",
+      "Rewrite the title and meta description for the top 10 of them.",
+      "Add the update year to the title on pages that got a major update."
+     ]
+    },
+    "mid": {
+     "headline": "You rewrite titles. Measure what each rewrite did.",
+     "text": "You change titles during refreshes, and you can't say which changes worked. Without a before and after, you can't repeat the wins.",
+     "steps": [
+      "Log the old title, new title, and click-through rate for every rewrite.",
+      "Recheck click-through 28 days after each change.",
+      "Keep the publish date honest and change it on major updates only."
+     ]
+    },
+    "high": {
+     "headline": "Your titles are tested. Write them for the question.",
+     "text": "Assistants match a page to a question. When your title mirrors how people phrase that question, Google and the answer engines both get a clean match.",
+     "steps": [
+      "Rewrite titles on your top pages to match the exact question people search.",
+      "Write meta descriptions that answer that question in one sentence."
+     ]
+    }
+   }
+  },
+  {
+   "id": "readability_and_answers_",
+   "name": "Readability and Answers an Assistant Can Quote",
+   "questions": [
+    {
+     "id": "readability_and_answers__q1",
+     "text": "Pick your top traffic page. How long does it take a reader to find the direct answer to the question in its title?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "The answer isn't on the page in plain words.",
+       "score": 1
+      },
+      {
+       "label": "It's somewhere past the third scroll.",
+       "score": 2
+      },
+      {
+       "label": "It's in the body, behind a long intro.",
+       "score": 3
+      },
+      {
+       "label": "It sits in the first 100 words.",
+       "score": 4
+      },
+      {
+       "label": "A two or three sentence answer sits right under the heading, and the details follow.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "readability_and_answers__q2",
+     "text": "If ChatGPT, Perplexity, or Google's AI Overviews pulled one passage from that page, what would it find?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nothing it could quote without the surrounding context.",
+       "score": 1
+      },
+      {
+       "label": "Long paragraphs that need rewriting before they make sense alone.",
+       "score": 2
+      },
+      {
+       "label": "A few quotable lines mixed in with filler.",
+       "score": 3
+      },
+      {
+       "label": "Clear answer blocks under question-style headings.",
+       "score": 4
+      },
+      {
+       "label": "Self-contained answers with a number, a source, and a date, plus structured data marking them up.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "readability_and_answers__q3",
+     "text": "How does your older content read on a phone today?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Walls of text, small images, no subheadings.",
+       "score": 1
+      },
+      {
+       "label": "Subheadings exist, but the paragraphs run long.",
+       "score": 2
+      },
+      {
+       "label": "Readable, but the images and layout look a decade old.",
+       "score": 3
+      },
+      {
+       "label": "Short paragraphs, clear subheadings, and new images on our top pages.",
+       "score": 4
+      },
+      {
+       "label": "Every refreshed page gets a visual facelift, short paragraphs, and subheadings written as the questions people ask.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "readability_and_answers__q4",
+     "text": "Do you check whether your older pages show up in 'People also ask' or in AI answers?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We have never looked.",
+       "score": 1
+      },
+      {
+       "label": "We checked once out of curiosity.",
+       "score": 2
+      },
+      {
+       "label": "We track blue-link rankings only.",
+       "score": 3
+      },
+      {
+       "label": "We track 'People also ask' and AI answer appearances for our top 20 pages.",
+       "score": 4
+      },
+      {
+       "label": "We track citations across Google and the main assistants and refresh any page that loses them.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "An assistant has nothing on your page to quote",
+     "text": "In the zero-click era a reader often never reaches your page. The assistant answers from your page or from a competitor's. If your answer sits under a long intro, the assistant picks the competitor who put it in the first lines.",
+     "steps": [
+      "Put a two or three sentence answer directly under the main heading of your top 10 pages.",
+      "Break long paragraphs into short ones and rewrite subheadings as questions.",
+      "Give older pages a visual facelift with new images and a clean mobile layout."
+     ]
+    },
+    "mid": {
+     "headline": "Your answers are on the page. Make them stand alone.",
+     "text": "Your top pages answer the question, and many of those answers only make sense with the paragraph around them. An assistant quotes a passage on its own, so every answer block has to read complete.",
+     "steps": [
+      "Rewrite each answer block so it carries its own number, source, and date.",
+      "Add FAQ and article structured data to refreshed pages.",
+      "Check your top 20 pages in 'People also ask' and the main assistants every month."
+     ]
+    },
+    "high": {
+     "headline": "You're quotable. Track where you're quoted.",
+     "text": "Your pages give clean, self-contained answers. Treat AI citations the way you treat rankings, and refresh any page that loses them.",
+     "steps": [
+      "Track citations for your top pages across Google AI Overviews, ChatGPT, and Perplexity.",
+      "Refresh a page within the month when it drops out of an AI answer."
+     ]
+    }
+   }
+  },
+  {
+   "id": "the_pages_published_once",
+   "name": "The Pages Published Once and Never Touched",
+   "questions": [
+    {
+     "id": "the_pages_published_once_q1",
+     "text": "If someone asked you today for a list of every page you published and never updated, how fast could you produce it?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I couldn't. We don't keep a content inventory.",
+       "score": 1
+      },
+      {
+       "label": "It would take weeks of digging through the CMS.",
+       "score": 2
+      },
+      {
+       "label": "We have an old spreadsheet that is out of date.",
+       "score": 3
+      },
+      {
+       "label": "A current inventory exists with publish and last-updated dates.",
+       "score": 4
+      },
+      {
+       "label": "The inventory shows last-updated date, traffic trend, and refresh status for every URL, and I review it monthly.",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "untouched",
+     "type": "number",
+     "text": "How many of your published pages have gone 24 months or more without an update?",
+     "hint": "Count blog posts, guides, and landing pages. Scored on a 100-page scale. 0 pages scores 100, each page subtracts 1 point, and 100 or more scores 0.",
+     "suffix": "pages",
+     "min": 0,
+     "max": 5000,
+     "step": 1,
+     "default": 40,
+     "normalize_formula": "Math.max(0, 100 - x)"
+    },
+    {
+     "id": "refreshes",
+     "type": "number",
+     "text": "How many older pages do you refresh in a typical month?",
+     "hint": "A refresh means new data, checked links, a new title and meta description, and readability work. Each page a month adds 10 points, and 10 or more scores 100. If you enter 0, the backlog math treats it as 1 so it can still run.",
+     "suffix": "pages / month",
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "default": 2,
+     "normalize_formula": "Math.min(100, x * 10)"
+    },
+    {
+     "id": "hours",
+     "type": "number",
+     "text": "How many hours does one proper refresh take you or your team?",
+     "hint": "Include data research, link checks, the title and meta rewrite, new images, and the answer block. Scored against a 3-hour target. 3 hours or less scores 100, and each extra hour subtracts 10 points.",
+     "suffix": "hours",
+     "min": 0,
+     "max": 40,
+     "step": 1,
+     "default": 4,
+     "normalize_formula": "x <= 3 ? 100 : Math.max(0, 100 - (x - 3) * 10)"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "You can't count what you've left behind",
+     "text": "I've been building sites for 22 years, and the pages I forgot about were the ones that cost me later. If you can't list your untouched URLs, you can't put a number on the work waiting in them. Each one is an asset you already own and already paid for.",
+     "steps": [
+      "Export every URL from your CMS with its publish and last-updated dates.",
+      "Mark every page that has gone 24 months without an update.",
+      "Sort that list by past traffic and refresh the top five this month."
+     ]
+    },
+    "mid": {
+     "headline": "Your inventory exists. Keep it live.",
+     "text": "An inventory that's six months old hides every page that slipped since. Put the last-updated date and traffic trend next to every URL and look at it every month.",
+     "steps": [
+      "Add a refresh status column to every URL in the inventory.",
+      "Set a monthly refresh target and compare it to the backlog hours in your result.",
+      "Redirect or retire pages with no traffic and no reason to exist."
+     ]
+    },
+    "high": {
+     "headline": "Your library is under watch. Shrink the backlog.",
+     "text": "You know every URL and when it was last touched. Use the backlog hours in your result to decide whether you add refresh capacity or cut pages that bring no traffic.",
+     "steps": [
+      "Set a monthly refresh quota that clears the backlog within 12 months.",
+      "Test each refresh format on your own properties before you roll it across the site."
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "backlog-hours",
+   "label": "Hours of refresh work sitting in your untouched pages",
+   "format": "hours",
+   "formula": "untouched * hours",
+   "show_in_result": true
+  },
+  {
+   "id": "months-to-clear",
+   "label": "Months to clear your untouched pages at your current refresh pace",
+   "format": "decimal",
+   "formula": "untouched / Math.max(refreshes, 1)",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which best describes you?",
+  "answers": [
+   {
+    "label": "I run SEO or content in-house",
+    "tag": "inhouse"
+   },
+   {
+    "label": "I run an agency or consult for clients",
+    "tag": "agency"
+   },
+   {
+    "label": "I own and publish my own sites",
+    "tag": "publisher"
+   },
+   {
+    "label": "I'm a founder who writes the content myself",
+    "tag": "founder"
+   }
+  ]
+ }
+}
