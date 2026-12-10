@@ -1,0 +1,666 @@
+{
+ "slug": "kirsten-bruce-fcpra-b8-assessment",
+ "title": "Launch Readiness Score: After the Announcement",
+ "subtitle": "Scores how ready your pharma, medtech or biotech launch in Australia or APAC is for the 12 months after announcement day, when the coverage fades & adoption has to start.",
+ "brand": {
+  "accent": "#ed196a",
+  "hero_badge": "Interactive Assessment"
+ },
+ "estimated_minutes": 8,
+ "categories": [
+  {
+   "id": "spokespeople_the_patient",
+   "name": "Spokespeople & the patient voice",
+   "questions": [
+    {
+     "id": "spokespeople_the_patient_q1",
+     "text": "Who is briefed to speak for the launch after announcement day?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Only the global or regional executive who spoke at the launch event",
+       "score": 1
+      },
+      {
+       "label": "One local clinician, briefed once for the launch doorstop",
+       "score": 2
+      },
+      {
+       "label": "Two or more local clinicians, briefed for launch week only",
+       "score": 3
+      },
+      {
+       "label": "Clinicians & a company spokesperson with interviews scheduled past the first month",
+       "score": 4
+      },
+      {
+       "label": "A named roster of clinicians, a patient advocate & a company lead, each with a role, briefing notes & dates booked across the first year",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "spokespeople_the_patient_q2",
+     "text": "How does the patient voice feature once the launch event is over?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Patients appear only as a statistic in the launch release",
+       "score": 1
+      },
+      {
+       "label": "A patient story was used at the launch & there is no plan to use it again",
+       "score": 2
+      },
+      {
+       "label": "We have a patient or advocacy group contact with no agreed role after launch",
+       "score": 3
+      },
+      {
+       "label": "A patient advocate has agreed to speak at set points, with consent & support in place",
+       "score": 4
+      },
+      {
+       "label": "An advocacy organisation is a partner in the post-launch plan, with agreed messages, consent processes & a say in timing",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "spokespeople_the_patient_q3",
+     "text": "A journalist calls in month four with a tough question about which patients miss out on access. What happens?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody knows who should take the call",
+       "score": 1
+      },
+      {
+       "label": "It goes to whoever is free, without a prepared position",
+       "score": 2
+      },
+      {
+       "label": "The company lead takes it using the launch Q&A, which doesn't cover access",
+       "score": 3
+      },
+      {
+       "label": "A briefed spokesperson answers from an updated Q&A that covers access & eligibility",
+       "score": 4
+      },
+      {
+       "label": "The right spokesperson for the question responds within hours, using a Q&A we review every quarter",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your launch has a speaker for one day",
+     "text": "After 30 years in health communications, I've seen this many times. The doorstop goes well, the coverage runs, & by month three nobody is briefed to speak. Journalists & clinicians remember who answered their questions after launch day, so your roster needs to last as long as your plan.",
+     "steps": [
+      "List every spokesperson role you need for the first 12 months, including a local clinician, a company lead & a patient advocate",
+      "Book a briefing for each person with dates beyond launch week",
+      "Approach a patient advocacy organisation about an agreed role, with consent & support in place",
+      "Write a Q&A for access & eligibility questions & name who takes those calls"
+     ]
+    },
+    "mid": {
+     "headline": "Your voices are there, the roles are loose",
+     "text": "You have good people lined up. What's missing is a schedule & a clear role for each of them after the first month. The patient voice in particular tends to appear at the launch & then disappear from the story.",
+     "steps": [
+      "Give each spokesperson a role, a topic & three dates in the next six months",
+      "Agree with your patient advocate when & how they'll speak, & what support they'll have",
+      "Update the media Q&A every quarter as sites & access change"
+     ]
+    },
+    "high": {
+     "headline": "Your spokespeople are ready for month four",
+     "text": "A named roster with a patient voice that stays in the story is what I hope to see on every launch. Keep it current, because people change roles & the evidence moves.",
+     "steps": [
+      "Review the roster each quarter & brief a back-up for each role",
+      "Match each new insight to the spokesperson best placed to tell it",
+      "Ask your advocacy partner what patients are asking & add it to the Q&A"
+     ]
+    }
+   }
+  },
+  {
+   "id": "the_clinician_narrative",
+   "name": "The clinician narrative",
+   "questions": [
+    {
+     "id": "the_clinician_narrative_q1",
+     "text": "If you asked five clinicians in your launch markets what the product does & who it suits, how many would give the same answer?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "I don't know & we haven't checked",
+       "score": 1
+      },
+      {
+       "label": "One or two, & the rest would repeat the media headline",
+       "score": 2
+      },
+      {
+       "label": "About half, with different views on which patients it suits",
+       "score": 3
+      },
+      {
+       "label": "Most of them, because we briefed them on one agreed narrative",
+       "score": 4
+      },
+      {
+       "label": "All five, & we test the narrative with clinicians every few months & update it as the evidence grows",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "the_clinician_narrative_q2",
+     "text": "Where does your clinician narrative live today?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "In the launch slide deck & the heads of the people who wrote it",
+       "score": 1
+      },
+      {
+       "label": "In a sales detail aid that the medical & comms teams haven't seen",
+       "score": 2
+      },
+      {
+       "label": "In a messaging document that medical, marketing & comms each edit separately",
+       "score": 3
+      },
+      {
+       "label": "In one agreed narrative document used by medical, sales & comms",
+       "score": 4
+      },
+      {
+       "label": "In one agreed narrative with an owner, a review date & a version for each APAC market",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "the_clinician_narrative_q3",
+     "text": "How does your narrative handle the patients the product is unsuitable for?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "It leaves them out",
+       "score": 1
+      },
+      {
+       "label": "It appears only in the fine print of the media release",
+       "score": 2
+      },
+      {
+       "label": "Spokespeople mention it if a journalist asks",
+       "score": 3
+      },
+      {
+       "label": "Every spokesperson states plainly who the option suits & who it doesn't",
+       "score": 4
+      },
+      {
+       "label": "Suitability is built into the narrative, the clinician materials & the media Q&A, & we check whether coverage reports it correctly",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Clinicians are hearing different stories",
+     "text": "When clinicians describe the product & who it suits in different words, confidence drops & referrals slow. One clear, consistent clinician narrative is the foundation for everything that follows launch day.",
+     "steps": [
+      "Write one clinician narrative covering what the product does, the evidence & who it suits",
+      "Get medical, sales & comms to sign off the same document",
+      "State plainly which patients the option is unsuitable for",
+      "Ask five clinicians to describe it back to you & note where their answers differ"
+     ]
+    },
+    "mid": {
+     "headline": "One narrative, still a few versions",
+     "text": "You've agreed on a narrative, & it's drifting as different teams edit it & as it travels into other APAC markets. Clinicians notice when the story changes depending on who is telling it.",
+     "steps": [
+      "Name one owner for the narrative & set a review date",
+      "Build market versions that keep the core message & reflect local rules",
+      "Add suitability to the clinician materials & the media Q&A"
+     ]
+    },
+    "high": {
+     "headline": "Clinicians are telling the same story",
+     "text": "That consistency is hard to build & easy to lose once new evidence or new treatment sites arrive. Keep testing it with the clinicians who use it.",
+     "steps": [
+      "Re-test the narrative with clinicians every six months",
+      "Update every market version within a set time after new data is published",
+      "Check coverage for accurate suitability messages & correct errors quickly"
+     ]
+    }
+   }
+  },
+  {
+   "id": "evidence_translation",
+   "name": "Evidence translation",
+   "questions": [
+    {
+     "id": "evidence_translation_q1",
+     "text": "Could a general news journalist explain your core clinical evidence accurately after a ten-minute interview?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Unlikely. The evidence sits only in the published paper",
+       "score": 1
+      },
+      {
+       "label": "Only if they read the full study summary we attached",
+       "score": 2
+      },
+      {
+       "label": "Our release has a plain-language summary that nobody outside the team has tested",
+       "score": 3
+      },
+      {
+       "label": "We have a plain-language explainer & visuals that a reviewer outside the team has checked",
+       "score": 4
+      },
+      {
+       "label": "We have explainers for media, clinicians & patients, each checked against the source data, & a clinician ready to walk journalists through it",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "evidence_translation_q2",
+     "text": "Once the 'first' story has run, what newsworthy insight will bring the media back in the months after launch?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We don't have one beyond the launch",
+       "score": 1
+      },
+      {
+       "label": "We plan to repeat the launch message at conferences",
+       "score": 2
+      },
+      {
+       "label": "We have ideas, with no data or timing behind them",
+       "score": 3
+      },
+      {
+       "label": "We have one planned insight, such as new local data or a survey, with a date",
+       "score": 4
+      },
+      {
+       "label": "We have a sequence of insights for the first year (local data, real-world outcomes, a survey), each with a spokesperson & a target outlet",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "evidence_translation_q3",
+     "text": "How do you turn complex technical detail into visuals journalists & their audiences can use?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We send the manufacturer's specification sheet",
+       "score": 1
+      },
+      {
+       "label": "We supply product photos from the global team",
+       "score": 2
+      },
+      {
+       "label": "We have local photos & vision from launch day",
+       "score": 3
+      },
+      {
+       "label": "We have local visuals & an animation that shows how the technology works, cleared for media use",
+       "score": 4
+      },
+      {
+       "label": "We have a visual library that grows through the year, with new clinical & patient footage cleared for each market",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "The science is stuck in the paper",
+     "text": "Complex technology needs translating for journalists & their audiences. If the only accurate version of your evidence sits in a published paper, someone else will simplify it for you, & usually badly. And once the 'first' story has run, the media needs a fresh reason to come back.",
+     "steps": [
+      "Write a plain-language evidence summary & have someone outside the team check it against the source",
+      "Brief a clinician to walk journalists through the data in ten minutes",
+      "Plan one newsworthy insight for the months after launch, with a date",
+      "Create local visuals that show how the technology works"
+     ]
+    },
+    "mid": {
+     "headline": "Clear at launch, thin after it",
+     "text": "Your launch materials translate the science well. The gap is what you'll say in month six, when the media has already covered the 'first' & wants something new.",
+     "steps": [
+      "Map a sequence of insights for the first year, such as local data, real-world outcomes or a survey",
+      "Match each insight to a spokesperson & a target outlet",
+      "Commission new visuals as clinical & patient footage becomes available"
+     ]
+    },
+    "high": {
+     "headline": "Your evidence is ready for every audience",
+     "text": "Separate explainers for media, clinicians & patients, each checked against the source data, is how you translate the science without diluting it. Keep them as current as the evidence.",
+     "steps": [
+      "Refresh every explainer when new data arrives",
+      "Track which insights earned coverage & which didn't",
+      "Share new outcome data with clinicians before it goes to media"
+     ]
+    }
+   }
+  },
+  {
+   "id": "access_education_after_l",
+   "name": "Access & education after launch",
+   "questions": [
+    {
+     "id": "months",
+     "type": "number",
+     "text": "Out of the first 12 months after announcement day, how many months have dated, budgeted communication activity in your plan?",
+     "hint": "Count a month only if it has a named activity, an owner & a budget. The scale runs to 12 months.",
+     "suffix": "months",
+     "min": 0,
+     "max": 12,
+     "step": 1,
+     "default": 3,
+     "normalize_formula": "x / 12 * 100"
+    },
+    {
+     "id": "access_education_after_l_q2",
+     "text": "How clearly can you describe the patient access pathway in public?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We can't yet say where or how patients get access",
+       "score": 1
+      },
+      {
+       "label": "We can name the launch site only & can't say what comes next",
+       "score": 2
+      },
+      {
+       "label": "We know the sites & eligibility, & the cost & referral steps are unclear",
+       "score": 3
+      },
+      {
+       "label": "We can explain sites, eligibility, referral & cost in plain words",
+       "score": 4
+      },
+      {
+       "label": "We can explain the full pathway in each market & update spokespeople as sites, funding or reimbursement change",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "access_education_after_l_q3",
+     "text": "What is your clinician education plan for the first year?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "There isn't one beyond the launch event",
+       "score": 1
+      },
+      {
+       "label": "A single webinar or symposium is planned",
+       "score": 2
+      },
+      {
+       "label": "Education happens through sales calls when time allows",
+       "score": 3
+      },
+      {
+       "label": "A dated plan of education sessions for referrers & treating clinicians, led by local experts",
+       "score": 4
+      },
+      {
+       "label": "A dated plan across referrers, treating teams & nurses, with feedback on confidence & uptake that shapes each next session",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "access_education_after_l_q4",
+     "text": "How will you know if adoption is stalling after the coverage fades?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "We'll find out when the sales numbers come in",
+       "score": 1
+      },
+      {
+       "label": "Someone will raise it in a meeting",
+       "score": 2
+      },
+      {
+       "label": "We track media coverage only",
+       "score": 3
+      },
+      {
+       "label": "We track referrals or uptake alongside coverage each month",
+       "score": 4
+      },
+      {
+       "label": "We track uptake, clinician sentiment & coverage monthly, with agreed triggers for changing the plan",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Your plan ends at the launch event",
+     "text": "Being first to market is something to be proud of. Adoption is what follows, & it depends on clinicians feeling confident & patients being able to get access. Right now your plan has no answer for what happens once the coverage fades.",
+     "steps": [
+      "Fill each of the first 12 months with a dated activity, an owner & a budget",
+      "Write the patient access pathway in plain words, covering sites, eligibility, referral & cost",
+      "Set up a clinician education plan led by local experts",
+      "Track referrals or uptake each month alongside coverage"
+     ]
+    },
+    "mid": {
+     "headline": "The months are planned, the signals are missing",
+     "text": "You've thought beyond launch day. What you need now is an early read on whether clinicians are adopting, so you can change course while there is still time in the year.",
+     "steps": [
+      "Agree the uptake & sentiment measures you'll review each month",
+      "Set triggers that prompt a change to the plan",
+      "Extend education to referrers & nurses as well as treating clinicians"
+     ]
+    },
+    "high": {
+     "headline": "You're planning for adoption",
+     "text": "A full year of activity, a clear access pathway & monthly tracking give this launch the best chance of making a real difference to patients. The work now is keeping it current.",
+     "steps": [
+      "Update spokespeople each time sites, funding or reimbursement change",
+      "Use clinician feedback to shape the next round of education",
+      "Plan the second year before the first one ends"
+     ]
+    }
+   }
+  },
+  {
+   "id": "code_advertising_complia",
+   "name": "Code & advertising compliance by market",
+   "questions": [
+    {
+     "id": "code_advertising_complia_q1",
+     "text": "Who checks post-launch materials against the Medicines Australia Code of Conduct, TGA advertising rules or the equivalent rules in each APAC market?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "Nobody formally checks. We assume launch approval covers what follows",
+       "score": 1
+      },
+      {
+       "label": "Global regulatory reviews everything, with no local input",
+       "score": 2
+      },
+      {
+       "label": "A local reviewer checks Australian materials & other APAC markets reuse them",
+       "score": 3
+      },
+      {
+       "label": "A local reviewer in each launch market checks materials before use",
+       "score": 4
+      },
+      {
+       "label": "Each market has a named local reviewer, a set turnaround time & a log of what was approved for which audience",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "code_advertising_complia_q2",
+     "text": "How are your spokespeople prepared for the line between discussing a condition & promoting a product?",
+     "max_score": 5,
+     "answers": [
+      {
+       "label": "They haven't been briefed on it",
+       "score": 1
+      },
+      {
+       "label": "They received a one-page list of do's & don'ts at launch",
+       "score": 2
+      },
+      {
+       "label": "They were briefed at launch & no refresher is planned",
+       "score": 3
+      },
+      {
+       "label": "They're briefed before every interview on what each audience can be told",
+       "score": 4
+      },
+      {
+       "label": "Every briefing covers the rules for that market & audience, & we review coverage for any breach & update the Q&A",
+       "score": 5
+      }
+     ],
+     "type": "likert"
+    },
+    {
+     "id": "cleared",
+     "type": "number",
+     "text": "In what share of your launch markets has a local reviewer checked the clinician & media materials against that market's code & advertising rules?",
+     "hint": "If you're launching in 4 markets & 1 has been checked locally, enter 25.",
+     "suffix": "%",
+     "min": 0,
+     "max": 100,
+     "step": 5,
+     "default": 50,
+     "normalize_formula": "x"
+    }
+   ],
+   "recommendations": {
+    "low": {
+     "headline": "Compliance stopped at launch approval",
+     "text": "The Medicines Australia Code of Conduct & TGA advertising rules set a high bar for how prescription medicines can be discussed publicly, & each APAC market has its own rules. Approval for your launch materials won't cover the interviews, posts & education that come after.",
+     "steps": [
+      "Name a local reviewer in every launch market",
+      "Brief every spokesperson on what each audience can be told",
+      "Keep a log of what was approved, for which audience & in which market",
+      "Review materials again before they're reused in another market"
+     ]
+    },
+    "mid": {
+     "headline": "Australia is covered, the region less so",
+     "text": "Your local checks work well at home. The risk sits in other APAC markets reusing Australian materials, & in spokespeople who were briefed once & then left to it.",
+     "steps": [
+      "Set a review turnaround time in each market",
+      "Brief spokespeople before every interview on the rules for that market",
+      "Review coverage for any breach & update the Q&A"
+     ]
+    },
+    "high": {
+     "headline": "Every market has a gatekeeper",
+     "text": "Named local reviewers, an approval log & briefings before each interview let you keep communicating with confidence within each market's rules, month after month.",
+     "steps": [
+      "Audit the approval log each quarter",
+      "Refresh spokesperson briefings whenever codes or advertising rules change",
+      "Share what each market's reviewer has flagged with the reviewers in other markets"
+     ]
+    }
+   }
+  }
+ ],
+ "tier_thresholds": {
+  "low": 40,
+  "mid": 70
+ },
+ "tier_names": {
+  "low": "Developing",
+  "mid": "Growth Stage",
+  "high": "Advanced"
+ },
+ "cta": {
+  "headline": "Want a partner who turns this score into an actual plan?",
+  "description": "Most people don't fail at the assessment. They fail at sequencing. In 30 minutes I'll show you which two things to fix first, based on your score and your stage. No pitch deck, just the sequencing call.",
+  "button": "Book Strategy Call",
+  "url": "https://calendly.com/im-ivanmanfredi/30min"
+ },
+ "computed_outputs": [
+  {
+   "id": "silent-months",
+   "label": "Months in your first year after launch with no planned communication",
+   "format": "integer",
+   "formula": "12 - months",
+   "show_in_result": true
+  },
+  {
+   "id": "unreviewed-share",
+   "label": "Share of your launch markets using materials without a local code check",
+   "format": "percent",
+   "formula": "100 - cleared",
+   "show_in_result": true
+  }
+ ],
+ "schema_version": "v2",
+ "persona_selector": {
+  "id": "role",
+  "text": "Which best describes your role in this launch?",
+  "answers": [
+   {
+    "label": "Pharma brand or medical affairs lead",
+    "tag": "pharma"
+   },
+   {
+    "label": "Medtech marketing or commercial lead",
+    "tag": "medtech"
+   },
+   {
+    "label": "Biotech founder or executive",
+    "tag": "biotech"
+   },
+   {
+    "label": "Communications or PR lead",
+    "tag": "comms"
+   },
+   {
+    "label": "Market access lead",
+    "tag": "access"
+   }
+  ]
+ }
+}
