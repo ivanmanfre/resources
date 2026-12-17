@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-16T10:18:26.466Z",
+ "generated_at": "2026-12-17T05:01:13.550Z",
  "as_of": "2026-11-16",
  "stale": false,
  "source": "frontier_models (curated + human-confirmed)",
@@ -25,7 +25,8 @@
    "knowledge_cutoff": null,
    "released_on": null,
    "source_url": "https://www.anthropic.com/pricing",
-   "confirmed_at": "2026-11-16"
+   "confirmed_at": "2026-11-16",
+   "stale": true
   },
   {
    "provider": "anthropic",
@@ -47,7 +48,8 @@
    "knowledge_cutoff": null,
    "released_on": null,
    "source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
-   "confirmed_at": "2026-11-16"
+   "confirmed_at": "2026-11-16",
+   "stale": true
   },
   {
    "provider": "anthropic",
@@ -69,7 +71,8 @@
    "knowledge_cutoff": null,
    "released_on": null,
    "source_url": "https://www.anthropic.com/pricing",
-   "confirmed_at": "2026-11-16"
+   "confirmed_at": "2026-11-16",
+   "stale": true
   },
   {
    "provider": "anthropic",
@@ -91,7 +94,8 @@
    "knowledge_cutoff": null,
    "released_on": null,
    "source_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-   "confirmed_at": "2026-11-16"
+   "confirmed_at": "2026-11-16",
+   "stale": true
   }
  ],
  "flagships": {
